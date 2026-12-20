@@ -101,3 +101,24 @@ def generate(seed: int = 7, companies: int = 46, lawfirms: int = 8) -> list[dict
             src.append("HubSpot")
         c["sources"] = src
     return out
+
+
+def previous_week(companies: list[dict], seed: int = 99) -> list[dict]:
+    """Simuliert den Stand der Vorwoche: einige Firmen fehlen noch, einige Signale gab es noch nicht."""
+    import copy
+    rng = random.Random(seed)
+    out = []
+    for c in companies:
+        if rng.random() < 0.15:
+            continue  # erst diese Woche aufgetaucht
+        c = copy.deepcopy(c)
+        if c["website_visits_30d"] and rng.random() < 0.5:
+            c["website_visits_30d"], c["visited_pricing"] = 0, False
+        if c["webflow_form"] and rng.random() < 0.6:
+            c["webflow_form"] = None
+        if c["filings_12m"] > 4 and rng.random() < 0.3:
+            c["filings_12m"] -= rng.randint(2, 5)
+        out.append(c)
+    for c in out:
+        c["sources"] = [s for s in c["sources"] if s != "Webflow" or c["webflow_form"]]
+    return out

@@ -1,11 +1,16 @@
-"""Erzeugt demo/leads.json aus fiktiven Beispieldaten."""
+"""Erzeugt demo/leads.json aus fiktiven Beispieldaten (inkl. Vergleich zur Vorwoche)."""
 import json
 from pathlib import Path
 
 from lead_engine import pipeline, sample_data
 
-result = pipeline.run(sample_data.generate())
+companies = sample_data.generate()
+prev = pipeline.run(sample_data.previous_week(companies))
+result = pipeline.diff(prev, pipeline.run(companies))
 Path("demo/leads.json").write_text(json.dumps(result, ensure_ascii=False, indent=1))
-print(json.dumps(result["funnel"]), json.dumps(result["excluded"], ensure_ascii=False))
-for l in result["leads"][:8]:
-    print(l["total"], l["name"], [p["name"] for p in l["personas"]], l["hubspot"]["status"], l["why_now"][:2])
+print(json.dumps(result["funnel"]))
+l = result["leads"][0]
+print(l["name"], l.get("change"), l["signals"])
+print(l["personas"][0]["opener"]["email"])
+for k, v in l["personas"][0]["opener"]["phone"]:
+    print(" ", k, "–", v)
