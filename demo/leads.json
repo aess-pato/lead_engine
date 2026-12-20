@@ -3,172 +3,67 @@
   "gefunden": 54,
   "icp": 31,
   "nach_abgleich": 21,
-  "heiss": 9,
-  "neu": 7,
-  "gestiegen": 5
+  "heiss": 12,
+  "neu": 5,
+  "gestiegen": 6
  },
  "excluded": {
-  "kunde": 3,
-  "offener_deal": 2,
+  "kunde": 1,
+  "offener_deal": 4,
   "kürzlich kontaktiert": 5
  },
  "leads": [
   {
-   "id": "co-004",
-   "name": "Falkner Laborgeräte GmbH",
-   "segment": "industrie",
-   "industry": "Medizintechnik",
-   "city": "Dresden",
-   "country": "DE",
-   "employees": 2500,
-   "filings_12m": 33,
-   "filings_prev_12m": 23,
-   "sources": [
-    "PATOffice",
-    "Webflow"
-   ],
-   "hubspot": {
-    "status": "neu"
-   },
-   "fit": 50,
-   "timing": 50,
-   "total": 100,
-   "why_now": [
-    "Webflow-Formular: Demo angefragt",
-    "Anmeldungen +43 % ggü. Vorjahr (23 → 33)",
-    "1 Einspruchsverfahren in 12 Monaten",
-    "3 neue Technikfelder (CPC) seit 2025",
-    "Wettbewerber mit 9 neuen Anmeldungen im eigenen Produktfeld",
-    "Stellenanzeige für Patent-/IP-Rolle"
-   ],
-   "personas": [
-    {
-     "key": "ip",
-     "name": "IP",
-     "landingpage": "/ip",
-     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Falkner%20Laborger%C3%A4te%20GmbH%22%20AND%20%28%22Patentabteilung%22%20OR%20%22Leiter%20Patente%22%20OR%20%22IP%20Manager%22%20OR%20%22Patentingenieur%22%29",
-     "opener": {
-      "subject": "Ihre Anfrage bei PATOffice",
-      "email": "{anrede},\n\nSie haben kürzlich auf unserer Website eine Demo angefragt. Danke dafür! Mit PATOffice sehen Sie neue Anmeldungen und Einsprüche in Ihren Feldern, bevor sie zum Problem werden – ohne manuelle Recherche.\n\nWie behalten Sie aktuell neue Anmeldungen Ihrer Wettbewerber im Blick? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Falkner Laborgeräte GmbH aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
-      "phone": [
-       [
-        "Einstieg",
-        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Sie haben kürzlich auf unserer Website eine Demo angefragt. Danke dafür!"
-       ],
-       [
-        "Frage",
-        "Wie behalten Sie aktuell neue Anmeldungen Ihrer Wettbewerber im Blick?"
-       ],
-       [
-        "Nutzen",
-        "Mit PATOffice sehen Sie neue Anmeldungen und Einsprüche in Ihren Feldern, bevor sie zum Problem werden – ohne manuelle Recherche."
-       ],
-       [
-        "Termin",
-        "Darf ich Ihnen das in 20 Minuten an Ihren eigenen Feldern zeigen – passt Ihnen eher Dienstag oder Donnerstag?"
-       ],
-       [
-        "Einwand",
-        "„Wir haben schon eine Recherche-Datenbank.“ – Verstehe. PATOffice ersetzt die Datenbank nicht, sondern sagt Ihnen jeden Morgen, was sich in Ihren Feldern geändert hat."
-       ]
-      ]
-     }
-    },
-    {
-     "key": "product",
-     "name": "Produkt & Portfolio",
-     "landingpage": "/produkt-portfolio",
-     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Falkner%20Laborger%C3%A4te%20GmbH%22%20AND%20%28%22Produktmanagement%22%20OR%20%22Portfolio%20Manager%22%20OR%20%22Head%20of%20Product%22%29",
-     "opener": {
-      "subject": "Ihre Anfrage bei PATOffice",
-      "email": "{anrede},\n\nSie haben kürzlich auf unserer Website eine Demo angefragt. Danke dafür! Mit PATOffice merken Sie, wenn Wettbewerber in Ihrem Produktfeld anmelden – und können früh in der Roadmap reagieren.\n\nWoran merken Sie heute, dass ein Wettbewerber in Ihr Produktfeld drängt? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Falkner Laborgeräte GmbH aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
-      "phone": [
-       [
-        "Einstieg",
-        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Sie haben kürzlich auf unserer Website eine Demo angefragt. Danke dafür!"
-       ],
-       [
-        "Frage",
-        "Woran merken Sie heute, dass ein Wettbewerber in Ihr Produktfeld drängt?"
-       ],
-       [
-        "Nutzen",
-        "Mit PATOffice merken Sie, wenn Wettbewerber in Ihrem Produktfeld anmelden – und können früh in der Roadmap reagieren."
-       ],
-       [
-        "Termin",
-        "Darf ich Ihnen das in 20 Minuten an Ihren eigenen Feldern zeigen – passt Ihnen eher Dienstag oder Donnerstag?"
-       ],
-       [
-        "Einwand",
-        "„Das sehen wir am Markt.“ – Am Markt sehen Sie es nach Jahren, in den Anmeldungen nach Monaten – das ist der Vorsprung."
-       ]
-      ]
-     }
-    }
-   ],
-   "signals": [
-    "growth",
-    "opposition",
-    "new_fields",
-    "competitor",
-    "form",
-    "hiring"
-   ],
-   "intent": {
-    "visits": 0,
-    "pricing": false,
-    "form": "Demo angefragt"
-   },
-   "domain": "falkner-beispiel.example"
-  },
-  {
-   "id": "co-018",
-   "name": "Talheim Kunststofftechnik AG",
-   "segment": "industrie",
-   "industry": "Chemie",
+   "id": "kz-005",
+   "name": "Wendorf Birkenfeld Patentanwälte PartG mbB",
+   "segment": "kanzlei",
+   "industry": "Patentkanzlei",
    "city": "Nürnberg",
    "country": "DE",
-   "employees": 450,
-   "filings_12m": 26,
-   "filings_prev_12m": 26,
+   "employees": 70,
+   "filings_12m": 0,
+   "filings_prev_12m": 0,
    "sources": [
     "PATOffice",
     "SalesViewer",
-    "Webflow"
+    "Webflow",
+    "HubSpot"
    ],
    "hubspot": {
-    "status": "neu"
+    "status": "kontaktiert",
+    "channel": "Messe",
+    "days_ago": 120,
+    "role": "Patentanwalt"
    },
    "fit": 50,
-   "timing": 36,
-   "total": 86,
+   "timing": 46,
+   "total": 96,
    "why_now": [
-    "Webflow-Formular: Webinar-Anmeldung",
-    "1 Website-Besuch in 30 Tagen",
-    "Wettbewerber mit 6 neuen Anmeldungen im eigenen Produktfeld"
+    "Webflow-Formular: Demo angefragt",
+    "4 Website-Besuche in 30 Tagen, u. a. Preisseite",
+    "9 Einspruchsverfahren in 12 Monaten"
    ],
    "personas": [
     {
-     "key": "clevel",
-     "name": "C-Level",
-     "landingpage": "/geschaeftsfuehrung",
-     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Talheim%20Kunststofftechnik%20AG%22%20AND%20%28%22CEO%22%20OR%20%22CTO%22%20OR%20%22Gesch%C3%A4ftsf%C3%BChrer%22%29",
+     "key": "lawfirm",
+     "name": "Kanzleien",
+     "landingpage": "/kanzleien",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Wendorf%20Birkenfeld%20Patentanw%C3%A4lte%20PartG%20mbB%22%20AND%20%28%22Patentanwalt%22%20OR%20%22Partner%22%29",
      "opener": {
       "subject": "Ihre Anfrage bei PATOffice",
-      "email": "{anrede},\n\nSie haben sich kürzlich für unser Webinar angemeldet. Danke dafür! Mit PATOffice wissen Sie, was Ihre Wettbewerber entwickeln – auch ohne eigene Patentabteilung.\n\nWer kümmert sich bei Ihnen heute darum, was Wettbewerber anmelden? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Talheim Kunststofftechnik AG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
+      "email": "{anrede},\n\nSie haben kürzlich auf unserer Website eine Demo angefragt. Danke dafür! Mit PATOffice betreuen Sie das Monitoring jedes Mandanten in einem eigenen Bereich – als zusätzlicher Service Ihrer Kanzlei.\n\nWie bieten Sie Ihren Mandanten heute Überwachung an – manuell oder mit einem Tool? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Wendorf Birkenfeld Patentanwälte PartG mbB aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
       "phone": [
        [
         "Einstieg",
-        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Sie haben sich kürzlich für unser Webinar angemeldet. Danke dafür!"
+        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Sie haben kürzlich auf unserer Website eine Demo angefragt. Danke dafür!"
        ],
        [
         "Frage",
-        "Wer kümmert sich bei Ihnen heute darum, was Wettbewerber anmelden?"
+        "Wie bieten Sie Ihren Mandanten heute Überwachung an – manuell oder mit einem Tool?"
        ],
        [
         "Nutzen",
-        "Mit PATOffice wissen Sie, was Ihre Wettbewerber entwickeln – auch ohne eigene Patentabteilung."
+        "Mit PATOffice betreuen Sie das Monitoring jedes Mandanten in einem eigenen Bereich – als zusätzlicher Service Ihrer Kanzlei."
        ],
        [
         "Termin",
@@ -176,57 +71,30 @@
        ],
        [
         "Einwand",
-        "„Dafür haben wir keine Kapazität.“ – Genau dafür ist es gebaut: PATOffice übernimmt die Beobachtung, Sie bekommen nur das Relevante."
-       ]
-      ]
-     }
-    },
-    {
-     "key": "rnd",
-     "name": "R&D",
-     "landingpage": "/forschung-entwicklung",
-     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Talheim%20Kunststofftechnik%20AG%22%20AND%20%28%22Head%20of%20R%26D%22%20OR%20%22Leiter%20Entwicklung%22%20OR%20%22F%26E%20Leiter%22%29",
-     "opener": {
-      "subject": "Ihre Anfrage bei PATOffice",
-      "email": "{anrede},\n\nSie haben sich kürzlich für unser Webinar angemeldet. Danke dafür! Mit PATOffice sehen Ihre Entwicklungsteams vor Projektstart, wo das Feld schon belegt ist und wo Freiraum bleibt.\n\nWie prüfen Sie heute, ob eine neue Entwicklungsrichtung schon von anderen besetzt ist? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Talheim Kunststofftechnik AG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
-      "phone": [
-       [
-        "Einstieg",
-        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Sie haben sich kürzlich für unser Webinar angemeldet. Danke dafür!"
-       ],
-       [
-        "Frage",
-        "Wie prüfen Sie heute, ob eine neue Entwicklungsrichtung schon von anderen besetzt ist?"
-       ],
-       [
-        "Nutzen",
-        "Mit PATOffice sehen Ihre Entwicklungsteams vor Projektstart, wo das Feld schon belegt ist und wo Freiraum bleibt."
-       ],
-       [
-        "Termin",
-        "Darf ich Ihnen das in 20 Minuten an Ihren eigenen Feldern zeigen – passt Ihnen eher Dienstag oder Donnerstag?"
-       ],
-       [
-        "Einwand",
-        "„Das macht bei uns die Patentabteilung.“ – Genau – PATOffice bringt deren Ergebnisse direkt zu den Entwicklungsteams, ohne Umweg über Anfragen."
+        "„Das machen wir mit unseren eigenen Recherchen.“ – Dann spart PATOffice Ihnen die Routine und Sie können das Monitoring als festen Service abrechnen."
        ]
       ]
      }
     }
    ],
    "signals": [
-    "competitor",
+    "opposition",
     "visit",
+    "pricing",
     "form"
    ],
    "intent": {
-    "visits": 1,
-    "pricing": false,
-    "form": "Webinar-Anmeldung"
+    "visits": 4,
+    "pricing": true,
+    "form": "Demo angefragt"
    },
-   "domain": "talheim-beispiel.example",
+   "domain": "wendorf-beispiel.example",
    "change": {
-    "new": true
+    "delta": 38,
+    "added": [
+     "Webflow-Formular: Demo angefragt",
+     "4 Website-Besuche in 30 Tagen, u. a. Preisseite"
+    ]
    }
   },
   {
@@ -241,24 +109,21 @@
    "filings_prev_12m": 15,
    "sources": [
     "PATOffice",
-    "SalesViewer",
-    "HubSpot"
+    "Webflow"
    ],
    "hubspot": {
-    "status": "kontaktiert",
-    "channel": "Messe",
-    "days_ago": 120,
-    "role": "Geschäftsführung"
+    "status": "neu"
    },
    "fit": 45,
-   "timing": 40,
-   "total": 85,
+   "timing": 50,
+   "total": 95,
    "why_now": [
-    "1 Website-Besuch in 30 Tagen",
+    "Webflow-Formular: Webinar-Anmeldung",
+    "Erste europäische Anmeldung (EP/PCT) im Sep. 2026 – bisher nur national",
+    "3 Erfinder:innen neu im Haus, zuvor bei anderen Anmeldern",
     "Anmeldungen +100 % ggü. Vorjahr (15 → 30)",
     "2 neue Technikfelder (CPC) seit 2025",
-    "Wettbewerber mit 6 neuen Anmeldungen im eigenen Produktfeld",
-    "Stellenanzeige für Patent-/IP-Rolle"
+    "Wettbewerber mit 6 neuen Anmeldungen im eigenen Produktfeld"
    ],
    "personas": [
     {
@@ -267,12 +132,12 @@
      "landingpage": "/geschaeftsfuehrung",
      "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Iselin%20Hydraulik%20GmbH%22%20AND%20%28%22CEO%22%20OR%20%22CTO%22%20OR%20%22Gesch%C3%A4ftsf%C3%BChrer%22%29",
      "opener": {
-      "subject": "30 Anmeldungen in zwölf Monaten",
-      "email": "{anrede},\n\nIselin Hydraulik GmbH hat die Patentanmeldungen in den letzten zwölf Monaten von 15 auf 30 gesteigert – das ist ein deutliches Signal. Mit PATOffice wissen Sie, was Ihre Wettbewerber entwickeln – auch ohne eigene Patentabteilung.\n\nWer kümmert sich bei Ihnen heute darum, was Wettbewerber anmelden? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Iselin Hydraulik GmbH aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
+      "subject": "Ihre Anfrage bei PATOffice",
+      "email": "{anrede},\n\nSie haben sich kürzlich für unser Webinar angemeldet. Danke dafür! Mit PATOffice wissen Sie, was Ihre Wettbewerber entwickeln – auch ohne eigene Patentabteilung.\n\nWer kümmert sich bei Ihnen heute darum, was Wettbewerber anmelden? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Iselin Hydraulik GmbH aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
       "phone": [
        [
         "Einstieg",
-        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Iselin Hydraulik GmbH hat die Patentanmeldungen in den letzten zwölf Monaten von 15 auf 30 gesteigert – das ist ein deutliches Signal."
+        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Sie haben sich kürzlich für unser Webinar angemeldet. Danke dafür!"
        ],
        [
         "Frage",
@@ -299,12 +164,12 @@
      "landingpage": "/strategie-innovation",
      "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Iselin%20Hydraulik%20GmbH%22%20AND%20%28%22Head%20of%20Innovation%22%20OR%20%22Technologiescouting%22%20OR%20%22Strategie%22%29",
      "opener": {
-      "subject": "30 Anmeldungen in zwölf Monaten",
-      "email": "{anrede},\n\nIselin Hydraulik GmbH hat die Patentanmeldungen in den letzten zwölf Monaten von 15 auf 30 gesteigert – das ist ein deutliches Signal. Mit PATOffice bewerten Sie Technologiefelder früh: wer wo anmeldet und wo neue Cluster entstehen.\n\nWie identifizieren Sie heute neue Technologiefelder, bevor sie im Markt sichtbar sind? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Iselin Hydraulik GmbH aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
+      "subject": "Ihre Anfrage bei PATOffice",
+      "email": "{anrede},\n\nSie haben sich kürzlich für unser Webinar angemeldet. Danke dafür! Mit PATOffice bewerten Sie Technologiefelder früh: wer wo anmeldet und wo neue Cluster entstehen.\n\nWie identifizieren Sie heute neue Technologiefelder, bevor sie im Markt sichtbar sind? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Iselin Hydraulik GmbH aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
       "phone": [
        [
         "Einstieg",
-        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Iselin Hydraulik GmbH hat die Patentanmeldungen in den letzten zwölf Monaten von 15 auf 30 gesteigert – das ist ein deutliches Signal."
+        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Sie haben sich kürzlich für unser Webinar angemeldet. Danke dafür!"
        ],
        [
         "Frage",
@@ -330,63 +195,77 @@
     "growth",
     "new_fields",
     "competitor",
-    "visit",
-    "hiring"
+    "form",
+    "first_filer",
+    "inventors"
    ],
    "intent": {
-    "visits": 1,
+    "visits": 0,
     "pricing": false,
-    "form": null
+    "form": "Webinar-Anmeldung"
    },
-   "domain": "iselin-beispiel.example"
+   "domain": "iselin-beispiel.example",
+   "change": {
+    "delta": 8,
+    "added": [
+     "Webflow-Formular: Webinar-Anmeldung",
+     "3 Erfinder:innen neu im Haus, zuvor bei anderen Anmeldern"
+    ]
+   }
   },
   {
-   "id": "co-028",
-   "name": "Fichtel Leistungselektronik GmbH & Co. KG",
+   "id": "co-042",
+   "name": "Holzer Medizintechnik AG",
    "segment": "industrie",
-   "industry": "Elektrotechnik",
-   "city": "Augsburg",
+   "industry": "Medizintechnik",
+   "city": "Ulm",
    "country": "DE",
    "employees": 180,
-   "filings_12m": 27,
-   "filings_prev_12m": 24,
+   "filings_12m": 29,
+   "filings_prev_12m": 18,
    "sources": [
     "PATOffice",
-    "SalesViewer"
+    "Webflow",
+    "HubSpot"
    ],
    "hubspot": {
-    "status": "neu"
+    "status": "kontaktiert",
+    "channel": "Messe",
+    "days_ago": 310,
+    "role": "Geschäftsführung"
    },
    "fit": 45,
-   "timing": 38,
-   "total": 83,
+   "timing": 50,
+   "total": 95,
    "why_now": [
-    "7 Website-Besuche in 30 Tagen, u. a. Preisseite",
+    "Webflow-Formular: Kontaktformular",
+    "Erste europäische Anmeldung (EP/PCT) im Nov. 2026 – bisher nur national",
+    "2 Erfinder:innen neu im Haus, zuvor bei anderen Anmeldern",
+    "Anmeldungen +61 % ggü. Vorjahr (18 → 29)",
     "1 Einspruchsverfahren in 12 Monaten",
-    "3 neue Technikfelder (CPC) seit 2025",
-    "Stellenanzeige für Patent-/IP-Rolle"
+    "3 neue Technikfelder (CPC) seit 2025"
    ],
    "personas": [
     {
-     "key": "ip",
-     "name": "IP",
-     "landingpage": "/ip",
-     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Fichtel%20Leistungselektronik%20GmbH%20%26%20Co.%20KG%22%20AND%20%28%22Patentabteilung%22%20OR%20%22Leiter%20Patente%22%20OR%20%22IP%20Manager%22%20OR%20%22Patentingenieur%22%29",
+     "key": "clevel",
+     "name": "C-Level",
+     "landingpage": "/geschaeftsfuehrung",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Holzer%20Medizintechnik%20AG%22%20AND%20%28%22CEO%22%20OR%20%22CTO%22%20OR%20%22Gesch%C3%A4ftsf%C3%BChrer%22%29",
      "opener": {
-      "subject": "Einsprüche früher kommen sehen",
-      "email": "{anrede},\n\nSie waren zuletzt an 1 Einspruchsverfahren beteiligt. Mit PATOffice sehen Sie neue Anmeldungen und Einsprüche in Ihren Feldern, bevor sie zum Problem werden – ohne manuelle Recherche.\n\nWie behalten Sie aktuell neue Anmeldungen Ihrer Wettbewerber im Blick? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Fichtel Leistungselektronik GmbH & Co. KG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
+      "subject": "Ihre Anfrage bei PATOffice",
+      "email": "{anrede},\n\nSie haben uns kürzlich über das Kontaktformular geschrieben. Danke dafür! Mit PATOffice wissen Sie, was Ihre Wettbewerber entwickeln – auch ohne eigene Patentabteilung.\n\nWer kümmert sich bei Ihnen heute darum, was Wettbewerber anmelden? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Holzer Medizintechnik AG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
       "phone": [
        [
         "Einstieg",
-        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Sie waren zuletzt an 1 Einspruchsverfahren beteiligt."
+        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Sie haben uns kürzlich über das Kontaktformular geschrieben. Danke dafür!"
        ],
        [
         "Frage",
-        "Wie behalten Sie aktuell neue Anmeldungen Ihrer Wettbewerber im Blick?"
+        "Wer kümmert sich bei Ihnen heute darum, was Wettbewerber anmelden?"
        ],
        [
         "Nutzen",
-        "Mit PATOffice sehen Sie neue Anmeldungen und Einsprüche in Ihren Feldern, bevor sie zum Problem werden – ohne manuelle Recherche."
+        "Mit PATOffice wissen Sie, was Ihre Wettbewerber entwickeln – auch ohne eigene Patentabteilung."
        ],
        [
         "Termin",
@@ -394,7 +273,7 @@
        ],
        [
         "Einwand",
-        "„Wir haben schon eine Recherche-Datenbank.“ – Verstehe. PATOffice ersetzt die Datenbank nicht, sondern sagt Ihnen jeden Morgen, was sich in Ihren Feldern geändert hat."
+        "„Dafür haben wir keine Kapazität.“ – Genau dafür ist es gebaut: PATOffice übernimmt die Beobachtung, Sie bekommen nur das Relevante."
        ]
       ]
      }
@@ -403,14 +282,14 @@
      "key": "strategy",
      "name": "Strategie/Innovation",
      "landingpage": "/strategie-innovation",
-     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Fichtel%20Leistungselektronik%20GmbH%20%26%20Co.%20KG%22%20AND%20%28%22Head%20of%20Innovation%22%20OR%20%22Technologiescouting%22%20OR%20%22Strategie%22%29",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Holzer%20Medizintechnik%20AG%22%20AND%20%28%22Head%20of%20Innovation%22%20OR%20%22Technologiescouting%22%20OR%20%22Strategie%22%29",
      "opener": {
-      "subject": "Einsprüche früher kommen sehen",
-      "email": "{anrede},\n\nSie waren zuletzt an 1 Einspruchsverfahren beteiligt. Mit PATOffice bewerten Sie Technologiefelder früh: wer wo anmeldet und wo neue Cluster entstehen.\n\nWie identifizieren Sie heute neue Technologiefelder, bevor sie im Markt sichtbar sind? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Fichtel Leistungselektronik GmbH & Co. KG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
+      "subject": "Ihre Anfrage bei PATOffice",
+      "email": "{anrede},\n\nSie haben uns kürzlich über das Kontaktformular geschrieben. Danke dafür! Mit PATOffice bewerten Sie Technologiefelder früh: wer wo anmeldet und wo neue Cluster entstehen.\n\nWie identifizieren Sie heute neue Technologiefelder, bevor sie im Markt sichtbar sind? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Holzer Medizintechnik AG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
       "phone": [
        [
         "Einstieg",
-        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Sie waren zuletzt an 1 Einspruchsverfahren beteiligt."
+        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Sie haben uns kürzlich über das Kontaktformular geschrieben. Danke dafür!"
        ],
        [
         "Frage",
@@ -433,130 +312,19 @@
     }
    ],
    "signals": [
+    "growth",
     "opposition",
     "new_fields",
-    "visit",
-    "pricing",
-    "hiring"
+    "form",
+    "first_filer",
+    "inventors"
    ],
    "intent": {
-    "visits": 7,
-    "pricing": true,
-    "form": null
+    "visits": 0,
+    "pricing": false,
+    "form": "Kontaktformular"
    },
-   "domain": "fichtel-beispiel.example",
-   "change": {
-    "new": true
-   }
-  },
-  {
-   "id": "co-001",
-   "name": "Brenner Antriebstechnik GmbH",
-   "segment": "industrie",
-   "industry": "Maschinenbau",
-   "city": "Nürnberg",
-   "country": "DE",
-   "employees": 4800,
-   "filings_12m": 14,
-   "filings_prev_12m": 12,
-   "sources": [
-    "PATOffice",
-    "SalesViewer"
-   ],
-   "hubspot": {
-    "status": "neu"
-   },
-   "fit": 44,
-   "timing": 38,
-   "total": 82,
-   "why_now": [
-    "2 Website-Besuche in 30 Tagen, u. a. Preisseite",
-    "2 Einspruchsverfahren in 12 Monaten",
-    "2 neue Technikfelder (CPC) seit 2025",
-    "Stellenanzeige für Patent-/IP-Rolle"
-   ],
-   "personas": [
-    {
-     "key": "ip",
-     "name": "IP",
-     "landingpage": "/ip",
-     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Brenner%20Antriebstechnik%20GmbH%22%20AND%20%28%22Patentabteilung%22%20OR%20%22Leiter%20Patente%22%20OR%20%22IP%20Manager%22%20OR%20%22Patentingenieur%22%29",
-     "opener": {
-      "subject": "Einsprüche früher kommen sehen",
-      "email": "{anrede},\n\nSie waren zuletzt an 2 Einspruchsverfahren beteiligt. Mit PATOffice sehen Sie neue Anmeldungen und Einsprüche in Ihren Feldern, bevor sie zum Problem werden – ohne manuelle Recherche.\n\nWie behalten Sie aktuell neue Anmeldungen Ihrer Wettbewerber im Blick? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Brenner Antriebstechnik GmbH aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
-      "phone": [
-       [
-        "Einstieg",
-        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Sie waren zuletzt an 2 Einspruchsverfahren beteiligt."
-       ],
-       [
-        "Frage",
-        "Wie behalten Sie aktuell neue Anmeldungen Ihrer Wettbewerber im Blick?"
-       ],
-       [
-        "Nutzen",
-        "Mit PATOffice sehen Sie neue Anmeldungen und Einsprüche in Ihren Feldern, bevor sie zum Problem werden – ohne manuelle Recherche."
-       ],
-       [
-        "Termin",
-        "Darf ich Ihnen das in 20 Minuten an Ihren eigenen Feldern zeigen – passt Ihnen eher Dienstag oder Donnerstag?"
-       ],
-       [
-        "Einwand",
-        "„Wir haben schon eine Recherche-Datenbank.“ – Verstehe. PATOffice ersetzt die Datenbank nicht, sondern sagt Ihnen jeden Morgen, was sich in Ihren Feldern geändert hat."
-       ]
-      ]
-     }
-    },
-    {
-     "key": "strategy",
-     "name": "Strategie/Innovation",
-     "landingpage": "/strategie-innovation",
-     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Brenner%20Antriebstechnik%20GmbH%22%20AND%20%28%22Head%20of%20Innovation%22%20OR%20%22Technologiescouting%22%20OR%20%22Strategie%22%29",
-     "opener": {
-      "subject": "Einsprüche früher kommen sehen",
-      "email": "{anrede},\n\nSie waren zuletzt an 2 Einspruchsverfahren beteiligt. Mit PATOffice bewerten Sie Technologiefelder früh: wer wo anmeldet und wo neue Cluster entstehen.\n\nWie identifizieren Sie heute neue Technologiefelder, bevor sie im Markt sichtbar sind? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Brenner Antriebstechnik GmbH aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
-      "phone": [
-       [
-        "Einstieg",
-        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Sie waren zuletzt an 2 Einspruchsverfahren beteiligt."
-       ],
-       [
-        "Frage",
-        "Wie identifizieren Sie heute neue Technologiefelder, bevor sie im Markt sichtbar sind?"
-       ],
-       [
-        "Nutzen",
-        "Mit PATOffice bewerten Sie Technologiefelder früh: wer wo anmeldet und wo neue Cluster entstehen."
-       ],
-       [
-        "Termin",
-        "Darf ich Ihnen das in 20 Minuten an Ihren eigenen Feldern zeigen – passt Ihnen eher Dienstag oder Donnerstag?"
-       ],
-       [
-        "Einwand",
-        "„Dafür nutzen wir Marktstudien.“ – Patentdaten sind 18 Monate früher als jede Marktstudie – als Ergänzung, nicht als Ersatz."
-       ]
-      ]
-     }
-    }
-   ],
-   "signals": [
-    "opposition",
-    "new_fields",
-    "visit",
-    "pricing",
-    "hiring"
-   ],
-   "intent": {
-    "visits": 2,
-    "pricing": true,
-    "form": null
-   },
-   "domain": "brenner-beispiel.example",
-   "change": {
-    "new": true
-   }
+   "domain": "holzer-beispiel.example"
   },
   {
    "id": "co-021",
@@ -570,16 +338,19 @@
    "filings_prev_12m": 9,
    "sources": [
     "PATOffice",
+    "SalesViewer",
     "Webflow"
    ],
    "hubspot": {
     "status": "neu"
    },
    "fit": 43,
-   "timing": 38,
-   "total": 81,
+   "timing": 50,
+   "total": 93,
    "why_now": [
-    "Webflow-Formular: Kontaktformular",
+    "Webflow-Formular: Whitepaper „Patent-Monitoring im Mittelstand“",
+    "4 Website-Besuche in 30 Tagen",
+    "2 Erfinder:innen neu im Haus, zuvor bei anderen Anmeldern",
     "Anmeldungen +44 % ggü. Vorjahr (9 → 13)",
     "Wettbewerber mit 14 neuen Anmeldungen im eigenen Produktfeld"
    ],
@@ -591,11 +362,11 @@
      "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Wendorf%20Werkstofftechnik%20AG%22%20AND%20%28%22CEO%22%20OR%20%22CTO%22%20OR%20%22Gesch%C3%A4ftsf%C3%BChrer%22%29",
      "opener": {
       "subject": "Ihre Anfrage bei PATOffice",
-      "email": "{anrede},\n\nSie haben uns kürzlich über das Kontaktformular geschrieben. Danke dafür! Mit PATOffice wissen Sie, was Ihre Wettbewerber entwickeln – auch ohne eigene Patentabteilung.\n\nWer kümmert sich bei Ihnen heute darum, was Wettbewerber anmelden? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Wendorf Werkstofftechnik AG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
+      "email": "{anrede},\n\nSie haben kürzlich unser Whitepaper „Patent-Monitoring im Mittelstand“ heruntergeladen. Danke dafür! Mit PATOffice wissen Sie, was Ihre Wettbewerber entwickeln – auch ohne eigene Patentabteilung.\n\nWer kümmert sich bei Ihnen heute darum, was Wettbewerber anmelden? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Wendorf Werkstofftechnik AG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
       "phone": [
        [
         "Einstieg",
-        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Sie haben uns kürzlich über das Kontaktformular geschrieben. Danke dafür!"
+        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Sie haben kürzlich unser Whitepaper „Patent-Monitoring im Mittelstand“ heruntergeladen. Danke dafür!"
        ],
        [
         "Frage",
@@ -623,11 +394,11 @@
      "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Wendorf%20Werkstofftechnik%20AG%22%20AND%20%28%22Produktmanagement%22%20OR%20%22Portfolio%20Manager%22%20OR%20%22Head%20of%20Product%22%29",
      "opener": {
       "subject": "Ihre Anfrage bei PATOffice",
-      "email": "{anrede},\n\nSie haben uns kürzlich über das Kontaktformular geschrieben. Danke dafür! Mit PATOffice merken Sie, wenn Wettbewerber in Ihrem Produktfeld anmelden – und können früh in der Roadmap reagieren.\n\nWoran merken Sie heute, dass ein Wettbewerber in Ihr Produktfeld drängt? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Wendorf Werkstofftechnik AG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
+      "email": "{anrede},\n\nSie haben kürzlich unser Whitepaper „Patent-Monitoring im Mittelstand“ heruntergeladen. Danke dafür! Mit PATOffice merken Sie, wenn Wettbewerber in Ihrem Produktfeld anmelden – und können früh in der Roadmap reagieren.\n\nWoran merken Sie heute, dass ein Wettbewerber in Ihr Produktfeld drängt? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Wendorf Werkstofftechnik AG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
       "phone": [
        [
         "Einstieg",
-        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Sie haben uns kürzlich über das Kontaktformular geschrieben. Danke dafür!"
+        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Sie haben kürzlich unser Whitepaper „Patent-Monitoring im Mittelstand“ heruntergeladen. Danke dafür!"
        ],
        [
         "Frage",
@@ -652,63 +423,72 @@
    "signals": [
     "growth",
     "competitor",
-    "form"
+    "visit",
+    "form",
+    "inventors"
    ],
    "intent": {
-    "visits": 0,
+    "visits": 4,
     "pricing": false,
-    "form": "Kontaktformular"
+    "form": "Whitepaper „Patent-Monitoring im Mittelstand“"
    },
    "domain": "wendorf-beispiel.example",
    "change": {
-    "new": true
+    "delta": 19,
+    "added": [
+     "4 Website-Besuche in 30 Tagen",
+     "Anmeldungen +44 % ggü. Vorjahr (9 → 13)"
+    ]
    }
   },
   {
-   "id": "kz-005",
-   "name": "Wendorf Birkenfeld Patentanwälte PartG mbB",
-   "segment": "kanzlei",
-   "industry": "Patentkanzlei",
-   "city": "Nürnberg",
+   "id": "co-038",
+   "name": "Wallis Lasertechnik GmbH",
+   "segment": "industrie",
+   "industry": "Optik & Photonik",
+   "city": "Hannover",
    "country": "DE",
-   "employees": 70,
-   "filings_12m": 0,
-   "filings_prev_12m": 0,
+   "employees": 320,
+   "filings_12m": 26,
+   "filings_prev_12m": 13,
    "sources": [
     "PATOffice",
-    "SalesViewer"
+    "HubSpot"
    ],
    "hubspot": {
-    "status": "neu"
+    "status": "bekannt"
    },
    "fit": 50,
-   "timing": 26,
-   "total": 76,
+   "timing": 40,
+   "total": 90,
    "why_now": [
-    "4 Website-Besuche in 30 Tagen, u. a. Preisseite",
-    "9 Einspruchsverfahren in 12 Monaten"
+    "3 Erfinder:innen neu im Haus, zuvor bei anderen Anmeldern",
+    "Anmeldungen +100 % ggü. Vorjahr (13 → 26)",
+    "1 Einspruchsverfahren in 12 Monaten",
+    "Wettbewerber mit 9 neuen Anmeldungen im eigenen Produktfeld",
+    "Stellenanzeige für Patent-/IP-Rolle"
    ],
    "personas": [
     {
-     "key": "lawfirm",
-     "name": "Kanzleien",
-     "landingpage": "/kanzleien",
-     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Wendorf%20Birkenfeld%20Patentanw%C3%A4lte%20PartG%20mbB%22%20AND%20%28%22Patentanwalt%22%20OR%20%22Partner%22%29",
+     "key": "clevel",
+     "name": "C-Level",
+     "landingpage": "/geschaeftsfuehrung",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Wallis%20Lasertechnik%20GmbH%22%20AND%20%28%22CEO%22%20OR%20%22CTO%22%20OR%20%22Gesch%C3%A4ftsf%C3%BChrer%22%29",
      "opener": {
-      "subject": "Monitoring als Service für Ihre Mandanten",
-      "email": "{anrede},\n\nIhre Kanzlei vertritt im letzten Jahr rund 340 Anmeldungen – da steckt viel Überwachungsarbeit für Ihre Mandanten drin. Mit PATOffice betreuen Sie das Monitoring jedes Mandanten in einem eigenen Bereich – als zusätzlicher Service Ihrer Kanzlei.\n\nWie bieten Sie Ihren Mandanten heute Überwachung an – manuell oder mit einem Tool? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Wendorf Birkenfeld Patentanwälte PartG mbB aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
+      "subject": "26 Anmeldungen in zwölf Monaten",
+      "email": "{anrede},\n\nWallis Lasertechnik GmbH hat die Patentanmeldungen in den letzten zwölf Monaten von 13 auf 26 gesteigert – das ist ein deutliches Signal. Mit PATOffice wissen Sie, was Ihre Wettbewerber entwickeln – auch ohne eigene Patentabteilung.\n\nWer kümmert sich bei Ihnen heute darum, was Wettbewerber anmelden? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Wallis Lasertechnik GmbH aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
       "phone": [
        [
         "Einstieg",
-        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Ihre Kanzlei vertritt im letzten Jahr rund 340 Anmeldungen – da steckt viel Überwachungsarbeit für Ihre Mandanten drin."
+        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Wallis Lasertechnik GmbH hat die Patentanmeldungen in den letzten zwölf Monaten von 13 auf 26 gesteigert – das ist ein deutliches Signal."
        ],
        [
         "Frage",
-        "Wie bieten Sie Ihren Mandanten heute Überwachung an – manuell oder mit einem Tool?"
+        "Wer kümmert sich bei Ihnen heute darum, was Wettbewerber anmelden?"
        ],
        [
         "Nutzen",
-        "Mit PATOffice betreuen Sie das Monitoring jedes Mandanten in einem eigenen Bereich – als zusätzlicher Service Ihrer Kanzlei."
+        "Mit PATOffice wissen Sie, was Ihre Wettbewerber entwickeln – auch ohne eigene Patentabteilung."
        ],
        [
         "Termin",
@@ -716,23 +496,385 @@
        ],
        [
         "Einwand",
-        "„Das machen wir mit unseren eigenen Recherchen.“ – Dann spart PATOffice Ihnen die Routine und Sie können das Monitoring als festen Service abrechnen."
+        "„Dafür haben wir keine Kapazität.“ – Genau dafür ist es gebaut: PATOffice übernimmt die Beobachtung, Sie bekommen nur das Relevante."
+       ]
+      ]
+     }
+    },
+    {
+     "key": "product",
+     "name": "Produkt & Portfolio",
+     "landingpage": "/produkt-portfolio",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Wallis%20Lasertechnik%20GmbH%22%20AND%20%28%22Produktmanagement%22%20OR%20%22Portfolio%20Manager%22%20OR%20%22Head%20of%20Product%22%29",
+     "opener": {
+      "subject": "26 Anmeldungen in zwölf Monaten",
+      "email": "{anrede},\n\nWallis Lasertechnik GmbH hat die Patentanmeldungen in den letzten zwölf Monaten von 13 auf 26 gesteigert – das ist ein deutliches Signal. Mit PATOffice merken Sie, wenn Wettbewerber in Ihrem Produktfeld anmelden – und können früh in der Roadmap reagieren.\n\nWoran merken Sie heute, dass ein Wettbewerber in Ihr Produktfeld drängt? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Wallis Lasertechnik GmbH aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
+      "phone": [
+       [
+        "Einstieg",
+        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Wallis Lasertechnik GmbH hat die Patentanmeldungen in den letzten zwölf Monaten von 13 auf 26 gesteigert – das ist ein deutliches Signal."
+       ],
+       [
+        "Frage",
+        "Woran merken Sie heute, dass ein Wettbewerber in Ihr Produktfeld drängt?"
+       ],
+       [
+        "Nutzen",
+        "Mit PATOffice merken Sie, wenn Wettbewerber in Ihrem Produktfeld anmelden – und können früh in der Roadmap reagieren."
+       ],
+       [
+        "Termin",
+        "Darf ich Ihnen das in 20 Minuten an Ihren eigenen Feldern zeigen – passt Ihnen eher Dienstag oder Donnerstag?"
+       ],
+       [
+        "Einwand",
+        "„Das sehen wir am Markt.“ – Am Markt sehen Sie es nach Jahren, in den Anmeldungen nach Monaten – das ist der Vorsprung."
        ]
       ]
      }
     }
    ],
    "signals": [
+    "growth",
     "opposition",
-    "visit",
-    "pricing"
+    "competitor",
+    "hiring",
+    "inventors"
    ],
    "intent": {
-    "visits": 4,
+    "visits": 0,
+    "pricing": false,
+    "form": null
+   },
+   "domain": "wallis-beispiel.example"
+  },
+  {
+   "id": "co-000",
+   "name": "Albrecht Optik GmbH",
+   "segment": "industrie",
+   "industry": "Optik & Photonik",
+   "city": "Augsburg",
+   "country": "DE",
+   "employees": 4800,
+   "filings_12m": 15,
+   "filings_prev_12m": 10,
+   "sources": [
+    "PATOffice"
+   ],
+   "hubspot": {
+    "status": "neu"
+   },
+   "fit": 45,
+   "timing": 41,
+   "total": 86,
+   "why_now": [
+    "UPC-Verfahren seit Dez. 2026 (beklagt)",
+    "1 Erfinder:in neu im Haus, zuvor bei anderen Anmeldern",
+    "Anmeldungen +50 % ggü. Vorjahr (10 → 15)",
+    "3 neue Technikfelder (CPC) seit 2025"
+   ],
+   "personas": [
+    {
+     "key": "ip",
+     "name": "IP",
+     "landingpage": "/ip",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Albrecht%20Optik%20GmbH%22%20AND%20%28%22Patentabteilung%22%20OR%20%22Leiter%20Patente%22%20OR%20%22IP%20Manager%22%20OR%20%22Patentingenieur%22%29",
+     "opener": {
+      "subject": "Ihr Verfahren vor dem UPC",
+      "email": "{anrede},\n\nSie sind seit Dez. 2026 in ein Verfahren vor dem Einheitlichen Patentgericht eingebunden. In so einer Phase zählt jede Information über das Feld der Gegenseite. Mit PATOffice sehen Sie neue Anmeldungen und Einsprüche in Ihren Feldern, bevor sie zum Problem werden – ohne manuelle Recherche.\n\nWie behalten Sie aktuell neue Anmeldungen Ihrer Wettbewerber im Blick? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Albrecht Optik GmbH aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
+      "phone": [
+       [
+        "Einstieg",
+        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Sie sind seit Dez. 2026 in ein Verfahren vor dem Einheitlichen Patentgericht eingebunden. In so einer Phase zählt jede Information über das Feld der Gegenseite."
+       ],
+       [
+        "Frage",
+        "Wie behalten Sie aktuell neue Anmeldungen Ihrer Wettbewerber im Blick?"
+       ],
+       [
+        "Nutzen",
+        "Mit PATOffice sehen Sie neue Anmeldungen und Einsprüche in Ihren Feldern, bevor sie zum Problem werden – ohne manuelle Recherche."
+       ],
+       [
+        "Termin",
+        "Darf ich Ihnen das in 20 Minuten an Ihren eigenen Feldern zeigen – passt Ihnen eher Dienstag oder Donnerstag?"
+       ],
+       [
+        "Einwand",
+        "„Wir haben schon eine Recherche-Datenbank.“ – Verstehe. PATOffice ersetzt die Datenbank nicht, sondern sagt Ihnen jeden Morgen, was sich in Ihren Feldern geändert hat."
+       ]
+      ]
+     }
+    },
+    {
+     "key": "strategy",
+     "name": "Strategie/Innovation",
+     "landingpage": "/strategie-innovation",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Albrecht%20Optik%20GmbH%22%20AND%20%28%22Head%20of%20Innovation%22%20OR%20%22Technologiescouting%22%20OR%20%22Strategie%22%29",
+     "opener": {
+      "subject": "Ihr Verfahren vor dem UPC",
+      "email": "{anrede},\n\nSie sind seit Dez. 2026 in ein Verfahren vor dem Einheitlichen Patentgericht eingebunden. In so einer Phase zählt jede Information über das Feld der Gegenseite. Mit PATOffice bewerten Sie Technologiefelder früh: wer wo anmeldet und wo neue Cluster entstehen.\n\nWie identifizieren Sie heute neue Technologiefelder, bevor sie im Markt sichtbar sind? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Albrecht Optik GmbH aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
+      "phone": [
+       [
+        "Einstieg",
+        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Sie sind seit Dez. 2026 in ein Verfahren vor dem Einheitlichen Patentgericht eingebunden. In so einer Phase zählt jede Information über das Feld der Gegenseite."
+       ],
+       [
+        "Frage",
+        "Wie identifizieren Sie heute neue Technologiefelder, bevor sie im Markt sichtbar sind?"
+       ],
+       [
+        "Nutzen",
+        "Mit PATOffice bewerten Sie Technologiefelder früh: wer wo anmeldet und wo neue Cluster entstehen."
+       ],
+       [
+        "Termin",
+        "Darf ich Ihnen das in 20 Minuten an Ihren eigenen Feldern zeigen – passt Ihnen eher Dienstag oder Donnerstag?"
+       ],
+       [
+        "Einwand",
+        "„Dafür nutzen wir Marktstudien.“ – Patentdaten sind 18 Monate früher als jede Marktstudie – als Ergänzung, nicht als Ersatz."
+       ]
+      ]
+     }
+    }
+   ],
+   "signals": [
+    "growth",
+    "new_fields",
+    "upc",
+    "inventors"
+   ],
+   "intent": {
+    "visits": 0,
+    "pricing": false,
+    "form": null
+   },
+   "domain": "albrecht-beispiel.example",
+   "change": {
+    "delta": 25,
+    "added": [
+     "UPC-Verfahren seit Dez. 2026 (beklagt)",
+     "1 Erfinder:in neu im Haus, zuvor bei anderen Anmeldern",
+     "Anmeldungen +50 % ggü. Vorjahr (10 → 15)"
+    ]
+   }
+  },
+  {
+   "id": "co-030",
+   "name": "Hagedorn Batterietechnik AG",
+   "segment": "industrie",
+   "industry": "Energie",
+   "city": "Karlsruhe",
+   "country": "DE",
+   "employees": 180,
+   "filings_12m": 11,
+   "filings_prev_12m": 7,
+   "sources": [
+    "PATOffice",
+    "SalesViewer"
+   ],
+   "hubspot": {
+    "status": "neu"
+   },
+   "fit": 36,
+   "timing": 48,
+   "total": 84,
+   "why_now": [
+    "7 Website-Besuche in 30 Tagen, u. a. Preisseite",
+    "Erste europäische Anmeldung (EP/PCT) im Sep. 2026 – bisher nur national",
+    "Anmeldungen +57 % ggü. Vorjahr (7 → 11)",
+    "2 Einspruchsverfahren in 12 Monaten"
+   ],
+   "personas": [
+    {
+     "key": "clevel",
+     "name": "C-Level",
+     "landingpage": "/geschaeftsfuehrung",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Hagedorn%20Batterietechnik%20AG%22%20AND%20%28%22CEO%22%20OR%20%22CTO%22%20OR%20%22Gesch%C3%A4ftsf%C3%BChrer%22%29",
+     "opener": {
+      "subject": "Ihre erste europäische Anmeldung",
+      "email": "{anrede},\n\nHagedorn Batterietechnik AG hat im Sep. 2026 zum ersten Mal europäisch angemeldet – damit stehen Sie jetzt im Blickfeld internationaler Wettbewerber. Mit PATOffice wissen Sie, was Ihre Wettbewerber entwickeln – auch ohne eigene Patentabteilung.\n\nWer kümmert sich bei Ihnen heute darum, was Wettbewerber anmelden? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Hagedorn Batterietechnik AG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
+      "phone": [
+       [
+        "Einstieg",
+        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Hagedorn Batterietechnik AG hat im Sep. 2026 zum ersten Mal europäisch angemeldet – damit stehen Sie jetzt im Blickfeld internationaler Wettbewerber."
+       ],
+       [
+        "Frage",
+        "Wer kümmert sich bei Ihnen heute darum, was Wettbewerber anmelden?"
+       ],
+       [
+        "Nutzen",
+        "Mit PATOffice wissen Sie, was Ihre Wettbewerber entwickeln – auch ohne eigene Patentabteilung."
+       ],
+       [
+        "Termin",
+        "Darf ich Ihnen das in 20 Minuten an Ihren eigenen Feldern zeigen – passt Ihnen eher Dienstag oder Donnerstag?"
+       ],
+       [
+        "Einwand",
+        "„Dafür haben wir keine Kapazität.“ – Genau dafür ist es gebaut: PATOffice übernimmt die Beobachtung, Sie bekommen nur das Relevante."
+       ]
+      ]
+     }
+    },
+    {
+     "key": "rnd",
+     "name": "R&D",
+     "landingpage": "/forschung-entwicklung",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Hagedorn%20Batterietechnik%20AG%22%20AND%20%28%22Head%20of%20R%26D%22%20OR%20%22Leiter%20Entwicklung%22%20OR%20%22F%26E%20Leiter%22%29",
+     "opener": {
+      "subject": "Ihre erste europäische Anmeldung",
+      "email": "{anrede},\n\nHagedorn Batterietechnik AG hat im Sep. 2026 zum ersten Mal europäisch angemeldet – damit stehen Sie jetzt im Blickfeld internationaler Wettbewerber. Mit PATOffice sehen Ihre Entwicklungsteams vor Projektstart, wo das Feld schon belegt ist und wo Freiraum bleibt.\n\nWie prüfen Sie heute, ob eine neue Entwicklungsrichtung schon von anderen besetzt ist? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Hagedorn Batterietechnik AG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
+      "phone": [
+       [
+        "Einstieg",
+        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Hagedorn Batterietechnik AG hat im Sep. 2026 zum ersten Mal europäisch angemeldet – damit stehen Sie jetzt im Blickfeld internationaler Wettbewerber."
+       ],
+       [
+        "Frage",
+        "Wie prüfen Sie heute, ob eine neue Entwicklungsrichtung schon von anderen besetzt ist?"
+       ],
+       [
+        "Nutzen",
+        "Mit PATOffice sehen Ihre Entwicklungsteams vor Projektstart, wo das Feld schon belegt ist und wo Freiraum bleibt."
+       ],
+       [
+        "Termin",
+        "Darf ich Ihnen das in 20 Minuten an Ihren eigenen Feldern zeigen – passt Ihnen eher Dienstag oder Donnerstag?"
+       ],
+       [
+        "Einwand",
+        "„Das macht bei uns die Patentabteilung.“ – Genau – PATOffice bringt deren Ergebnisse direkt zu den Entwicklungsteams, ohne Umweg über Anfragen."
+       ]
+      ]
+     }
+    }
+   ],
+   "signals": [
+    "growth",
+    "opposition",
+    "visit",
+    "pricing",
+    "first_filer"
+   ],
+   "intent": {
+    "visits": 7,
     "pricing": true,
     "form": null
    },
-   "domain": "wendorf-beispiel.example"
+   "domain": "hagedorn-beispiel.example",
+   "change": {
+    "delta": 18,
+    "added": [
+     "7 Website-Besuche in 30 Tagen, u. a. Preisseite"
+    ]
+   }
+  },
+  {
+   "id": "co-005",
+   "name": "Grünwald Lasertechnik AG",
+   "segment": "industrie",
+   "industry": "Optik & Photonik",
+   "city": "Linz",
+   "country": "AT",
+   "employees": 9000,
+   "filings_12m": 28,
+   "filings_prev_12m": 20,
+   "sources": [
+    "PATOffice",
+    "SalesViewer",
+    "HubSpot"
+   ],
+   "hubspot": {
+    "status": "bekannt"
+   },
+   "fit": 50,
+   "timing": 30,
+   "total": 80,
+   "why_now": [
+    "7 Website-Besuche in 30 Tagen",
+    "1 Erfinder:in neu im Haus, zuvor bei anderen Anmeldern",
+    "Anmeldungen +40 % ggü. Vorjahr (20 → 28)"
+   ],
+   "personas": [
+    {
+     "key": "ip",
+     "name": "IP",
+     "landingpage": "/ip",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Gr%C3%BCnwald%20Lasertechnik%20AG%22%20AND%20%28%22Patentabteilung%22%20OR%20%22Leiter%20Patente%22%20OR%20%22IP%20Manager%22%20OR%20%22Patentingenieur%22%29",
+     "opener": {
+      "subject": "28 Anmeldungen in zwölf Monaten",
+      "email": "{anrede},\n\nGrünwald Lasertechnik AG hat die Patentanmeldungen in den letzten zwölf Monaten von 20 auf 28 gesteigert – das ist ein deutliches Signal. Mit PATOffice sehen Sie neue Anmeldungen und Einsprüche in Ihren Feldern, bevor sie zum Problem werden – ohne manuelle Recherche.\n\nWie behalten Sie aktuell neue Anmeldungen Ihrer Wettbewerber im Blick? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Grünwald Lasertechnik AG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
+      "phone": [
+       [
+        "Einstieg",
+        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Grünwald Lasertechnik AG hat die Patentanmeldungen in den letzten zwölf Monaten von 20 auf 28 gesteigert – das ist ein deutliches Signal."
+       ],
+       [
+        "Frage",
+        "Wie behalten Sie aktuell neue Anmeldungen Ihrer Wettbewerber im Blick?"
+       ],
+       [
+        "Nutzen",
+        "Mit PATOffice sehen Sie neue Anmeldungen und Einsprüche in Ihren Feldern, bevor sie zum Problem werden – ohne manuelle Recherche."
+       ],
+       [
+        "Termin",
+        "Darf ich Ihnen das in 20 Minuten an Ihren eigenen Feldern zeigen – passt Ihnen eher Dienstag oder Donnerstag?"
+       ],
+       [
+        "Einwand",
+        "„Wir haben schon eine Recherche-Datenbank.“ – Verstehe. PATOffice ersetzt die Datenbank nicht, sondern sagt Ihnen jeden Morgen, was sich in Ihren Feldern geändert hat."
+       ]
+      ]
+     }
+    },
+    {
+     "key": "rnd",
+     "name": "R&D",
+     "landingpage": "/forschung-entwicklung",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Gr%C3%BCnwald%20Lasertechnik%20AG%22%20AND%20%28%22Head%20of%20R%26D%22%20OR%20%22Leiter%20Entwicklung%22%20OR%20%22F%26E%20Leiter%22%29",
+     "opener": {
+      "subject": "28 Anmeldungen in zwölf Monaten",
+      "email": "{anrede},\n\nGrünwald Lasertechnik AG hat die Patentanmeldungen in den letzten zwölf Monaten von 20 auf 28 gesteigert – das ist ein deutliches Signal. Mit PATOffice sehen Ihre Entwicklungsteams vor Projektstart, wo das Feld schon belegt ist und wo Freiraum bleibt.\n\nWie prüfen Sie heute, ob eine neue Entwicklungsrichtung schon von anderen besetzt ist? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Grünwald Lasertechnik AG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
+      "phone": [
+       [
+        "Einstieg",
+        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Grünwald Lasertechnik AG hat die Patentanmeldungen in den letzten zwölf Monaten von 20 auf 28 gesteigert – das ist ein deutliches Signal."
+       ],
+       [
+        "Frage",
+        "Wie prüfen Sie heute, ob eine neue Entwicklungsrichtung schon von anderen besetzt ist?"
+       ],
+       [
+        "Nutzen",
+        "Mit PATOffice sehen Ihre Entwicklungsteams vor Projektstart, wo das Feld schon belegt ist und wo Freiraum bleibt."
+       ],
+       [
+        "Termin",
+        "Darf ich Ihnen das in 20 Minuten an Ihren eigenen Feldern zeigen – passt Ihnen eher Dienstag oder Donnerstag?"
+       ],
+       [
+        "Einwand",
+        "„Das macht bei uns die Patentabteilung.“ – Genau – PATOffice bringt deren Ergebnisse direkt zu den Entwicklungsteams, ohne Umweg über Anfragen."
+       ]
+      ]
+     }
+    }
+   ],
+   "signals": [
+    "growth",
+    "visit",
+    "inventors"
+   ],
+   "intent": {
+    "visits": 7,
+    "pricing": false,
+    "form": null
+   },
+   "domain": "gruenwald-beispiel.example"
   },
   {
    "id": "co-017",
@@ -752,13 +894,14 @@
     "status": "neu"
    },
    "fit": 44,
-   "timing": 30,
-   "total": 74,
+   "timing": 36,
+   "total": 80,
    "why_now": [
-    "1 Website-Besuch in 30 Tagen",
+    "7 Website-Besuche in 30 Tagen",
     "1 Einspruchsverfahren in 12 Monaten",
     "2 neue Technikfelder (CPC) seit 2025",
-    "Wettbewerber mit 14 neuen Anmeldungen im eigenen Produktfeld"
+    "Wettbewerber mit 14 neuen Anmeldungen im eigenen Produktfeld",
+    "Stellenanzeige für Patent-/IP-Rolle"
    ],
    "personas": [
     {
@@ -830,10 +973,11 @@
     "opposition",
     "new_fields",
     "competitor",
-    "visit"
+    "visit",
+    "hiring"
    ],
    "intent": {
-    "visits": 1,
+    "visits": 7,
     "pricing": false,
     "form": null
    },
@@ -843,50 +987,51 @@
    }
   },
   {
-   "id": "co-042",
-   "name": "Holzer Medizintechnik AG",
+   "id": "co-001",
+   "name": "Brenner Antriebstechnik GmbH",
    "segment": "industrie",
-   "industry": "Medizintechnik",
-   "city": "Ulm",
+   "industry": "Maschinenbau",
+   "city": "Nürnberg",
    "country": "DE",
-   "employees": 180,
-   "filings_12m": 29,
-   "filings_prev_12m": 18,
+   "employees": 4800,
+   "filings_12m": 14,
+   "filings_prev_12m": 12,
    "sources": [
-    "PATOffice"
+    "PATOffice",
+    "SalesViewer"
    ],
    "hubspot": {
     "status": "neu"
    },
-   "fit": 45,
-   "timing": 26,
-   "total": 71,
+   "fit": 44,
+   "timing": 32,
+   "total": 76,
    "why_now": [
-    "Anmeldungen +61 % ggü. Vorjahr (18 → 29)",
-    "1 Einspruchsverfahren in 12 Monaten",
-    "3 neue Technikfelder (CPC) seit 2025"
+    "7 Website-Besuche in 30 Tagen, u. a. Preisseite",
+    "2 Einspruchsverfahren in 12 Monaten",
+    "2 neue Technikfelder (CPC) seit 2025"
    ],
    "personas": [
     {
-     "key": "clevel",
-     "name": "C-Level",
-     "landingpage": "/geschaeftsfuehrung",
-     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Holzer%20Medizintechnik%20AG%22%20AND%20%28%22CEO%22%20OR%20%22CTO%22%20OR%20%22Gesch%C3%A4ftsf%C3%BChrer%22%29",
+     "key": "ip",
+     "name": "IP",
+     "landingpage": "/ip",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Brenner%20Antriebstechnik%20GmbH%22%20AND%20%28%22Patentabteilung%22%20OR%20%22Leiter%20Patente%22%20OR%20%22IP%20Manager%22%20OR%20%22Patentingenieur%22%29",
      "opener": {
-      "subject": "29 Anmeldungen in zwölf Monaten",
-      "email": "{anrede},\n\nHolzer Medizintechnik AG hat die Patentanmeldungen in den letzten zwölf Monaten von 18 auf 29 gesteigert – das ist ein deutliches Signal. Mit PATOffice wissen Sie, was Ihre Wettbewerber entwickeln – auch ohne eigene Patentabteilung.\n\nWer kümmert sich bei Ihnen heute darum, was Wettbewerber anmelden? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Holzer Medizintechnik AG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
+      "subject": "Einsprüche früher kommen sehen",
+      "email": "{anrede},\n\nSie waren zuletzt an 2 Einspruchsverfahren beteiligt. Mit PATOffice sehen Sie neue Anmeldungen und Einsprüche in Ihren Feldern, bevor sie zum Problem werden – ohne manuelle Recherche.\n\nWie behalten Sie aktuell neue Anmeldungen Ihrer Wettbewerber im Blick? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Brenner Antriebstechnik GmbH aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
       "phone": [
        [
         "Einstieg",
-        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Holzer Medizintechnik AG hat die Patentanmeldungen in den letzten zwölf Monaten von 18 auf 29 gesteigert – das ist ein deutliches Signal."
+        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Sie waren zuletzt an 2 Einspruchsverfahren beteiligt."
        ],
        [
         "Frage",
-        "Wer kümmert sich bei Ihnen heute darum, was Wettbewerber anmelden?"
+        "Wie behalten Sie aktuell neue Anmeldungen Ihrer Wettbewerber im Blick?"
        ],
        [
         "Nutzen",
-        "Mit PATOffice wissen Sie, was Ihre Wettbewerber entwickeln – auch ohne eigene Patentabteilung."
+        "Mit PATOffice sehen Sie neue Anmeldungen und Einsprüche in Ihren Feldern, bevor sie zum Problem werden – ohne manuelle Recherche."
        ],
        [
         "Termin",
@@ -894,7 +1039,7 @@
        ],
        [
         "Einwand",
-        "„Dafür haben wir keine Kapazität.“ – Genau dafür ist es gebaut: PATOffice übernimmt die Beobachtung, Sie bekommen nur das Relevante."
+        "„Wir haben schon eine Recherche-Datenbank.“ – Verstehe. PATOffice ersetzt die Datenbank nicht, sondern sagt Ihnen jeden Morgen, was sich in Ihren Feldern geändert hat."
        ]
       ]
      }
@@ -903,14 +1048,14 @@
      "key": "strategy",
      "name": "Strategie/Innovation",
      "landingpage": "/strategie-innovation",
-     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Holzer%20Medizintechnik%20AG%22%20AND%20%28%22Head%20of%20Innovation%22%20OR%20%22Technologiescouting%22%20OR%20%22Strategie%22%29",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Brenner%20Antriebstechnik%20GmbH%22%20AND%20%28%22Head%20of%20Innovation%22%20OR%20%22Technologiescouting%22%20OR%20%22Strategie%22%29",
      "opener": {
-      "subject": "29 Anmeldungen in zwölf Monaten",
-      "email": "{anrede},\n\nHolzer Medizintechnik AG hat die Patentanmeldungen in den letzten zwölf Monaten von 18 auf 29 gesteigert – das ist ein deutliches Signal. Mit PATOffice bewerten Sie Technologiefelder früh: wer wo anmeldet und wo neue Cluster entstehen.\n\nWie identifizieren Sie heute neue Technologiefelder, bevor sie im Markt sichtbar sind? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Holzer Medizintechnik AG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
+      "subject": "Einsprüche früher kommen sehen",
+      "email": "{anrede},\n\nSie waren zuletzt an 2 Einspruchsverfahren beteiligt. Mit PATOffice bewerten Sie Technologiefelder früh: wer wo anmeldet und wo neue Cluster entstehen.\n\nWie identifizieren Sie heute neue Technologiefelder, bevor sie im Markt sichtbar sind? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Brenner Antriebstechnik GmbH aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
       "phone": [
        [
         "Einstieg",
-        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Holzer Medizintechnik AG hat die Patentanmeldungen in den letzten zwölf Monaten von 18 auf 29 gesteigert – das ist ein deutliches Signal."
+        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Sie waren zuletzt an 2 Einspruchsverfahren beteiligt."
        ],
        [
         "Frage",
@@ -933,136 +1078,34 @@
     }
    ],
    "signals": [
-    "growth",
     "opposition",
-    "new_fields"
-   ],
-   "intent": {
-    "visits": 0,
-    "pricing": false,
-    "form": null
-   },
-   "domain": "holzer-beispiel.example"
-  },
-  {
-   "id": "co-006",
-   "name": "Hollmann Sensorik GmbH & Co. KG",
-   "segment": "industrie",
-   "industry": "Elektrotechnik",
-   "city": "Regensburg",
-   "country": "DE",
-   "employees": 9000,
-   "filings_12m": 31,
-   "filings_prev_12m": 31,
-   "sources": [
-    "PATOffice",
-    "HubSpot"
-   ],
-   "hubspot": {
-    "status": "kontaktiert",
-    "channel": "LinkedIn",
-    "days_ago": 120,
-    "role": "Leitung Patente"
-   },
-   "fit": 50,
-   "timing": 18,
-   "total": 68,
-   "why_now": [
-    "3 neue Technikfelder (CPC) seit 2025",
-    "Wettbewerber mit 9 neuen Anmeldungen im eigenen Produktfeld",
-    "Stellenanzeige für Patent-/IP-Rolle"
-   ],
-   "personas": [
-    {
-     "key": "ip",
-     "name": "IP",
-     "landingpage": "/ip",
-     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Hollmann%20Sensorik%20GmbH%20%26%20Co.%20KG%22%20AND%20%28%22Patentabteilung%22%20OR%20%22Leiter%20Patente%22%20OR%20%22IP%20Manager%22%20OR%20%22Patentingenieur%22%29",
-     "opener": {
-      "subject": "Neue Anmeldungen in Ihrem Produktfeld",
-      "email": "{anrede},\n\nIn Ihrem Produktfeld sind zuletzt 9 neue Anmeldungen von Wettbewerbern erschienen. Mit PATOffice sehen Sie neue Anmeldungen und Einsprüche in Ihren Feldern, bevor sie zum Problem werden – ohne manuelle Recherche.\n\nWie behalten Sie aktuell neue Anmeldungen Ihrer Wettbewerber im Blick? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Hollmann Sensorik GmbH & Co. KG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
-      "phone": [
-       [
-        "Einstieg",
-        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: In Ihrem Produktfeld sind zuletzt 9 neue Anmeldungen von Wettbewerbern erschienen."
-       ],
-       [
-        "Frage",
-        "Wie behalten Sie aktuell neue Anmeldungen Ihrer Wettbewerber im Blick?"
-       ],
-       [
-        "Nutzen",
-        "Mit PATOffice sehen Sie neue Anmeldungen und Einsprüche in Ihren Feldern, bevor sie zum Problem werden – ohne manuelle Recherche."
-       ],
-       [
-        "Termin",
-        "Darf ich Ihnen das in 20 Minuten an Ihren eigenen Feldern zeigen – passt Ihnen eher Dienstag oder Donnerstag?"
-       ],
-       [
-        "Einwand",
-        "„Wir haben schon eine Recherche-Datenbank.“ – Verstehe. PATOffice ersetzt die Datenbank nicht, sondern sagt Ihnen jeden Morgen, was sich in Ihren Feldern geändert hat."
-       ]
-      ]
-     }
-    },
-    {
-     "key": "product",
-     "name": "Produkt & Portfolio",
-     "landingpage": "/produkt-portfolio",
-     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Hollmann%20Sensorik%20GmbH%20%26%20Co.%20KG%22%20AND%20%28%22Produktmanagement%22%20OR%20%22Portfolio%20Manager%22%20OR%20%22Head%20of%20Product%22%29",
-     "opener": {
-      "subject": "Neue Anmeldungen in Ihrem Produktfeld",
-      "email": "{anrede},\n\nIn Ihrem Produktfeld sind zuletzt 9 neue Anmeldungen von Wettbewerbern erschienen. Mit PATOffice merken Sie, wenn Wettbewerber in Ihrem Produktfeld anmelden – und können früh in der Roadmap reagieren.\n\nWoran merken Sie heute, dass ein Wettbewerber in Ihr Produktfeld drängt? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Hollmann Sensorik GmbH & Co. KG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
-      "phone": [
-       [
-        "Einstieg",
-        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: In Ihrem Produktfeld sind zuletzt 9 neue Anmeldungen von Wettbewerbern erschienen."
-       ],
-       [
-        "Frage",
-        "Woran merken Sie heute, dass ein Wettbewerber in Ihr Produktfeld drängt?"
-       ],
-       [
-        "Nutzen",
-        "Mit PATOffice merken Sie, wenn Wettbewerber in Ihrem Produktfeld anmelden – und können früh in der Roadmap reagieren."
-       ],
-       [
-        "Termin",
-        "Darf ich Ihnen das in 20 Minuten an Ihren eigenen Feldern zeigen – passt Ihnen eher Dienstag oder Donnerstag?"
-       ],
-       [
-        "Einwand",
-        "„Das sehen wir am Markt.“ – Am Markt sehen Sie es nach Jahren, in den Anmeldungen nach Monaten – das ist der Vorsprung."
-       ]
-      ]
-     }
-    }
-   ],
-   "signals": [
     "new_fields",
-    "competitor",
-    "hiring"
+    "visit",
+    "pricing"
    ],
    "intent": {
-    "visits": 0,
-    "pricing": false,
+    "visits": 7,
+    "pricing": true,
     "form": null
    },
-   "domain": "hollmann-beispiel.example",
+   "domain": "brenner-beispiel.example",
    "change": {
-    "new": true
+    "delta": 18,
+    "added": [
+     "7 Website-Besuche in 30 Tagen, u. a. Preisseite"
+    ]
    }
   },
   {
-   "id": "co-009",
-   "name": "Kranich Werkstofftechnik GmbH & Co. KG",
+   "id": "co-037",
+   "name": "Steinach Batterietechnik GmbH & Co. KG",
    "segment": "industrie",
-   "industry": "Chemie",
-   "city": "Regensburg",
+   "industry": "Energie",
+   "city": "Stuttgart",
    "country": "DE",
-   "employees": 9000,
-   "filings_12m": 11,
-   "filings_prev_12m": 11,
+   "employees": 4800,
+   "filings_12m": 24,
+   "filings_prev_12m": 24,
    "sources": [
     "PATOffice",
     "SalesViewer"
@@ -1070,26 +1113,27 @@
    "hubspot": {
     "status": "neu"
    },
-   "fit": 41,
+   "fit": 50,
    "timing": 26,
-   "total": 67,
+   "total": 76,
    "why_now": [
-    "4 Website-Besuche in 30 Tagen, u. a. Preisseite",
-    "3 Einspruchsverfahren in 12 Monaten"
+    "4 Website-Besuche in 30 Tagen",
+    "3 Erfinder:innen neu im Haus, zuvor bei anderen Anmeldern",
+    "2 Einspruchsverfahren in 12 Monaten"
    ],
    "personas": [
     {
      "key": "ip",
      "name": "IP",
      "landingpage": "/ip",
-     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Kranich%20Werkstofftechnik%20GmbH%20%26%20Co.%20KG%22%20AND%20%28%22Patentabteilung%22%20OR%20%22Leiter%20Patente%22%20OR%20%22IP%20Manager%22%20OR%20%22Patentingenieur%22%29",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Steinach%20Batterietechnik%20GmbH%20%26%20Co.%20KG%22%20AND%20%28%22Patentabteilung%22%20OR%20%22Leiter%20Patente%22%20OR%20%22IP%20Manager%22%20OR%20%22Patentingenieur%22%29",
      "opener": {
       "subject": "Einsprüche früher kommen sehen",
-      "email": "{anrede},\n\nSie waren zuletzt an 3 Einspruchsverfahren beteiligt. Mit PATOffice sehen Sie neue Anmeldungen und Einsprüche in Ihren Feldern, bevor sie zum Problem werden – ohne manuelle Recherche.\n\nWie behalten Sie aktuell neue Anmeldungen Ihrer Wettbewerber im Blick? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Kranich Werkstofftechnik GmbH & Co. KG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
+      "email": "{anrede},\n\nSie waren zuletzt an 2 Einspruchsverfahren beteiligt. Mit PATOffice sehen Sie neue Anmeldungen und Einsprüche in Ihren Feldern, bevor sie zum Problem werden – ohne manuelle Recherche.\n\nWie behalten Sie aktuell neue Anmeldungen Ihrer Wettbewerber im Blick? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Steinach Batterietechnik GmbH & Co. KG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
       "phone": [
        [
         "Einstieg",
-        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Sie waren zuletzt an 3 Einspruchsverfahren beteiligt."
+        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Sie waren zuletzt an 2 Einspruchsverfahren beteiligt."
        ],
        [
         "Frage",
@@ -1114,14 +1158,14 @@
      "key": "rnd",
      "name": "R&D",
      "landingpage": "/forschung-entwicklung",
-     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Kranich%20Werkstofftechnik%20GmbH%20%26%20Co.%20KG%22%20AND%20%28%22Head%20of%20R%26D%22%20OR%20%22Leiter%20Entwicklung%22%20OR%20%22F%26E%20Leiter%22%29",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Steinach%20Batterietechnik%20GmbH%20%26%20Co.%20KG%22%20AND%20%28%22Head%20of%20R%26D%22%20OR%20%22Leiter%20Entwicklung%22%20OR%20%22F%26E%20Leiter%22%29",
      "opener": {
       "subject": "Einsprüche früher kommen sehen",
-      "email": "{anrede},\n\nSie waren zuletzt an 3 Einspruchsverfahren beteiligt. Mit PATOffice sehen Ihre Entwicklungsteams vor Projektstart, wo das Feld schon belegt ist und wo Freiraum bleibt.\n\nWie prüfen Sie heute, ob eine neue Entwicklungsrichtung schon von anderen besetzt ist? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Kranich Werkstofftechnik GmbH & Co. KG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
+      "email": "{anrede},\n\nSie waren zuletzt an 2 Einspruchsverfahren beteiligt. Mit PATOffice sehen Ihre Entwicklungsteams vor Projektstart, wo das Feld schon belegt ist und wo Freiraum bleibt.\n\nWie prüfen Sie heute, ob eine neue Entwicklungsrichtung schon von anderen besetzt ist? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Steinach Batterietechnik GmbH & Co. KG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
       "phone": [
        [
         "Einstieg",
-        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Sie waren zuletzt an 3 Einspruchsverfahren beteiligt."
+        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Sie waren zuletzt an 2 Einspruchsverfahren beteiligt."
        ],
        [
         "Frage",
@@ -1146,31 +1190,31 @@
    "signals": [
     "opposition",
     "visit",
-    "pricing"
+    "inventors"
    ],
    "intent": {
     "visits": 4,
-    "pricing": true,
+    "pricing": false,
     "form": null
    },
-   "domain": "kranich-beispiel.example",
+   "domain": "steinach-beispiel.example",
    "change": {
-    "delta": 18,
+    "delta": 0,
     "added": [
-     "4 Website-Besuche in 30 Tagen, u. a. Preisseite"
+     "3 Erfinder:innen neu im Haus, zuvor bei anderen Anmeldern"
     ]
    }
   },
   {
-   "id": "co-030",
-   "name": "Hagedorn Batterietechnik AG",
+   "id": "co-029",
+   "name": "Gernrode Verpackungsmaschinen AG",
    "segment": "industrie",
-   "industry": "Energie",
-   "city": "Karlsruhe",
+   "industry": "Maschinenbau",
+   "city": "Augsburg",
    "country": "DE",
    "employees": 180,
    "filings_12m": 11,
-   "filings_prev_12m": 7,
+   "filings_prev_12m": 5,
    "sources": [
     "PATOffice",
     "SalesViewer"
@@ -1179,26 +1223,26 @@
     "status": "neu"
    },
    "fit": 36,
-   "timing": 30,
-   "total": 66,
+   "timing": 36,
+   "total": 72,
    "why_now": [
-    "1 Website-Besuch in 30 Tagen",
-    "Anmeldungen +57 % ggü. Vorjahr (7 → 11)",
-    "2 Einspruchsverfahren in 12 Monaten"
+    "4 Website-Besuche in 30 Tagen, u. a. Preisseite",
+    "Anmeldungen +120 % ggü. Vorjahr (5 → 11)",
+    "Stellenanzeige für Patent-/IP-Rolle"
    ],
    "personas": [
     {
      "key": "clevel",
      "name": "C-Level",
      "landingpage": "/geschaeftsfuehrung",
-     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Hagedorn%20Batterietechnik%20AG%22%20AND%20%28%22CEO%22%20OR%20%22CTO%22%20OR%20%22Gesch%C3%A4ftsf%C3%BChrer%22%29",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Gernrode%20Verpackungsmaschinen%20AG%22%20AND%20%28%22CEO%22%20OR%20%22CTO%22%20OR%20%22Gesch%C3%A4ftsf%C3%BChrer%22%29",
      "opener": {
       "subject": "11 Anmeldungen in zwölf Monaten",
-      "email": "{anrede},\n\nHagedorn Batterietechnik AG hat die Patentanmeldungen in den letzten zwölf Monaten von 7 auf 11 gesteigert – das ist ein deutliches Signal. Mit PATOffice wissen Sie, was Ihre Wettbewerber entwickeln – auch ohne eigene Patentabteilung.\n\nWer kümmert sich bei Ihnen heute darum, was Wettbewerber anmelden? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Hagedorn Batterietechnik AG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
+      "email": "{anrede},\n\nGernrode Verpackungsmaschinen AG hat die Patentanmeldungen in den letzten zwölf Monaten von 5 auf 11 gesteigert – das ist ein deutliches Signal. Mit PATOffice wissen Sie, was Ihre Wettbewerber entwickeln – auch ohne eigene Patentabteilung.\n\nWer kümmert sich bei Ihnen heute darum, was Wettbewerber anmelden? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Gernrode Verpackungsmaschinen AG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
       "phone": [
        [
         "Einstieg",
-        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Hagedorn Batterietechnik AG hat die Patentanmeldungen in den letzten zwölf Monaten von 7 auf 11 gesteigert – das ist ein deutliches Signal."
+        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Gernrode Verpackungsmaschinen AG hat die Patentanmeldungen in den letzten zwölf Monaten von 5 auf 11 gesteigert – das ist ein deutliches Signal."
        ],
        [
         "Frage",
@@ -1223,14 +1267,14 @@
      "key": "rnd",
      "name": "R&D",
      "landingpage": "/forschung-entwicklung",
-     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Hagedorn%20Batterietechnik%20AG%22%20AND%20%28%22Head%20of%20R%26D%22%20OR%20%22Leiter%20Entwicklung%22%20OR%20%22F%26E%20Leiter%22%29",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Gernrode%20Verpackungsmaschinen%20AG%22%20AND%20%28%22Head%20of%20R%26D%22%20OR%20%22Leiter%20Entwicklung%22%20OR%20%22F%26E%20Leiter%22%29",
      "opener": {
       "subject": "11 Anmeldungen in zwölf Monaten",
-      "email": "{anrede},\n\nHagedorn Batterietechnik AG hat die Patentanmeldungen in den letzten zwölf Monaten von 7 auf 11 gesteigert – das ist ein deutliches Signal. Mit PATOffice sehen Ihre Entwicklungsteams vor Projektstart, wo das Feld schon belegt ist und wo Freiraum bleibt.\n\nWie prüfen Sie heute, ob eine neue Entwicklungsrichtung schon von anderen besetzt ist? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Hagedorn Batterietechnik AG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
+      "email": "{anrede},\n\nGernrode Verpackungsmaschinen AG hat die Patentanmeldungen in den letzten zwölf Monaten von 5 auf 11 gesteigert – das ist ein deutliches Signal. Mit PATOffice sehen Ihre Entwicklungsteams vor Projektstart, wo das Feld schon belegt ist und wo Freiraum bleibt.\n\nWie prüfen Sie heute, ob eine neue Entwicklungsrichtung schon von anderen besetzt ist? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Gernrode Verpackungsmaschinen AG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
       "phone": [
        [
         "Einstieg",
-        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Hagedorn Batterietechnik AG hat die Patentanmeldungen in den letzten zwölf Monaten von 7 auf 11 gesteigert – das ist ein deutliches Signal."
+        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Gernrode Verpackungsmaschinen AG hat die Patentanmeldungen in den letzten zwölf Monaten von 5 auf 11 gesteigert – das ist ein deutliches Signal."
        ],
        [
         "Frage",
@@ -1254,60 +1298,71 @@
    ],
    "signals": [
     "growth",
-    "opposition",
-    "visit"
+    "visit",
+    "pricing",
+    "hiring"
    ],
    "intent": {
-    "visits": 1,
-    "pricing": false,
+    "visits": 4,
+    "pricing": true,
     "form": null
    },
-   "domain": "hagedorn-beispiel.example"
+   "domain": "gernrode-beispiel.example",
+   "change": {
+    "delta": 18,
+    "added": [
+     "4 Website-Besuche in 30 Tagen, u. a. Preisseite"
+    ]
+   }
   },
   {
-   "id": "co-000",
-   "name": "Albrecht Optik GmbH",
+   "id": "co-023",
+   "name": "Achental Hydraulik GmbH",
    "segment": "industrie",
-   "industry": "Optik & Photonik",
-   "city": "Augsburg",
-   "country": "DE",
-   "employees": 4800,
-   "filings_12m": 15,
-   "filings_prev_12m": 10,
+   "industry": "Maschinenbau",
+   "city": "Linz",
+   "country": "AT",
+   "employees": 800,
+   "filings_12m": 27,
+   "filings_prev_12m": 24,
    "sources": [
-    "PATOffice"
+    "PATOffice",
+    "HubSpot"
    ],
    "hubspot": {
-    "status": "neu"
+    "status": "kontaktiert",
+    "channel": "Messe",
+    "days_ago": 120,
+    "role": "Leitung Patente"
    },
-   "fit": 45,
+   "fit": 50,
    "timing": 18,
-   "total": 63,
+   "total": 68,
    "why_now": [
-    "Anmeldungen +50 % ggü. Vorjahr (10 → 15)",
-    "3 neue Technikfelder (CPC) seit 2025"
+    "Erste europäische Anmeldung (EP/PCT) im Nov. 2026 – bisher nur national",
+    "3 Einspruchsverfahren in 12 Monaten"
    ],
    "personas": [
     {
-     "key": "ip",
-     "name": "IP",
-     "landingpage": "/ip",
-     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Albrecht%20Optik%20GmbH%22%20AND%20%28%22Patentabteilung%22%20OR%20%22Leiter%20Patente%22%20OR%20%22IP%20Manager%22%20OR%20%22Patentingenieur%22%29",
+     "key": "clevel",
+     "name": "C-Level",
+     "landingpage": "/geschaeftsfuehrung",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Achental%20Hydraulik%20GmbH%22%20AND%20%28%22CEO%22%20OR%20%22CTO%22%20OR%20%22Gesch%C3%A4ftsf%C3%BChrer%22%29",
      "opener": {
-      "subject": "15 Anmeldungen in zwölf Monaten",
-      "email": "{anrede},\n\nAlbrecht Optik GmbH hat die Patentanmeldungen in den letzten zwölf Monaten von 10 auf 15 gesteigert – das ist ein deutliches Signal. Mit PATOffice sehen Sie neue Anmeldungen und Einsprüche in Ihren Feldern, bevor sie zum Problem werden – ohne manuelle Recherche.\n\nWie behalten Sie aktuell neue Anmeldungen Ihrer Wettbewerber im Blick? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Albrecht Optik GmbH aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
+      "subject": "Ihre erste europäische Anmeldung",
+      "email": "{anrede},\n\nAchental Hydraulik GmbH hat im Nov. 2026 zum ersten Mal europäisch angemeldet – damit stehen Sie jetzt im Blickfeld internationaler Wettbewerber. Mit PATOffice wissen Sie, was Ihre Wettbewerber entwickeln – auch ohne eigene Patentabteilung.\n\nWer kümmert sich bei Ihnen heute darum, was Wettbewerber anmelden? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Achental Hydraulik GmbH aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
       "phone": [
        [
         "Einstieg",
-        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Albrecht Optik GmbH hat die Patentanmeldungen in den letzten zwölf Monaten von 10 auf 15 gesteigert – das ist ein deutliches Signal."
+        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Achental Hydraulik GmbH hat im Nov. 2026 zum ersten Mal europäisch angemeldet – damit stehen Sie jetzt im Blickfeld internationaler Wettbewerber."
        ],
        [
         "Frage",
-        "Wie behalten Sie aktuell neue Anmeldungen Ihrer Wettbewerber im Blick?"
+        "Wer kümmert sich bei Ihnen heute darum, was Wettbewerber anmelden?"
        ],
        [
         "Nutzen",
-        "Mit PATOffice sehen Sie neue Anmeldungen und Einsprüche in Ihren Feldern, bevor sie zum Problem werden – ohne manuelle Recherche."
+        "Mit PATOffice wissen Sie, was Ihre Wettbewerber entwickeln – auch ohne eigene Patentabteilung."
        ],
        [
         "Termin",
@@ -1315,31 +1370,31 @@
        ],
        [
         "Einwand",
-        "„Wir haben schon eine Recherche-Datenbank.“ – Verstehe. PATOffice ersetzt die Datenbank nicht, sondern sagt Ihnen jeden Morgen, was sich in Ihren Feldern geändert hat."
+        "„Dafür haben wir keine Kapazität.“ – Genau dafür ist es gebaut: PATOffice übernimmt die Beobachtung, Sie bekommen nur das Relevante."
        ]
       ]
      }
     },
     {
-     "key": "strategy",
-     "name": "Strategie/Innovation",
-     "landingpage": "/strategie-innovation",
-     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Albrecht%20Optik%20GmbH%22%20AND%20%28%22Head%20of%20Innovation%22%20OR%20%22Technologiescouting%22%20OR%20%22Strategie%22%29",
+     "key": "rnd",
+     "name": "R&D",
+     "landingpage": "/forschung-entwicklung",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Achental%20Hydraulik%20GmbH%22%20AND%20%28%22Head%20of%20R%26D%22%20OR%20%22Leiter%20Entwicklung%22%20OR%20%22F%26E%20Leiter%22%29",
      "opener": {
-      "subject": "15 Anmeldungen in zwölf Monaten",
-      "email": "{anrede},\n\nAlbrecht Optik GmbH hat die Patentanmeldungen in den letzten zwölf Monaten von 10 auf 15 gesteigert – das ist ein deutliches Signal. Mit PATOffice bewerten Sie Technologiefelder früh: wer wo anmeldet und wo neue Cluster entstehen.\n\nWie identifizieren Sie heute neue Technologiefelder, bevor sie im Markt sichtbar sind? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Albrecht Optik GmbH aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
+      "subject": "Ihre erste europäische Anmeldung",
+      "email": "{anrede},\n\nAchental Hydraulik GmbH hat im Nov. 2026 zum ersten Mal europäisch angemeldet – damit stehen Sie jetzt im Blickfeld internationaler Wettbewerber. Mit PATOffice sehen Ihre Entwicklungsteams vor Projektstart, wo das Feld schon belegt ist und wo Freiraum bleibt.\n\nWie prüfen Sie heute, ob eine neue Entwicklungsrichtung schon von anderen besetzt ist? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Achental Hydraulik GmbH aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
       "phone": [
        [
         "Einstieg",
-        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Albrecht Optik GmbH hat die Patentanmeldungen in den letzten zwölf Monaten von 10 auf 15 gesteigert – das ist ein deutliches Signal."
+        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Achental Hydraulik GmbH hat im Nov. 2026 zum ersten Mal europäisch angemeldet – damit stehen Sie jetzt im Blickfeld internationaler Wettbewerber."
        ],
        [
         "Frage",
-        "Wie identifizieren Sie heute neue Technologiefelder, bevor sie im Markt sichtbar sind?"
+        "Wie prüfen Sie heute, ob eine neue Entwicklungsrichtung schon von anderen besetzt ist?"
        ],
        [
         "Nutzen",
-        "Mit PATOffice bewerten Sie Technologiefelder früh: wer wo anmeldet und wo neue Cluster entstehen."
+        "Mit PATOffice sehen Ihre Entwicklungsteams vor Projektstart, wo das Feld schon belegt ist und wo Freiraum bleibt."
        ],
        [
         "Termin",
@@ -1347,28 +1402,129 @@
        ],
        [
         "Einwand",
-        "„Dafür nutzen wir Marktstudien.“ – Patentdaten sind 18 Monate früher als jede Marktstudie – als Ergänzung, nicht als Ersatz."
+        "„Das macht bei uns die Patentabteilung.“ – Genau – PATOffice bringt deren Ergebnisse direkt zu den Entwicklungsteams, ohne Umweg über Anfragen."
        ]
       ]
      }
     }
    ],
    "signals": [
-    "growth",
-    "new_fields"
+    "opposition",
+    "first_filer"
    ],
    "intent": {
     "visits": 0,
     "pricing": false,
     "form": null
    },
-   "domain": "albrecht-beispiel.example",
+   "domain": "achental-beispiel.example",
    "change": {
-    "delta": 15,
-    "added": [
-     "Anmeldungen +50 % ggü. Vorjahr (10 → 15)"
-    ]
+    "new": true
    }
+  },
+  {
+   "id": "co-018",
+   "name": "Talheim Kunststofftechnik AG",
+   "segment": "industrie",
+   "industry": "Chemie",
+   "city": "Nürnberg",
+   "country": "DE",
+   "employees": 450,
+   "filings_12m": 26,
+   "filings_prev_12m": 26,
+   "sources": [
+    "PATOffice",
+    "HubSpot"
+   ],
+   "hubspot": {
+    "status": "kontaktiert",
+    "channel": "E-Mail",
+    "days_ago": 120,
+    "role": "Leitung Patente"
+   },
+   "fit": 50,
+   "timing": 14,
+   "total": 64,
+   "why_now": [
+    "3 Erfinder:innen neu im Haus, zuvor bei anderen Anmeldern",
+    "Wettbewerber mit 6 neuen Anmeldungen im eigenen Produktfeld"
+   ],
+   "personas": [
+    {
+     "key": "clevel",
+     "name": "C-Level",
+     "landingpage": "/geschaeftsfuehrung",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Talheim%20Kunststofftechnik%20AG%22%20AND%20%28%22CEO%22%20OR%20%22CTO%22%20OR%20%22Gesch%C3%A4ftsf%C3%BChrer%22%29",
+     "opener": {
+      "subject": "Neue Anmeldungen in Ihrem Produktfeld",
+      "email": "{anrede},\n\nIn Ihrem Produktfeld sind zuletzt 6 neue Anmeldungen von Wettbewerbern erschienen. Mit PATOffice wissen Sie, was Ihre Wettbewerber entwickeln – auch ohne eigene Patentabteilung.\n\nWer kümmert sich bei Ihnen heute darum, was Wettbewerber anmelden? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Talheim Kunststofftechnik AG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
+      "phone": [
+       [
+        "Einstieg",
+        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: In Ihrem Produktfeld sind zuletzt 6 neue Anmeldungen von Wettbewerbern erschienen."
+       ],
+       [
+        "Frage",
+        "Wer kümmert sich bei Ihnen heute darum, was Wettbewerber anmelden?"
+       ],
+       [
+        "Nutzen",
+        "Mit PATOffice wissen Sie, was Ihre Wettbewerber entwickeln – auch ohne eigene Patentabteilung."
+       ],
+       [
+        "Termin",
+        "Darf ich Ihnen das in 20 Minuten an Ihren eigenen Feldern zeigen – passt Ihnen eher Dienstag oder Donnerstag?"
+       ],
+       [
+        "Einwand",
+        "„Dafür haben wir keine Kapazität.“ – Genau dafür ist es gebaut: PATOffice übernimmt die Beobachtung, Sie bekommen nur das Relevante."
+       ]
+      ]
+     }
+    },
+    {
+     "key": "rnd",
+     "name": "R&D",
+     "landingpage": "/forschung-entwicklung",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Talheim%20Kunststofftechnik%20AG%22%20AND%20%28%22Head%20of%20R%26D%22%20OR%20%22Leiter%20Entwicklung%22%20OR%20%22F%26E%20Leiter%22%29",
+     "opener": {
+      "subject": "Neue Anmeldungen in Ihrem Produktfeld",
+      "email": "{anrede},\n\nIn Ihrem Produktfeld sind zuletzt 6 neue Anmeldungen von Wettbewerbern erschienen. Mit PATOffice sehen Ihre Entwicklungsteams vor Projektstart, wo das Feld schon belegt ist und wo Freiraum bleibt.\n\nWie prüfen Sie heute, ob eine neue Entwicklungsrichtung schon von anderen besetzt ist? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Talheim Kunststofftechnik AG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
+      "phone": [
+       [
+        "Einstieg",
+        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: In Ihrem Produktfeld sind zuletzt 6 neue Anmeldungen von Wettbewerbern erschienen."
+       ],
+       [
+        "Frage",
+        "Wie prüfen Sie heute, ob eine neue Entwicklungsrichtung schon von anderen besetzt ist?"
+       ],
+       [
+        "Nutzen",
+        "Mit PATOffice sehen Ihre Entwicklungsteams vor Projektstart, wo das Feld schon belegt ist und wo Freiraum bleibt."
+       ],
+       [
+        "Termin",
+        "Darf ich Ihnen das in 20 Minuten an Ihren eigenen Feldern zeigen – passt Ihnen eher Dienstag oder Donnerstag?"
+       ],
+       [
+        "Einwand",
+        "„Das macht bei uns die Patentabteilung.“ – Genau – PATOffice bringt deren Ergebnisse direkt zu den Entwicklungsteams, ohne Umweg über Anfragen."
+       ]
+      ]
+     }
+    }
+   ],
+   "signals": [
+    "competitor",
+    "inventors"
+   ],
+   "intent": {
+    "visits": 0,
+    "pricing": false,
+    "form": null
+   },
+   "domain": "talheim-beispiel.example"
   },
   {
    "id": "co-015",
@@ -1382,17 +1538,16 @@
    "filings_prev_12m": 21,
    "sources": [
     "PATOffice",
-    "SalesViewer",
     "HubSpot"
    ],
    "hubspot": {
     "status": "bekannt"
    },
    "fit": 50,
-   "timing": 10,
-   "total": 60,
+   "timing": 6,
+   "total": 56,
    "why_now": [
-    "4 Website-Besuche in 30 Tagen"
+    "Stellenanzeige für Patent-/IP-Rolle"
    ],
    "personas": [
     {
@@ -1401,12 +1556,12 @@
      "landingpage": "/geschaeftsfuehrung",
      "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Quandtner%20Hydraulik%20GmbH%22%20AND%20%28%22CEO%22%20OR%20%22CTO%22%20OR%20%22Gesch%C3%A4ftsf%C3%BChrer%22%29",
      "opener": {
-      "subject": "Patent-Monitoring für Quandtner Hydraulik GmbH",
-      "email": "{anrede},\n\nQuandtner Hydraulik GmbH meldet jährlich rund 24 Patente an. Mit PATOffice wissen Sie, was Ihre Wettbewerber entwickeln – auch ohne eigene Patentabteilung.\n\nWer kümmert sich bei Ihnen heute darum, was Wettbewerber anmelden? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Quandtner Hydraulik GmbH aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
+      "subject": "Ihre Ausschreibung im Patentbereich",
+      "email": "{anrede},\n\nSie suchen gerade Verstärkung im Patentbereich. Mit PATOffice wissen Sie, was Ihre Wettbewerber entwickeln – auch ohne eigene Patentabteilung.\n\nWer kümmert sich bei Ihnen heute darum, was Wettbewerber anmelden? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Quandtner Hydraulik GmbH aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
       "phone": [
        [
         "Einstieg",
-        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Quandtner Hydraulik GmbH meldet jährlich rund 24 Patente an."
+        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Sie suchen gerade Verstärkung im Patentbereich."
        ],
        [
         "Frage",
@@ -1433,12 +1588,12 @@
      "landingpage": "/forschung-entwicklung",
      "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Quandtner%20Hydraulik%20GmbH%22%20AND%20%28%22Head%20of%20R%26D%22%20OR%20%22Leiter%20Entwicklung%22%20OR%20%22F%26E%20Leiter%22%29",
      "opener": {
-      "subject": "Patent-Monitoring für Quandtner Hydraulik GmbH",
-      "email": "{anrede},\n\nQuandtner Hydraulik GmbH meldet jährlich rund 24 Patente an. Mit PATOffice sehen Ihre Entwicklungsteams vor Projektstart, wo das Feld schon belegt ist und wo Freiraum bleibt.\n\nWie prüfen Sie heute, ob eine neue Entwicklungsrichtung schon von anderen besetzt ist? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Quandtner Hydraulik GmbH aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
+      "subject": "Ihre Ausschreibung im Patentbereich",
+      "email": "{anrede},\n\nSie suchen gerade Verstärkung im Patentbereich. Mit PATOffice sehen Ihre Entwicklungsteams vor Projektstart, wo das Feld schon belegt ist und wo Freiraum bleibt.\n\nWie prüfen Sie heute, ob eine neue Entwicklungsrichtung schon von anderen besetzt ist? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Quandtner Hydraulik GmbH aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
       "phone": [
        [
         "Einstieg",
-        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Quandtner Hydraulik GmbH meldet jährlich rund 24 Patente an."
+        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Sie suchen gerade Verstärkung im Patentbereich."
        ],
        [
         "Frage",
@@ -1461,55 +1616,54 @@
     }
    ],
    "signals": [
-    "visit"
+    "hiring"
    ],
    "intent": {
-    "visits": 4,
+    "visits": 0,
     "pricing": false,
     "form": null
    },
-   "domain": "quandtner-beispiel.example"
+   "domain": "quandtner-beispiel.example",
+   "change": {
+    "new": true
+   }
   },
   {
-   "id": "co-034",
-   "name": "Marbach Sensorik GmbH & Co. KG",
+   "id": "co-036",
+   "name": "Rautenberg Werkstofftechnik AG",
    "segment": "industrie",
-   "industry": "Elektrotechnik",
-   "city": "Dresden",
-   "country": "DE",
-   "employees": 1200,
-   "filings_12m": 23,
-   "filings_prev_12m": 25,
+   "industry": "Chemie",
+   "city": "St. Gallen",
+   "country": "CH",
+   "employees": 4800,
+   "filings_12m": 13,
+   "filings_prev_12m": 13,
    "sources": [
-    "PATOffice",
-    "SalesViewer",
-    "HubSpot"
+    "PATOffice"
    ],
    "hubspot": {
-    "status": "kontaktiert",
-    "channel": "Telefon",
-    "days_ago": 120,
-    "role": "Produktmanagement"
+    "status": "neu"
    },
-   "fit": 50,
-   "timing": 10,
-   "total": 60,
+   "fit": 43,
+   "timing": 12,
+   "total": 55,
    "why_now": [
-    "4 Website-Besuche in 30 Tagen"
+    "Wettbewerber mit 14 neuen Anmeldungen im eigenen Produktfeld",
+    "Stellenanzeige für Patent-/IP-Rolle"
    ],
    "personas": [
     {
      "key": "ip",
      "name": "IP",
      "landingpage": "/ip",
-     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Marbach%20Sensorik%20GmbH%20%26%20Co.%20KG%22%20AND%20%28%22Patentabteilung%22%20OR%20%22Leiter%20Patente%22%20OR%20%22IP%20Manager%22%20OR%20%22Patentingenieur%22%29",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Rautenberg%20Werkstofftechnik%20AG%22%20AND%20%28%22Patentabteilung%22%20OR%20%22Leiter%20Patente%22%20OR%20%22IP%20Manager%22%20OR%20%22Patentingenieur%22%29",
      "opener": {
-      "subject": "Patent-Monitoring für Marbach Sensorik GmbH & Co. KG",
-      "email": "{anrede},\n\nMarbach Sensorik GmbH & Co. KG meldet jährlich rund 23 Patente an. Mit PATOffice sehen Sie neue Anmeldungen und Einsprüche in Ihren Feldern, bevor sie zum Problem werden – ohne manuelle Recherche.\n\nWie behalten Sie aktuell neue Anmeldungen Ihrer Wettbewerber im Blick? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Marbach Sensorik GmbH & Co. KG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
+      "subject": "Neue Anmeldungen in Ihrem Produktfeld",
+      "email": "{anrede},\n\nIn Ihrem Produktfeld sind zuletzt 14 neue Anmeldungen von Wettbewerbern erschienen. Mit PATOffice sehen Sie neue Anmeldungen und Einsprüche in Ihren Feldern, bevor sie zum Problem werden – ohne manuelle Recherche.\n\nWie behalten Sie aktuell neue Anmeldungen Ihrer Wettbewerber im Blick? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Rautenberg Werkstofftechnik AG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
       "phone": [
        [
         "Einstieg",
-        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Marbach Sensorik GmbH & Co. KG meldet jährlich rund 23 Patente an."
+        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: In Ihrem Produktfeld sind zuletzt 14 neue Anmeldungen von Wettbewerbern erschienen."
        ],
        [
         "Frage",
@@ -1531,25 +1685,25 @@
      }
     },
     {
-     "key": "rnd",
-     "name": "R&D",
-     "landingpage": "/forschung-entwicklung",
-     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Marbach%20Sensorik%20GmbH%20%26%20Co.%20KG%22%20AND%20%28%22Head%20of%20R%26D%22%20OR%20%22Leiter%20Entwicklung%22%20OR%20%22F%26E%20Leiter%22%29",
+     "key": "product",
+     "name": "Produkt & Portfolio",
+     "landingpage": "/produkt-portfolio",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Rautenberg%20Werkstofftechnik%20AG%22%20AND%20%28%22Produktmanagement%22%20OR%20%22Portfolio%20Manager%22%20OR%20%22Head%20of%20Product%22%29",
      "opener": {
-      "subject": "Patent-Monitoring für Marbach Sensorik GmbH & Co. KG",
-      "email": "{anrede},\n\nMarbach Sensorik GmbH & Co. KG meldet jährlich rund 23 Patente an. Mit PATOffice sehen Ihre Entwicklungsteams vor Projektstart, wo das Feld schon belegt ist und wo Freiraum bleibt.\n\nWie prüfen Sie heute, ob eine neue Entwicklungsrichtung schon von anderen besetzt ist? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Marbach Sensorik GmbH & Co. KG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
+      "subject": "Neue Anmeldungen in Ihrem Produktfeld",
+      "email": "{anrede},\n\nIn Ihrem Produktfeld sind zuletzt 14 neue Anmeldungen von Wettbewerbern erschienen. Mit PATOffice merken Sie, wenn Wettbewerber in Ihrem Produktfeld anmelden – und können früh in der Roadmap reagieren.\n\nWoran merken Sie heute, dass ein Wettbewerber in Ihr Produktfeld drängt? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Rautenberg Werkstofftechnik AG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
       "phone": [
        [
         "Einstieg",
-        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Marbach Sensorik GmbH & Co. KG meldet jährlich rund 23 Patente an."
+        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: In Ihrem Produktfeld sind zuletzt 14 neue Anmeldungen von Wettbewerbern erschienen."
        ],
        [
         "Frage",
-        "Wie prüfen Sie heute, ob eine neue Entwicklungsrichtung schon von anderen besetzt ist?"
+        "Woran merken Sie heute, dass ein Wettbewerber in Ihr Produktfeld drängt?"
        ],
        [
         "Nutzen",
-        "Mit PATOffice sehen Ihre Entwicklungsteams vor Projektstart, wo das Feld schon belegt ist und wo Freiraum bleibt."
+        "Mit PATOffice merken Sie, wenn Wettbewerber in Ihrem Produktfeld anmelden – und können früh in der Roadmap reagieren."
        ],
        [
         "Termin",
@@ -1557,105 +1711,24 @@
        ],
        [
         "Einwand",
-        "„Das macht bei uns die Patentabteilung.“ – Genau – PATOffice bringt deren Ergebnisse direkt zu den Entwicklungsteams, ohne Umweg über Anfragen."
+        "„Das sehen wir am Markt.“ – Am Markt sehen Sie es nach Jahren, in den Anmeldungen nach Monaten – das ist der Vorsprung."
        ]
       ]
      }
     }
    ],
    "signals": [
-    "visit"
+    "competitor",
+    "hiring"
    ],
    "intent": {
-    "visits": 4,
+    "visits": 0,
     "pricing": false,
     "form": null
    },
-   "domain": "marbach-beispiel.example",
+   "domain": "rautenberg-beispiel.example",
    "change": {
-    "delta": 11,
-    "added": [
-     "4 Website-Besuche in 30 Tagen"
-    ]
-   }
-  },
-  {
-   "id": "kz-001",
-   "name": "Grünwald & Holzer Patentanwälte",
-   "segment": "kanzlei",
-   "industry": "Patentkanzlei",
-   "city": "Wien",
-   "country": "AT",
-   "employees": 40,
-   "filings_12m": 0,
-   "filings_prev_12m": 0,
-   "sources": [
-    "PATOffice",
-    "SalesViewer",
-    "HubSpot"
-   ],
-   "hubspot": {
-    "status": "kontaktiert",
-    "channel": "Messe",
-    "days_ago": 310,
-    "role": "Patentanwalt"
-   },
-   "fit": 38,
-   "timing": 18,
-   "total": 56,
-   "why_now": [
-    "4 Website-Besuche in 30 Tagen",
-    "4 Einspruchsverfahren in 12 Monaten"
-   ],
-   "personas": [
-    {
-     "key": "lawfirm",
-     "name": "Kanzleien",
-     "landingpage": "/kanzleien",
-     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Gr%C3%BCnwald%20%26%20Holzer%20Patentanw%C3%A4lte%22%20AND%20%28%22Patentanwalt%22%20OR%20%22Partner%22%29",
-     "opener": {
-      "subject": "Monitoring als Service für Ihre Mandanten",
-      "email": "{anrede},\n\nIhre Kanzlei vertritt im letzten Jahr rund 180 Anmeldungen – da steckt viel Überwachungsarbeit für Ihre Mandanten drin. Mit PATOffice betreuen Sie das Monitoring jedes Mandanten in einem eigenen Bereich – als zusätzlicher Service Ihrer Kanzlei.\n\nWie bieten Sie Ihren Mandanten heute Überwachung an – manuell oder mit einem Tool? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Grünwald & Holzer Patentanwälte aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
-      "phone": [
-       [
-        "Einstieg",
-        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Ihre Kanzlei vertritt im letzten Jahr rund 180 Anmeldungen – da steckt viel Überwachungsarbeit für Ihre Mandanten drin."
-       ],
-       [
-        "Frage",
-        "Wie bieten Sie Ihren Mandanten heute Überwachung an – manuell oder mit einem Tool?"
-       ],
-       [
-        "Nutzen",
-        "Mit PATOffice betreuen Sie das Monitoring jedes Mandanten in einem eigenen Bereich – als zusätzlicher Service Ihrer Kanzlei."
-       ],
-       [
-        "Termin",
-        "Darf ich Ihnen das in 20 Minuten an Ihren eigenen Feldern zeigen – passt Ihnen eher Dienstag oder Donnerstag?"
-       ],
-       [
-        "Einwand",
-        "„Das machen wir mit unseren eigenen Recherchen.“ – Dann spart PATOffice Ihnen die Routine und Sie können das Monitoring als festen Service abrechnen."
-       ]
-      ]
-     }
-    }
-   ],
-   "signals": [
-    "opposition",
-    "visit"
-   ],
-   "intent": {
-    "visits": 4,
-    "pricing": false,
-    "form": null
-   },
-   "domain": "gruenwald-beispiel.example",
-   "change": {
-    "delta": 10,
-    "added": [
-     "4 Website-Besuche in 30 Tagen"
-    ]
+    "new": true
    }
   },
   {
@@ -1725,6 +1798,76 @@
    "domain": "dornfeld-beispiel.example"
   },
   {
+   "id": "kz-006",
+   "name": "Bergstedt Nordhoff Patentanwälte PartG mbB",
+   "segment": "kanzlei",
+   "industry": "Patentkanzlei",
+   "city": "Hannover",
+   "country": "DE",
+   "employees": 12,
+   "filings_12m": 0,
+   "filings_prev_12m": 0,
+   "sources": [
+    "PATOffice",
+    "SalesViewer"
+   ],
+   "hubspot": {
+    "status": "neu"
+   },
+   "fit": 38,
+   "timing": 10,
+   "total": 48,
+   "why_now": [
+    "7 Website-Besuche in 30 Tagen"
+   ],
+   "personas": [
+    {
+     "key": "lawfirm",
+     "name": "Kanzleien",
+     "landingpage": "/kanzleien",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Bergstedt%20Nordhoff%20Patentanw%C3%A4lte%20PartG%20mbB%22%20AND%20%28%22Patentanwalt%22%20OR%20%22Partner%22%29",
+     "opener": {
+      "subject": "Monitoring als Service für Ihre Mandanten",
+      "email": "{anrede},\n\nIhre Kanzlei vertritt im letzten Jahr rund 180 Anmeldungen – da steckt viel Überwachungsarbeit für Ihre Mandanten drin. Mit PATOffice betreuen Sie das Monitoring jedes Mandanten in einem eigenen Bereich – als zusätzlicher Service Ihrer Kanzlei.\n\nWie bieten Sie Ihren Mandanten heute Überwachung an – manuell oder mit einem Tool? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Bergstedt Nordhoff Patentanwälte PartG mbB aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
+      "phone": [
+       [
+        "Einstieg",
+        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Ihre Kanzlei vertritt im letzten Jahr rund 180 Anmeldungen – da steckt viel Überwachungsarbeit für Ihre Mandanten drin."
+       ],
+       [
+        "Frage",
+        "Wie bieten Sie Ihren Mandanten heute Überwachung an – manuell oder mit einem Tool?"
+       ],
+       [
+        "Nutzen",
+        "Mit PATOffice betreuen Sie das Monitoring jedes Mandanten in einem eigenen Bereich – als zusätzlicher Service Ihrer Kanzlei."
+       ],
+       [
+        "Termin",
+        "Darf ich Ihnen das in 20 Minuten an Ihren eigenen Feldern zeigen – passt Ihnen eher Dienstag oder Donnerstag?"
+       ],
+       [
+        "Einwand",
+        "„Das machen wir mit unseren eigenen Recherchen.“ – Dann spart PATOffice Ihnen die Routine und Sie können das Monitoring als festen Service abrechnen."
+       ]
+      ]
+     }
+    }
+   ],
+   "signals": [
+    "visit"
+   ],
+   "intent": {
+    "visits": 7,
+    "pricing": false,
+    "form": null
+   },
+   "domain": "bergstedt-beispiel.example",
+   "change": {
+    "new": true
+   }
+  },
+  {
    "id": "kz-003",
    "name": "Albrecht & Rehbein Patentanwälte",
    "segment": "kanzlei",
@@ -1735,17 +1878,15 @@
    "filings_12m": 0,
    "filings_prev_12m": 0,
    "sources": [
-    "PATOffice",
-    "SalesViewer"
+    "PATOffice"
    ],
    "hubspot": {
     "status": "neu"
    },
    "fit": 32,
-   "timing": 18,
-   "total": 50,
+   "timing": 8,
+   "total": 40,
    "why_now": [
-    "2 Website-Besuche in 30 Tagen",
     "9 Einspruchsverfahren in 12 Monaten"
    ],
    "personas": [
@@ -1783,142 +1924,30 @@
     }
    ],
    "signals": [
-    "opposition",
-    "visit"
-   ],
-   "intent": {
-    "visits": 2,
-    "pricing": false,
-    "form": null
-   },
-   "domain": "albrecht-beispiel.example",
-   "change": {
-    "delta": 10,
-    "added": [
-     "2 Website-Besuche in 30 Tagen"
-    ]
-   }
-  },
-  {
-   "id": "co-029",
-   "name": "Gernrode Verpackungsmaschinen AG",
-   "segment": "industrie",
-   "industry": "Maschinenbau",
-   "city": "Augsburg",
-   "country": "DE",
-   "employees": 180,
-   "filings_12m": 11,
-   "filings_prev_12m": 5,
-   "sources": [
-    "PATOffice"
-   ],
-   "hubspot": {
-    "status": "neu"
-   },
-   "fit": 36,
-   "timing": 12,
-   "total": 48,
-   "why_now": [
-    "Anmeldungen +120 % ggü. Vorjahr (5 → 11)"
-   ],
-   "personas": [
-    {
-     "key": "clevel",
-     "name": "C-Level",
-     "landingpage": "/geschaeftsfuehrung",
-     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Gernrode%20Verpackungsmaschinen%20AG%22%20AND%20%28%22CEO%22%20OR%20%22CTO%22%20OR%20%22Gesch%C3%A4ftsf%C3%BChrer%22%29",
-     "opener": {
-      "subject": "11 Anmeldungen in zwölf Monaten",
-      "email": "{anrede},\n\nGernrode Verpackungsmaschinen AG hat die Patentanmeldungen in den letzten zwölf Monaten von 5 auf 11 gesteigert – das ist ein deutliches Signal. Mit PATOffice wissen Sie, was Ihre Wettbewerber entwickeln – auch ohne eigene Patentabteilung.\n\nWer kümmert sich bei Ihnen heute darum, was Wettbewerber anmelden? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Gernrode Verpackungsmaschinen AG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
-      "phone": [
-       [
-        "Einstieg",
-        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Gernrode Verpackungsmaschinen AG hat die Patentanmeldungen in den letzten zwölf Monaten von 5 auf 11 gesteigert – das ist ein deutliches Signal."
-       ],
-       [
-        "Frage",
-        "Wer kümmert sich bei Ihnen heute darum, was Wettbewerber anmelden?"
-       ],
-       [
-        "Nutzen",
-        "Mit PATOffice wissen Sie, was Ihre Wettbewerber entwickeln – auch ohne eigene Patentabteilung."
-       ],
-       [
-        "Termin",
-        "Darf ich Ihnen das in 20 Minuten an Ihren eigenen Feldern zeigen – passt Ihnen eher Dienstag oder Donnerstag?"
-       ],
-       [
-        "Einwand",
-        "„Dafür haben wir keine Kapazität.“ – Genau dafür ist es gebaut: PATOffice übernimmt die Beobachtung, Sie bekommen nur das Relevante."
-       ]
-      ]
-     }
-    },
-    {
-     "key": "rnd",
-     "name": "R&D",
-     "landingpage": "/forschung-entwicklung",
-     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Gernrode%20Verpackungsmaschinen%20AG%22%20AND%20%28%22Head%20of%20R%26D%22%20OR%20%22Leiter%20Entwicklung%22%20OR%20%22F%26E%20Leiter%22%29",
-     "opener": {
-      "subject": "11 Anmeldungen in zwölf Monaten",
-      "email": "{anrede},\n\nGernrode Verpackungsmaschinen AG hat die Patentanmeldungen in den letzten zwölf Monaten von 5 auf 11 gesteigert – das ist ein deutliches Signal. Mit PATOffice sehen Ihre Entwicklungsteams vor Projektstart, wo das Feld schon belegt ist und wo Freiraum bleibt.\n\nWie prüfen Sie heute, ob eine neue Entwicklungsrichtung schon von anderen besetzt ist? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Gernrode Verpackungsmaschinen AG aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
-      "phone": [
-       [
-        "Einstieg",
-        "{anrede}, hier ist … von PATOffice aus München. Kurz zum Anlass meines Anrufs: Gernrode Verpackungsmaschinen AG hat die Patentanmeldungen in den letzten zwölf Monaten von 5 auf 11 gesteigert – das ist ein deutliches Signal."
-       ],
-       [
-        "Frage",
-        "Wie prüfen Sie heute, ob eine neue Entwicklungsrichtung schon von anderen besetzt ist?"
-       ],
-       [
-        "Nutzen",
-        "Mit PATOffice sehen Ihre Entwicklungsteams vor Projektstart, wo das Feld schon belegt ist und wo Freiraum bleibt."
-       ],
-       [
-        "Termin",
-        "Darf ich Ihnen das in 20 Minuten an Ihren eigenen Feldern zeigen – passt Ihnen eher Dienstag oder Donnerstag?"
-       ],
-       [
-        "Einwand",
-        "„Das macht bei uns die Patentabteilung.“ – Genau – PATOffice bringt deren Ergebnisse direkt zu den Entwicklungsteams, ohne Umweg über Anfragen."
-       ]
-      ]
-     }
-    }
-   ],
-   "signals": [
-    "growth"
+    "opposition"
    ],
    "intent": {
     "visits": 0,
     "pricing": false,
     "form": null
    },
-   "domain": "gernrode-beispiel.example",
-   "change": {
-    "new": true
-   }
+   "domain": "albrecht-beispiel.example"
   },
   {
-   "id": "kz-004",
-   "name": "Dornfeld Ulmenau Patentanwälte PartG mbB",
+   "id": "kz-000",
+   "name": "Falkner Auental Patentanwälte PartG mbB",
    "segment": "kanzlei",
    "industry": "Patentkanzlei",
-   "city": "Dresden",
+   "city": "Ulm",
    "country": "DE",
-   "employees": 40,
+   "employees": 70,
    "filings_12m": 0,
    "filings_prev_12m": 0,
    "sources": [
-    "PATOffice",
-    "HubSpot"
+    "PATOffice"
    ],
    "hubspot": {
-    "status": "kontaktiert",
-    "channel": "E-Mail",
-    "days_ago": 120,
-    "role": "Patentanwalt"
+    "status": "neu"
    },
    "fit": 26,
    "timing": 8,
@@ -1931,10 +1960,10 @@
      "key": "lawfirm",
      "name": "Kanzleien",
      "landingpage": "/kanzleien",
-     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Dornfeld%20Ulmenau%20Patentanw%C3%A4lte%20PartG%20mbB%22%20AND%20%28%22Patentanwalt%22%20OR%20%22Partner%22%29",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Falkner%20Auental%20Patentanw%C3%A4lte%20PartG%20mbB%22%20AND%20%28%22Patentanwalt%22%20OR%20%22Partner%22%29",
      "opener": {
       "subject": "Monitoring als Service für Ihre Mandanten",
-      "email": "{anrede},\n\nIhre Kanzlei vertritt im letzten Jahr rund 60 Anmeldungen – da steckt viel Überwachungsarbeit für Ihre Mandanten drin. Mit PATOffice betreuen Sie das Monitoring jedes Mandanten in einem eigenen Bereich – als zusätzlicher Service Ihrer Kanzlei.\n\nWie bieten Sie Ihren Mandanten heute Überwachung an – manuell oder mit einem Tool? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Dornfeld Ulmenau Patentanwälte PartG mbB aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
+      "email": "{anrede},\n\nIhre Kanzlei vertritt im letzten Jahr rund 60 Anmeldungen – da steckt viel Überwachungsarbeit für Ihre Mandanten drin. Mit PATOffice betreuen Sie das Monitoring jedes Mandanten in einem eigenen Bereich – als zusätzlicher Service Ihrer Kanzlei.\n\nWie bieten Sie Ihren Mandanten heute Überwachung an – manuell oder mit einem Tool? Wenn es passt, zeige ich Ihnen in 20 Minuten, wie das für Falkner Auental Patentanwälte PartG mbB aussehen würde – an Ihren eigenen Technikfeldern.\n\nViele Grüße",
       "phone": [
        [
         "Einstieg",
@@ -1968,7 +1997,7 @@
     "pricing": false,
     "form": null
    },
-   "domain": "dornfeld-beispiel.example"
+   "domain": "falkner-beispiel.example"
   },
   {
    "id": "kz-007",
@@ -1981,10 +2010,14 @@
    "filings_12m": 0,
    "filings_prev_12m": 0,
    "sources": [
-    "PATOffice"
+    "PATOffice",
+    "HubSpot"
    ],
    "hubspot": {
-    "status": "neu"
+    "status": "kontaktiert",
+    "channel": "Telefon",
+    "days_ago": 310,
+    "role": "Patentanwalt"
    },
    "fit": 26,
    "timing": 8,

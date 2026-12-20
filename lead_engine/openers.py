@@ -46,6 +46,17 @@ def _hook(c: dict) -> tuple[str, str]:
                 else "Sie haben sich kürzlich für unser Webinar angemeldet." if f.startswith("Webinar")
                 else "Sie haben uns kürzlich über das Kontaktformular geschrieben.")
         return (text + " Danke dafür!", "Ihre Anfrage bei PATOffice")
+    if "upc" in k:
+        u = c["upc_case"]
+        return (("Sie sind seit " + u["since"] + " in ein Verfahren vor dem Einheitlichen Patentgericht eingebunden. "
+                 "In so einer Phase zählt jede Information über das Feld der Gegenseite.") if u["role"] == "beklagt"
+                else ("Sie setzen seit " + u["since"] + " Ihre Patente vor dem Einheitlichen Patentgericht durch. "
+                      "Da lohnt es sich, Nachahmer im Feld früh zu sehen."),
+                "Ihr Verfahren vor dem UPC")
+    if "first_filer" in k:
+        return (f"{c['name']} hat im {c['first_ep_filing']} zum ersten Mal europäisch angemeldet – "
+                "damit stehen Sie jetzt im Blickfeld internationaler Wettbewerber.",
+                "Ihre erste europäische Anmeldung")
     if c["segment"] == "kanzlei":
         return (f"Ihre Kanzlei vertritt im letzten Jahr rund {c['represented_filings_12m']} Anmeldungen – "
                 "da steckt viel Überwachungsarbeit für Ihre Mandanten drin.",
@@ -62,6 +73,11 @@ def _hook(c: dict) -> tuple[str, str]:
     if "new_fields" in k:
         return (f"{c['name']} meldet seit diesem Jahr in {c['new_tech_fields']} neuen Technikfeldern an.",
                 "Ihre neuen Technikfelder")
+    if "inventors" in k:
+        n = c["inventors_joined_12m"]
+        return (f"Bei {c['name']} tauchen seit Kurzem {n} Erfinder:in{'nen' if n > 1 else ''} auf, die vorher für andere "
+                "Unternehmen angemeldet haben – das sieht nach Ausbau der Entwicklung aus.",
+                "Ihr wachsendes Entwicklungsteam")
     if "hiring" in k:
         return ("Sie suchen gerade Verstärkung im Patentbereich.", "Ihre Ausschreibung im Patentbereich")
     return (f"{c['name']} meldet jährlich rund {now} Patente an.", f"Patent-Monitoring für {c['name']}")

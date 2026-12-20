@@ -10,7 +10,7 @@ const NEEDS_CONTACT=new Set(['kontaktiert','gespraech','demo','gewonnen']);
 const REASONS={passt_nicht:['Zu klein','Falsche Branche','Kein Patentfokus','Nutzt Wettbewerber','Schon in Kontakt','Sonstiges'],
  kein_interesse:['Kein Bedarf','Kein Budget','Falscher Zeitpunkt','Niemand erreicht','Sonstiges']};
 const CHANNELS=['LinkedIn','Telefon','E-Mail','Persönlich','Messe','Event'];
-const SIG={growth:'Anmeldewachstum',opposition:'Einspruchsverfahren',new_fields:'Neue Technikfelder',competitor:'Wettbewerbsdruck',visit:'Website-Besuch',pricing:'Preisseite besucht',form:'Webflow-Formular',hiring:'Stellenanzeige IP'};
+const SIG={growth:'Anmeldewachstum',opposition:'Einspruchsverfahren',new_fields:'Neue Technikfelder',competitor:'Wettbewerbsdruck',visit:'Website-Besuch',pricing:'Preisseite besucht',form:'Webflow-Formular',hiring:'Stellenanzeige IP',upc:'UPC-Verfahren',first_filer:'Erste EP-/PCT-Anmeldung',inventors:'Erfinder:innen neu im Haus'};
 const MARKETING={visit:'SalesViewer: Website-Besuch',pricing:'SalesViewer: Preisseite',form:'Webflow-Formular'};
 
 const $=i=>document.getElementById(i);
@@ -21,7 +21,7 @@ const pct=x=>Math.round(x*100)+' %';
 /* ================= Zustand ================= */
 const hot=window.claude?.hot;
 let S={view:'list',scope:'',persona:'',q:'',open:null,drafts:{}};
-let isOwner=false,data=null,docs={},notes=[],db=null,user=null,sample=null,me={id:null},canWrite=true,live='wait',prof={};
+let isOwner=false,data=null,docs={},notes=[],db=null,user=null,sample=null,dl=null,me={id:null},canWrite=true,live='wait',prof={};
 let pick=null,oPersona=null,oKind='email',stageDraft=null,busy=false,asking=false;
 const snap=()=>hot?.snapshot(()=>({...S}));
 const lead=id=>data.leads.find(l=>l.id===id);
@@ -121,6 +121,41 @@ function boardView(rows){
   ${c.items.map(l=>`<button class="card" type="button" data-id="${esc(l.id)}"><span class="ctop"><span class="sc sm ${scls(l.total)}">${esc(l.total)}</span><span class="nm">${esc(l.name)}</span></span><span class="marks">${c.k==='out'?`<span class="pill">${esc(SN[stageOf(l.id)])}${st(l.id).reason?' · '+esc(st(l.id).reason):''}</span>`:''}${marks(l,false,true)}</span></button>`).join('')}</div>`).join('')}</div>`;
 }
 
+/* ================= LinkedIn-Export ================= */
+// Spalten der LinkedIn-Vorlage für Firmenlisten (Matched Audiences)
+const LI_COLS=['companyname','companywebsite','companyemaildomain','linkedincompanypageurl','stocksymbol','industry','city','state','companycountry','zipcode'];
+const OUTSET=new Set(OUT.map(([k])=>k));
+function exportRows(){
+ const ex=$('xEx')?.checked!==false;
+ return filtered().filter(l=>!ex||(!st(l.id).veto&&!OUTSET.has(stageOf(l.id))));
+}
+const csvCell=v=>{v=String(v??'');return /[",;\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};
+function csvText(){
+ const rows=exportRows().map(l=>{
+  return [l.name,l.domain?'https://'+l.domain:'',l.domain||'','','',l.industry,l.city,'',l.country,''].map(csvCell).join(',')});
+ return [LI_COLS.join(','),...rows].join('\n')+'\n';
+}
+function scopeLabel(){
+ const s={'':'Alle',web:'Auf der Website',form:'Formular',hot:'Heiß',new:'Neu & gestiegen'}[S.scope];
+ return [s,S.persona?PN[S.persona]:'',S.q?`Suche „${S.q}“`:''].filter(Boolean).join(' · ');
+}
+function openExport(){$('xd').showModal();renderExport()}
+function renderExport(){
+ const r=exportRows(),n=r.length;
+ $('xSeg').textContent=scopeLabel();$('xN').textContent=n;
+ $('xPrev').innerHTML=r.slice(0,5).map(l=>`<tr><td>${esc(l.name)}</td><td>${esc(l.domain||'')}</td><td>${esc(l.country)}</td></tr>`).join('')+(n>5?`<tr><td colspan="3" class="mt">… und ${n-5} weitere</td></tr>`:'');
+ $('xWarn').hidden=n>=100;
+ $('xSave').hidden=!dl;$('xMsg').textContent='';
+}
+async function saveCsv(btn){
+ const d=new Date(),ds=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+ const slug=(scopeLabel()||'alle').toLowerCase().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+ btn.disabled=true;
+ try{await dl.save({filename:`linkedin-zielgruppe-${slug}-${ds}.csv`,data:new Blob(['\ufeff'+csvText()],{type:'text/csv'})});$('xMsg').textContent='Gespeichert.'}
+ catch(e){$('xMsg').textContent='Nicht gespeichert. Alternativ: Kopieren.'}
+ finally{btn.disabled=false}
+}
+
 /* ================= Auswertung ================= */
 function journey(l){
  const ev=notes.filter(n=>n.lead===l.id&&(n.kind==='stage'||n.kind==='done')).sort((a,b)=>a.at-b.at);
@@ -187,7 +222,7 @@ function paint(){
  const rows=filtered();
  const status=live==='off'?'<span class="note">Status, Kommentare und Aufgaben sind in dieser Ansicht nicht verfügbar.</span>':live==='slow'?'<span class="note">Gemeinsame Daten noch nicht erreichbar – Stand kann veraltet sein.</span>':'';
  let h='';
- if(S.view==='list')h=`<div class="sub"><span>${rows.length} Unternehmen, nach Score sortiert</span>${status}</div>`+listView(rows,'Keine Unternehmen für diese Auswahl.',true);
+ if(S.view==='list')h=`<div class="sub"><span>${rows.length} Unternehmen, nach Score sortiert</span><span class="line">${status}<button class="btn o sm" type="button" id="xOpen">Als LinkedIn-Zielgruppe exportieren</button></span></div>`+listView(rows,'Keine Unternehmen für diese Auswahl.',true);
  else if(S.view==='board')h=`<div class="sub"><span>Wo steht welches Unternehmen?</span>${status}</div>`+boardView(rows);
  else if(S.view==='tasks'){const mine=rows.filter(l=>myTask(l.id));
   h=`<div class="sub"><span>${me.id?`${mine.length} offene Aufgabe${mine.length===1?'':'n'} für dich`:'Melde dich an, um deine Aufgaben zu sehen.'}</span>${status}</div>`+listView(mine,'Keine offenen Aufgaben. Aufgaben entstehen, wenn dir jemand ein Unternehmen zuweist.')}
@@ -372,6 +407,11 @@ document.addEventListener('click',e=>{
  const sg=t.closest('#seg button');if(sg){S.scope=sg.dataset.s;snap();paint();return}
  const r=t.closest('.row,.card');if(r){openDrawer(r.dataset.id);return}
  if(t.id==='dx'||t.id==='shade'){closeDrawer();return}
+ if(t.id==='xOpen'){openExport();return}
+ if(t.id==='xClose'){$('xd').close();return}
+ if(t.id==='xEx'){renderExport();return}
+ if(t.id==='xCopy'){navigator.clipboard?.writeText(csvText()).then(()=>$('xMsg').textContent='CSV kopiert – in eine leere Datei einfügen und als .csv speichern.',()=>$('xMsg').textContent='Kopieren nicht möglich.');return}
+ if(t.id==='xSave'){saveCsv(t);return}
  const pb=t.closest('#oPer button');if(pb){oPersona=pb.dataset.p;renderOpener();return}
  const kb=t.closest('#oKind button');if(kb){oKind=kb.dataset.k;renderOpener();return}
  if(t.id==='oCopy'){navigator.clipboard?.writeText($('oText').value).then(()=>$('oMsg').textContent='Kopiert.',()=>{$('oText').select();$('oMsg').textContent='Text markiert – mit Strg+C kopieren.'});return}
@@ -426,6 +466,7 @@ async function connect(){
  user=await claude.use('user');
  if(user){const m=await user.me();me={id:m.id};prof[m.id]={name:m.name,avatarUrl:m.avatarUrl};isOwner=m.isOwner;const c=await user.can('data.write');if(c===false)canWrite=false}
  claude.use('sample').then(s=>{sample=s;const b=$('oAI');if(b)b.hidden=!s});
+ claude.use('downloads').then(d=>{dl=d}).catch(()=>{});
  db=await claude.use('db');
  if(!db){live='off';paint();return}
  let got=0;const timer=setTimeout(()=>{if(got<2){live='slow';paint()}},10000);

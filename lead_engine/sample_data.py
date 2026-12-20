@@ -65,6 +65,16 @@ def _signals(rng: random.Random, c: dict) -> None:
     c["visited_pricing"] = visits >= 2 and rng.random() > 0.5
     c["webflow_form"] = rng.choice(FORMS) if rng.random() > 0.85 else None
     c["hiring_patent_roles"] = c["segment"] == "industrie" and rng.random() > 0.8
+    ind = c["segment"] == "industrie"
+    # Erste EP-/PCT-Anmeldung (vorher nur national): eher kleinere Firmen ohne Patentabteilung
+    c["first_ep_filing"] = rng.choice(["Sep. 2026", "Okt. 2026", "Nov. 2026"]) if (
+        ind and not c["has_ip_dept"] and rng.random() > 0.65) else None
+    # Erfinder, die zuvor für einen anderen Anmelder erfunden haben und jetzt hier auftauchen
+    c["inventors_joined_12m"] = rng.choice([0, 0, 0, 0, 1, 2, 3]) if ind else 0
+    # Verfahren vor dem Einheitlichen Patentgericht (UPC), öffentlich einsehbar
+    r = rng.random()
+    c["upc_case"] = ({"role": rng.choice(["beklagt", "klagend"]), "since": rng.choice(["Okt. 2026", "Nov. 2026", "Dez. 2026"])}
+                     if ind and r > 0.9 else None)
 
 
 def _hubspot(rng: random.Random, c: dict) -> None:
@@ -118,6 +128,12 @@ def previous_week(companies: list[dict], seed: int = 99) -> list[dict]:
             c["website_visits_30d"], c["visited_pricing"] = 0, False
         if c["webflow_form"] and rng.random() < 0.6:
             c["webflow_form"] = None
+        if c["upc_case"] and rng.random() < 0.6:
+            c["upc_case"] = None
+        if c["inventors_joined_12m"] and rng.random() < 0.4:
+            c["inventors_joined_12m"] -= 1
+        if c["first_ep_filing"] and rng.random() < 0.4:
+            c["first_ep_filing"] = None
         if c["filings_12m"] > 4 and rng.random() < 0.3:
             c["filings_12m"] -= rng.randint(2, 5)
         out.append(c)

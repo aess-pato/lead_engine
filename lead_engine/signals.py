@@ -9,6 +9,9 @@ LABELS = {
     "pricing": "Preisseite besucht",
     "form": "Webflow-Formular",
     "hiring": "Stellenanzeige IP",
+    "upc": "UPC-Verfahren",
+    "first_filer": "Erste EP-/PCT-Anmeldung",
+    "inventors": "Erfinder:innen neu im Haus",
 }
 
 
@@ -31,4 +34,10 @@ def keys(c: dict) -> list[str]:
         out.append("form")
     if c["hiring_patent_roles"]:
         out.append("hiring")
+    if c.get("upc_case"):
+        out.append("upc")
+    if c.get("first_ep_filing"):
+        out.append("first_filer")
+    if c.get("inventors_joined_12m"):
+        out.append("inventors")
     return out

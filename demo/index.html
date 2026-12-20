@@ -23,6 +23,10 @@ input,select,textarea{font:300 16px Inter,system-ui,sans-serif;border:1px solid 
 input,select{min-height:40px;padding:0 12px}
 textarea{width:100%;min-height:76px;padding:10px 12px;resize:vertical;line-height:1.5}
 :focus-visible{outline:2px solid var(--green);outline-offset:2px}
+#xd{width:min(640px,94vw);border:0;border-radius:14px;padding:24px;background:var(--bg);color:var(--ink);box-shadow:0 20px 60px #0f203140}
+#xd::backdrop{background:#0f203159}
+.chk{display:flex;gap:10px;align-items:center;font-size:15px;cursor:pointer}.chk input{width:18px;height:18px;accent-color:var(--green)}
+.btn.sm{min-height:36px;font-size:14px;padding:0 12px}
 .sub{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-block:18px 4px;color:var(--mut);font-size:14px}
 .note{font-size:13px;color:var(--mut)}
 h2.gh{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:500;margin:22px 0 4px}h2.gh span{font-weight:300;color:var(--mut);font-size:14px}
@@ -228,6 +232,16 @@ summary{cursor:pointer;min-height:52px;display:flex;align-items:center;font-size
 <div id="steps" hidden></div>
 <div id="shade" hidden></div>
 <aside id="drawer" hidden aria-label="Details"></aside>
+<dialog id="xd" aria-labelledby="xT">
+ <div class="dh"><div class="dt"><h2 id="xT">Als LinkedIn-Zielgruppe exportieren</h2><div class="mt">Firmenliste für LinkedIn Matched Audiences</div></div><button class="x" type="button" id="xClose" aria-label="Schließen">×</button></div>
+ <p style="margin:0 0 6px">Auswahl: <b id="xSeg"></b> · <b id="xN"></b> Unternehmen</p>
+ <p class="note" style="margin:0 0 14px">Die Auswahl kommt aus den Filtern der Liste. Ändere dort Filter, Persona oder Suche, um ein anderes Segment zu exportieren.</p>
+ <label class="chk"><input type="checkbox" id="xEx" checked> Veto und „Raus“ (später, kein Interesse, passt nicht) ausschließen</label>
+ <div class="scroll" style="margin:14px 0"><table class="tbl kv"><tbody id="xPrev"></tbody></table></div>
+ <p class="box y" id="xWarn" hidden style="font-size:14px">Kleine Liste: LinkedIn spielt eine Zielgruppe erst ab rund 300 zugeordneten Personen aus. Für eine eigene Kampagne lieber ein breiteres Segment wählen.</p>
+ <div class="line"><button class="btn" type="button" id="xSave">CSV herunterladen</button><button class="btn o" type="button" id="xCopy">CSV kopieren</button><span class="note" id="xMsg"></span></div>
+ <p class="note" style="margin:14px 0 0">In LinkedIn: Kampagnen-Manager → Plan → Zielgruppen → Erstellen → Firmenliste hochladen. Monatlich neu hochladen, bis die automatische Übergabe über HubSpot steht.</p>
+</dialog>
 <script src="app.js"></script>
 </body>
 </html>

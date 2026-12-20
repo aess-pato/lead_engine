@@ -26,6 +26,17 @@ def timing_score(c: dict) -> tuple[int, list[str]]:
         s += 10 + (8 if c["visited_pricing"] else 0)
         why.append(f"{c['website_visits_30d']} Website-Besuch{'' if c['website_visits_30d'] == 1 else 'e'} in 30 Tagen"
                    + (", u. a. Preisseite" if c["visited_pricing"] else ""))
+    upc = c.get("upc_case")
+    if upc:
+        s += 15
+        why.append(f"UPC-Verfahren seit {upc['since']} ({'beklagt' if upc['role'] == 'beklagt' else 'klagt selbst'})")
+    if c.get("first_ep_filing"):
+        s += 10
+        why.append(f"Erste europäische Anmeldung (EP/PCT) im {c['first_ep_filing']} – bisher nur national")
+    inv = c.get("inventors_joined_12m", 0)
+    if inv:
+        s += 8
+        why.append(f"{inv} Erfinder:in{'nen' if inv > 1 else ''} neu im Haus, zuvor bei anderen Anmeldern")
     prev, now = c["filings_prev_12m"], c["filings_12m"]
     if prev and now / prev >= 1.3:
         s += 12
