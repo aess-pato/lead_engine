@@ -62,8 +62,9 @@ h2.gh .dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-sh
 .card{all:unset;box-sizing:border-box;display:grid;gap:8px;background:var(--bg);border-radius:10px;padding:12px;cursor:pointer;box-shadow:0 1px 2px #0001}
 .card:hover{box-shadow:0 0 0 1px var(--green)}
 .card:focus-visible{outline:2px solid var(--green)}
-.card .top{display:flex;gap:10px;align-items:center}
-.card .nm{font-size:14px}
+.card .ctop{display:flex;gap:10px;align-items:center}
+.card .marks{display:flex;flex-wrap:wrap;gap:6px}.card .marks:empty{display:none}.card .pill{white-space:normal;max-width:100%}
+.card .nm{font-size:14px;line-height:1.35;min-width:0;hyphens:auto;overflow-wrap:break-word}
 .ff{display:flex;gap:4px;margin:0 0 16px;height:8px}
 .ff i{border-radius:99px;background:var(--green)}
 .ff i.v{background:var(--red)}.ff i.o{background:var(--mut)}

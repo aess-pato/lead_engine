@@ -32,7 +32,7 @@ const nm=id=>prof[id]?.name||'Jemand';
 const av=(id,c='')=>prof[id]?.avatarUrl?`<img class="av ${c}" alt="" src="${esc(prof[id].avatarUrl)}">`:`<span class="av ${c}"></span>`;
 const scls=t=>t>=70?'hot':t>=50?'mid':'';
 const warm=l=>!!l.intent&&(l.intent.visits>0||!!l.intent.form);
-const intentPill=l=>{const i=l.intent||{};const o=[];if(i.form)o.push(`<span class="pill hotp">Formular: ${esc(i.form)}</span>`);if(i.visits)o.push(`<span class="pill web">${esc(i.visits)}× auf der Website${i.pricing?' · Preisseite':''}</span>`);return o.join('')};
+const intentPill=(l,short)=>{const i=l.intent||{};const o=[];if(i.form)o.push(short?`<span class="pill hotp" title="Formular: ${esc(i.form)}">Formular</span>`:`<span class="pill hotp">Formular: ${esc(i.form)}</span>`);if(i.visits)o.push(short?`<span class="pill web" title="${esc(i.visits)}× auf der Website${i.pricing?' · Preisseite':''}">${esc(i.visits)}× Website${i.pricing?' · €':''}</span>`:`<span class="pill web">${esc(i.visits)}× auf der Website${i.pricing?' · Preisseite':''}</span>`);return o.join('')};
 const isNew=l=>!!l.change&&(l.change.new||l.change.delta>=10||(l.change.added||[]).length>0);
 const ok=()=>!!db&&canWrite&&!!me.id;
 
@@ -88,8 +88,8 @@ function changePill(l){
  if((c.added||[]).length)return'<span class="pill b">Neues Signal</span>';
  return'';
 }
-function marks(l,withStage){
- const id=l.id,d=st(id),c=notes.filter(n=>n.lead===id&&n.kind==='note').length,o=[intentPill(l),changePill(l)];
+function marks(l,withStage,short){
+ const id=l.id,d=st(id),c=notes.filter(n=>n.lead===id&&n.kind==='note').length,o=[intentPill(l,short),changePill(l)];
  if(d.veto)o.push(`<span class="pill r">Veto · ${esc(nm(d.veto.by))}</span>`);
  if(withStage&&stageOf(id)!=='vorgeschlagen')o.push(`<span class="pill g">${esc(SN[stageOf(id)])}${d.lastChannel?' · '+esc(d.lastChannel):''}</span>`);
  if(d.task&&!d.task.done&&d.assignee)o.push(`<span class="pill y">${av(d.assignee)}${esc(nm(d.assignee))}</span>`);
@@ -108,7 +108,7 @@ function listView(rows,empty,group){
    <span class="sc ${scls(l.total)}">${esc(l.total)}</span>
    <span><span class="nm">${esc(l.name)}</span><br><span class="mt">${esc(l.city)} · ${esc(l.industry)}</span></span>
    <span class="why">${esc(w)}${more}</span>
-   <span class="marks">${marks(l,false)}</span></button>
+   <span class="marks">${marks(l,false,true)}</span></button>
    <select class="qs" data-qs="${esc(l.id)}" aria-label="Status von ${esc(l.name)}"${ok()&&!st(l.id).veto?'':' disabled'}>${stageOptions(stageOf(l.id))}</select></li>`}).join('')}</ul>`;
 }
 function boardView(rows){
@@ -118,7 +118,7 @@ function boardView(rows){
  const tot=rows.length||1;
  return`<div class="ff" aria-hidden="true">${cols.filter(c=>c.items.length).map(c=>`<i class="${c.k==='veto'?'v':c.k==='out'?'o':''}" style="flex:${c.items.length/tot};opacity:${c.k==='vorgeschlagen'?.35:1}"></i>`).join('')}</div>
  <div class="board">${cols.map(c=>`<div class="col ${c.k==='veto'?'veto':''}"><h2>${esc(c.t)}<span>${c.items.length}</span></h2>
-  ${c.items.map(l=>`<button class="card" type="button" data-id="${esc(l.id)}"><span class="top"><span class="sc sm ${scls(l.total)}">${esc(l.total)}</span><span class="nm">${esc(l.name)}</span></span><span class="marks">${c.k==='out'?`<span class="pill">${esc(SN[stageOf(l.id)])}${st(l.id).reason?' · '+esc(st(l.id).reason):''}</span>`:''}${marks(l,false)}</span></button>`).join('')}</div>`).join('')}</div>`;
+  ${c.items.map(l=>`<button class="card" type="button" data-id="${esc(l.id)}"><span class="ctop"><span class="sc sm ${scls(l.total)}">${esc(l.total)}</span><span class="nm">${esc(l.name)}</span></span><span class="marks">${c.k==='out'?`<span class="pill">${esc(SN[stageOf(l.id)])}${st(l.id).reason?' · '+esc(st(l.id).reason):''}</span>`:''}${marks(l,false,true)}</span></button>`).join('')}</div>`).join('')}</div>`;
 }
 
 /* ================= Auswertung ================= */
