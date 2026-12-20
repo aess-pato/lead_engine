@@ -1,0 +1,825 @@
+{
+ "funnel": {
+  "gefunden": 54,
+  "icp": 31,
+  "nach_abgleich": 21,
+  "heiss": 9
+ },
+ "excluded": {
+  "kunde": 3,
+  "offener_deal": 2,
+  "kürzlich kontaktiert": 5
+ },
+ "leads": [
+  {
+   "id": "co-004",
+   "name": "Falkner Laborgeräte GmbH",
+   "segment": "industrie",
+   "industry": "Medizintechnik",
+   "city": "Dresden",
+   "country": "DE",
+   "employees": 2500,
+   "filings_12m": 33,
+   "filings_prev_12m": 23,
+   "sources": [
+    "PATOffice",
+    "Webflow"
+   ],
+   "hubspot": {
+    "status": "neu"
+   },
+   "fit": 50,
+   "timing": 48,
+   "total": 98,
+   "why_now": [
+    "Anmeldungen +43 % ggü. Vorjahr (23 → 33)",
+    "1 Einspruchsverfahren in 12 Monaten",
+    "3 neue Technikfelder (CPC) seit 2025",
+    "Wettbewerber mit 9 neuen Anmeldungen im eigenen Produktfeld",
+    "Webflow-Formular: Demo angefragt",
+    "Stellenanzeige für Patent-/IP-Rolle"
+   ],
+   "personas": [
+    {
+     "key": "ip",
+     "name": "IP",
+     "landingpage": "/ip",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Falkner%20Laborger%C3%A4te%20GmbH%22%20AND%20%28%22Patentabteilung%22%20OR%20%22Leiter%20Patente%22%20OR%20%22IP%20Manager%22%20OR%20%22Patentingenieur%22%29"
+    },
+    {
+     "key": "product",
+     "name": "Produkt & Portfolio",
+     "landingpage": "/produkt-portfolio",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Falkner%20Laborger%C3%A4te%20GmbH%22%20AND%20%28%22Produktmanagement%22%20OR%20%22Portfolio%20Manager%22%20OR%20%22Head%20of%20Product%22%29"
+    }
+   ]
+  },
+  {
+   "id": "co-031",
+   "name": "Iselin Hydraulik GmbH",
+   "segment": "industrie",
+   "industry": "Maschinenbau",
+   "city": "Ulm",
+   "country": "DE",
+   "employees": 180,
+   "filings_12m": 30,
+   "filings_prev_12m": 15,
+   "sources": [
+    "PATOffice",
+    "SalesViewer",
+    "HubSpot"
+   ],
+   "hubspot": {
+    "status": "kontaktiert",
+    "channel": "Messe",
+    "days_ago": 120,
+    "role": "Geschäftsführung"
+   },
+   "fit": 45,
+   "timing": 38,
+   "total": 83,
+   "why_now": [
+    "Anmeldungen +100 % ggü. Vorjahr (15 → 30)",
+    "2 neue Technikfelder (CPC) seit 2025",
+    "Wettbewerber mit 6 neuen Anmeldungen im eigenen Produktfeld",
+    "1 Website-Besuche in 30 Tagen",
+    "Stellenanzeige für Patent-/IP-Rolle"
+   ],
+   "personas": [
+    {
+     "key": "clevel",
+     "name": "C-Level",
+     "landingpage": "/geschaeftsfuehrung",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Iselin%20Hydraulik%20GmbH%22%20AND%20%28%22CEO%22%20OR%20%22CTO%22%20OR%20%22Gesch%C3%A4ftsf%C3%BChrer%22%29"
+    },
+    {
+     "key": "strategy",
+     "name": "Strategie/Innovation",
+     "landingpage": "/strategie-innovation",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Iselin%20Hydraulik%20GmbH%22%20AND%20%28%22Head%20of%20Innovation%22%20OR%20%22Technologiescouting%22%20OR%20%22Strategie%22%29"
+    }
+   ]
+  },
+  {
+   "id": "co-028",
+   "name": "Fichtel Leistungselektronik GmbH & Co. KG",
+   "segment": "industrie",
+   "industry": "Elektrotechnik",
+   "city": "Augsburg",
+   "country": "DE",
+   "employees": 180,
+   "filings_12m": 27,
+   "filings_prev_12m": 24,
+   "sources": [
+    "PATOffice",
+    "SalesViewer"
+   ],
+   "hubspot": {
+    "status": "neu"
+   },
+   "fit": 45,
+   "timing": 34,
+   "total": 79,
+   "why_now": [
+    "1 Einspruchsverfahren in 12 Monaten",
+    "3 neue Technikfelder (CPC) seit 2025",
+    "7 Website-Besuche in 30 Tagen, u. a. Preisseite",
+    "Stellenanzeige für Patent-/IP-Rolle"
+   ],
+   "personas": [
+    {
+     "key": "ip",
+     "name": "IP",
+     "landingpage": "/ip",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Fichtel%20Leistungselektronik%20GmbH%20%26%20Co.%20KG%22%20AND%20%28%22Patentabteilung%22%20OR%20%22Leiter%20Patente%22%20OR%20%22IP%20Manager%22%20OR%20%22Patentingenieur%22%29"
+    },
+    {
+     "key": "strategy",
+     "name": "Strategie/Innovation",
+     "landingpage": "/strategie-innovation",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Fichtel%20Leistungselektronik%20GmbH%20%26%20Co.%20KG%22%20AND%20%28%22Head%20of%20Innovation%22%20OR%20%22Technologiescouting%22%20OR%20%22Strategie%22%29"
+    }
+   ]
+  },
+  {
+   "id": "co-001",
+   "name": "Brenner Antriebstechnik GmbH",
+   "segment": "industrie",
+   "industry": "Maschinenbau",
+   "city": "Nürnberg",
+   "country": "DE",
+   "employees": 4800,
+   "filings_12m": 14,
+   "filings_prev_12m": 12,
+   "sources": [
+    "PATOffice",
+    "SalesViewer"
+   ],
+   "hubspot": {
+    "status": "neu"
+   },
+   "fit": 44,
+   "timing": 34,
+   "total": 78,
+   "why_now": [
+    "2 Einspruchsverfahren in 12 Monaten",
+    "2 neue Technikfelder (CPC) seit 2025",
+    "2 Website-Besuche in 30 Tagen, u. a. Preisseite",
+    "Stellenanzeige für Patent-/IP-Rolle"
+   ],
+   "personas": [
+    {
+     "key": "ip",
+     "name": "IP",
+     "landingpage": "/ip",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Brenner%20Antriebstechnik%20GmbH%22%20AND%20%28%22Patentabteilung%22%20OR%20%22Leiter%20Patente%22%20OR%20%22IP%20Manager%22%20OR%20%22Patentingenieur%22%29"
+    },
+    {
+     "key": "strategy",
+     "name": "Strategie/Innovation",
+     "landingpage": "/strategie-innovation",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Brenner%20Antriebstechnik%20GmbH%22%20AND%20%28%22Head%20of%20Innovation%22%20OR%20%22Technologiescouting%22%20OR%20%22Strategie%22%29"
+    }
+   ]
+  },
+  {
+   "id": "co-018",
+   "name": "Talheim Kunststofftechnik AG",
+   "segment": "industrie",
+   "industry": "Chemie",
+   "city": "Nürnberg",
+   "country": "DE",
+   "employees": 450,
+   "filings_12m": 26,
+   "filings_prev_12m": 26,
+   "sources": [
+    "PATOffice",
+    "SalesViewer",
+    "Webflow"
+   ],
+   "hubspot": {
+    "status": "neu"
+   },
+   "fit": 50,
+   "timing": 24,
+   "total": 74,
+   "why_now": [
+    "Wettbewerber mit 6 neuen Anmeldungen im eigenen Produktfeld",
+    "1 Website-Besuche in 30 Tagen",
+    "Webflow-Formular: Webinar-Anmeldung"
+   ],
+   "personas": [
+    {
+     "key": "clevel",
+     "name": "C-Level",
+     "landingpage": "/geschaeftsfuehrung",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Talheim%20Kunststofftechnik%20AG%22%20AND%20%28%22CEO%22%20OR%20%22CTO%22%20OR%20%22Gesch%C3%A4ftsf%C3%BChrer%22%29"
+    },
+    {
+     "key": "rnd",
+     "name": "R&D",
+     "landingpage": "/forschung-entwicklung",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Talheim%20Kunststofftechnik%20AG%22%20AND%20%28%22Head%20of%20R%26D%22%20OR%20%22Leiter%20Entwicklung%22%20OR%20%22F%26E%20Leiter%22%29"
+    }
+   ]
+  },
+  {
+   "id": "co-017",
+   "name": "Sandmeier Laborgeräte GmbH",
+   "segment": "industrie",
+   "industry": "Medizintechnik",
+   "city": "Graz",
+   "country": "AT",
+   "employees": 9000,
+   "filings_12m": 14,
+   "filings_prev_12m": 20,
+   "sources": [
+    "PATOffice",
+    "SalesViewer"
+   ],
+   "hubspot": {
+    "status": "neu"
+   },
+   "fit": 44,
+   "timing": 28,
+   "total": 72,
+   "why_now": [
+    "1 Einspruchsverfahren in 12 Monaten",
+    "2 neue Technikfelder (CPC) seit 2025",
+    "Wettbewerber mit 14 neuen Anmeldungen im eigenen Produktfeld",
+    "1 Website-Besuche in 30 Tagen"
+   ],
+   "personas": [
+    {
+     "key": "ip",
+     "name": "IP",
+     "landingpage": "/ip",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Sandmeier%20Laborger%C3%A4te%20GmbH%22%20AND%20%28%22Patentabteilung%22%20OR%20%22Leiter%20Patente%22%20OR%20%22IP%20Manager%22%20OR%20%22Patentingenieur%22%29"
+    },
+    {
+     "key": "product",
+     "name": "Produkt & Portfolio",
+     "landingpage": "/produkt-portfolio",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Sandmeier%20Laborger%C3%A4te%20GmbH%22%20AND%20%28%22Produktmanagement%22%20OR%20%22Portfolio%20Manager%22%20OR%20%22Head%20of%20Product%22%29"
+    }
+   ]
+  },
+  {
+   "id": "kz-005",
+   "name": "Wendorf Birkenfeld Patentanwälte PartG mbB",
+   "segment": "kanzlei",
+   "industry": "Patentkanzlei",
+   "city": "Nürnberg",
+   "country": "DE",
+   "employees": 70,
+   "filings_12m": 0,
+   "filings_prev_12m": 0,
+   "sources": [
+    "PATOffice",
+    "SalesViewer"
+   ],
+   "hubspot": {
+    "status": "neu"
+   },
+   "fit": 50,
+   "timing": 22,
+   "total": 72,
+   "why_now": [
+    "9 Einspruchsverfahren in 12 Monaten",
+    "4 Website-Besuche in 30 Tagen, u. a. Preisseite"
+   ],
+   "personas": [
+    {
+     "key": "lawfirm",
+     "name": "Kanzleien",
+     "landingpage": "/kanzleien",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Wendorf%20Birkenfeld%20Patentanw%C3%A4lte%20PartG%20mbB%22%20AND%20%28%22Patentanwalt%22%20OR%20%22Partner%22%29"
+    }
+   ]
+  },
+  {
+   "id": "co-021",
+   "name": "Wendorf Werkstofftechnik AG",
+   "segment": "industrie",
+   "industry": "Chemie",
+   "city": "Hannover",
+   "country": "DE",
+   "employees": 800,
+   "filings_12m": 13,
+   "filings_prev_12m": 9,
+   "sources": [
+    "PATOffice",
+    "Webflow"
+   ],
+   "hubspot": {
+    "status": "neu"
+   },
+   "fit": 43,
+   "timing": 28,
+   "total": 71,
+   "why_now": [
+    "Anmeldungen +44 % ggü. Vorjahr (9 → 13)",
+    "Wettbewerber mit 14 neuen Anmeldungen im eigenen Produktfeld",
+    "Webflow-Formular: Kontaktformular"
+   ],
+   "personas": [
+    {
+     "key": "clevel",
+     "name": "C-Level",
+     "landingpage": "/geschaeftsfuehrung",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Wendorf%20Werkstofftechnik%20AG%22%20AND%20%28%22CEO%22%20OR%20%22CTO%22%20OR%20%22Gesch%C3%A4ftsf%C3%BChrer%22%29"
+    },
+    {
+     "key": "product",
+     "name": "Produkt & Portfolio",
+     "landingpage": "/produkt-portfolio",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Wendorf%20Werkstofftechnik%20AG%22%20AND%20%28%22Produktmanagement%22%20OR%20%22Portfolio%20Manager%22%20OR%20%22Head%20of%20Product%22%29"
+    }
+   ]
+  },
+  {
+   "id": "co-042",
+   "name": "Holzer Medizintechnik AG",
+   "segment": "industrie",
+   "industry": "Medizintechnik",
+   "city": "Ulm",
+   "country": "DE",
+   "employees": 180,
+   "filings_12m": 29,
+   "filings_prev_12m": 18,
+   "sources": [
+    "PATOffice"
+   ],
+   "hubspot": {
+    "status": "neu"
+   },
+   "fit": 45,
+   "timing": 26,
+   "total": 71,
+   "why_now": [
+    "Anmeldungen +61 % ggü. Vorjahr (18 → 29)",
+    "1 Einspruchsverfahren in 12 Monaten",
+    "3 neue Technikfelder (CPC) seit 2025"
+   ],
+   "personas": [
+    {
+     "key": "clevel",
+     "name": "C-Level",
+     "landingpage": "/geschaeftsfuehrung",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Holzer%20Medizintechnik%20AG%22%20AND%20%28%22CEO%22%20OR%20%22CTO%22%20OR%20%22Gesch%C3%A4ftsf%C3%BChrer%22%29"
+    },
+    {
+     "key": "strategy",
+     "name": "Strategie/Innovation",
+     "landingpage": "/strategie-innovation",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Holzer%20Medizintechnik%20AG%22%20AND%20%28%22Head%20of%20Innovation%22%20OR%20%22Technologiescouting%22%20OR%20%22Strategie%22%29"
+    }
+   ]
+  },
+  {
+   "id": "co-006",
+   "name": "Hollmann Sensorik GmbH & Co. KG",
+   "segment": "industrie",
+   "industry": "Elektrotechnik",
+   "city": "Regensburg",
+   "country": "DE",
+   "employees": 9000,
+   "filings_12m": 31,
+   "filings_prev_12m": 31,
+   "sources": [
+    "PATOffice",
+    "HubSpot"
+   ],
+   "hubspot": {
+    "status": "kontaktiert",
+    "channel": "LinkedIn",
+    "days_ago": 120,
+    "role": "Leitung Patente"
+   },
+   "fit": 50,
+   "timing": 18,
+   "total": 68,
+   "why_now": [
+    "3 neue Technikfelder (CPC) seit 2025",
+    "Wettbewerber mit 9 neuen Anmeldungen im eigenen Produktfeld",
+    "Stellenanzeige für Patent-/IP-Rolle"
+   ],
+   "personas": [
+    {
+     "key": "ip",
+     "name": "IP",
+     "landingpage": "/ip",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Hollmann%20Sensorik%20GmbH%20%26%20Co.%20KG%22%20AND%20%28%22Patentabteilung%22%20OR%20%22Leiter%20Patente%22%20OR%20%22IP%20Manager%22%20OR%20%22Patentingenieur%22%29"
+    },
+    {
+     "key": "product",
+     "name": "Produkt & Portfolio",
+     "landingpage": "/produkt-portfolio",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Hollmann%20Sensorik%20GmbH%20%26%20Co.%20KG%22%20AND%20%28%22Produktmanagement%22%20OR%20%22Portfolio%20Manager%22%20OR%20%22Head%20of%20Product%22%29"
+    }
+   ]
+  },
+  {
+   "id": "co-030",
+   "name": "Hagedorn Batterietechnik AG",
+   "segment": "industrie",
+   "industry": "Energie",
+   "city": "Karlsruhe",
+   "country": "DE",
+   "employees": 180,
+   "filings_12m": 11,
+   "filings_prev_12m": 7,
+   "sources": [
+    "PATOffice",
+    "SalesViewer"
+   ],
+   "hubspot": {
+    "status": "neu"
+   },
+   "fit": 36,
+   "timing": 28,
+   "total": 64,
+   "why_now": [
+    "Anmeldungen +57 % ggü. Vorjahr (7 → 11)",
+    "2 Einspruchsverfahren in 12 Monaten",
+    "1 Website-Besuche in 30 Tagen"
+   ],
+   "personas": [
+    {
+     "key": "clevel",
+     "name": "C-Level",
+     "landingpage": "/geschaeftsfuehrung",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Hagedorn%20Batterietechnik%20AG%22%20AND%20%28%22CEO%22%20OR%20%22CTO%22%20OR%20%22Gesch%C3%A4ftsf%C3%BChrer%22%29"
+    },
+    {
+     "key": "rnd",
+     "name": "R&D",
+     "landingpage": "/forschung-entwicklung",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Hagedorn%20Batterietechnik%20AG%22%20AND%20%28%22Head%20of%20R%26D%22%20OR%20%22Leiter%20Entwicklung%22%20OR%20%22F%26E%20Leiter%22%29"
+    }
+   ]
+  },
+  {
+   "id": "co-000",
+   "name": "Albrecht Optik GmbH",
+   "segment": "industrie",
+   "industry": "Optik & Photonik",
+   "city": "Augsburg",
+   "country": "DE",
+   "employees": 4800,
+   "filings_12m": 15,
+   "filings_prev_12m": 10,
+   "sources": [
+    "PATOffice"
+   ],
+   "hubspot": {
+    "status": "neu"
+   },
+   "fit": 45,
+   "timing": 18,
+   "total": 63,
+   "why_now": [
+    "Anmeldungen +50 % ggü. Vorjahr (10 → 15)",
+    "3 neue Technikfelder (CPC) seit 2025"
+   ],
+   "personas": [
+    {
+     "key": "ip",
+     "name": "IP",
+     "landingpage": "/ip",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Albrecht%20Optik%20GmbH%22%20AND%20%28%22Patentabteilung%22%20OR%20%22Leiter%20Patente%22%20OR%20%22IP%20Manager%22%20OR%20%22Patentingenieur%22%29"
+    },
+    {
+     "key": "strategy",
+     "name": "Strategie/Innovation",
+     "landingpage": "/strategie-innovation",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Albrecht%20Optik%20GmbH%22%20AND%20%28%22Head%20of%20Innovation%22%20OR%20%22Technologiescouting%22%20OR%20%22Strategie%22%29"
+    }
+   ]
+  },
+  {
+   "id": "co-009",
+   "name": "Kranich Werkstofftechnik GmbH & Co. KG",
+   "segment": "industrie",
+   "industry": "Chemie",
+   "city": "Regensburg",
+   "country": "DE",
+   "employees": 9000,
+   "filings_12m": 11,
+   "filings_prev_12m": 11,
+   "sources": [
+    "PATOffice",
+    "SalesViewer"
+   ],
+   "hubspot": {
+    "status": "neu"
+   },
+   "fit": 41,
+   "timing": 22,
+   "total": 63,
+   "why_now": [
+    "3 Einspruchsverfahren in 12 Monaten",
+    "4 Website-Besuche in 30 Tagen, u. a. Preisseite"
+   ],
+   "personas": [
+    {
+     "key": "ip",
+     "name": "IP",
+     "landingpage": "/ip",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Kranich%20Werkstofftechnik%20GmbH%20%26%20Co.%20KG%22%20AND%20%28%22Patentabteilung%22%20OR%20%22Leiter%20Patente%22%20OR%20%22IP%20Manager%22%20OR%20%22Patentingenieur%22%29"
+    },
+    {
+     "key": "rnd",
+     "name": "R&D",
+     "landingpage": "/forschung-entwicklung",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Kranich%20Werkstofftechnik%20GmbH%20%26%20Co.%20KG%22%20AND%20%28%22Head%20of%20R%26D%22%20OR%20%22Leiter%20Entwicklung%22%20OR%20%22F%26E%20Leiter%22%29"
+    }
+   ]
+  },
+  {
+   "id": "co-015",
+   "name": "Quandtner Hydraulik GmbH",
+   "segment": "industrie",
+   "industry": "Maschinenbau",
+   "city": "Nürnberg",
+   "country": "DE",
+   "employees": 800,
+   "filings_12m": 24,
+   "filings_prev_12m": 21,
+   "sources": [
+    "PATOffice",
+    "SalesViewer",
+    "HubSpot"
+   ],
+   "hubspot": {
+    "status": "bekannt"
+   },
+   "fit": 50,
+   "timing": 8,
+   "total": 58,
+   "why_now": [
+    "4 Website-Besuche in 30 Tagen"
+   ],
+   "personas": [
+    {
+     "key": "clevel",
+     "name": "C-Level",
+     "landingpage": "/geschaeftsfuehrung",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Quandtner%20Hydraulik%20GmbH%22%20AND%20%28%22CEO%22%20OR%20%22CTO%22%20OR%20%22Gesch%C3%A4ftsf%C3%BChrer%22%29"
+    },
+    {
+     "key": "rnd",
+     "name": "R&D",
+     "landingpage": "/forschung-entwicklung",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Quandtner%20Hydraulik%20GmbH%22%20AND%20%28%22Head%20of%20R%26D%22%20OR%20%22Leiter%20Entwicklung%22%20OR%20%22F%26E%20Leiter%22%29"
+    }
+   ]
+  },
+  {
+   "id": "co-034",
+   "name": "Marbach Sensorik GmbH & Co. KG",
+   "segment": "industrie",
+   "industry": "Elektrotechnik",
+   "city": "Dresden",
+   "country": "DE",
+   "employees": 1200,
+   "filings_12m": 23,
+   "filings_prev_12m": 25,
+   "sources": [
+    "PATOffice",
+    "SalesViewer",
+    "HubSpot"
+   ],
+   "hubspot": {
+    "status": "kontaktiert",
+    "channel": "Telefon",
+    "days_ago": 120,
+    "role": "Produktmanagement"
+   },
+   "fit": 50,
+   "timing": 8,
+   "total": 58,
+   "why_now": [
+    "4 Website-Besuche in 30 Tagen"
+   ],
+   "personas": [
+    {
+     "key": "ip",
+     "name": "IP",
+     "landingpage": "/ip",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Marbach%20Sensorik%20GmbH%20%26%20Co.%20KG%22%20AND%20%28%22Patentabteilung%22%20OR%20%22Leiter%20Patente%22%20OR%20%22IP%20Manager%22%20OR%20%22Patentingenieur%22%29"
+    },
+    {
+     "key": "rnd",
+     "name": "R&D",
+     "landingpage": "/forschung-entwicklung",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Marbach%20Sensorik%20GmbH%20%26%20Co.%20KG%22%20AND%20%28%22Head%20of%20R%26D%22%20OR%20%22Leiter%20Entwicklung%22%20OR%20%22F%26E%20Leiter%22%29"
+    }
+   ]
+  },
+  {
+   "id": "kz-001",
+   "name": "Grünwald & Holzer Patentanwälte",
+   "segment": "kanzlei",
+   "industry": "Patentkanzlei",
+   "city": "Wien",
+   "country": "AT",
+   "employees": 40,
+   "filings_12m": 0,
+   "filings_prev_12m": 0,
+   "sources": [
+    "PATOffice",
+    "SalesViewer",
+    "HubSpot"
+   ],
+   "hubspot": {
+    "status": "kontaktiert",
+    "channel": "Messe",
+    "days_ago": 310,
+    "role": "Patentanwalt"
+   },
+   "fit": 38,
+   "timing": 16,
+   "total": 54,
+   "why_now": [
+    "4 Einspruchsverfahren in 12 Monaten",
+    "4 Website-Besuche in 30 Tagen"
+   ],
+   "personas": [
+    {
+     "key": "lawfirm",
+     "name": "Kanzleien",
+     "landingpage": "/kanzleien",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Gr%C3%BCnwald%20%26%20Holzer%20Patentanw%C3%A4lte%22%20AND%20%28%22Patentanwalt%22%20OR%20%22Partner%22%29"
+    }
+   ]
+  },
+  {
+   "id": "kz-002",
+   "name": "Dornfeld Gernrode Patentanwälte PartG mbB",
+   "segment": "kanzlei",
+   "industry": "Patentkanzlei",
+   "city": "Dortmund",
+   "country": "DE",
+   "employees": 25,
+   "filings_12m": 0,
+   "filings_prev_12m": 0,
+   "sources": [
+    "PATOffice"
+   ],
+   "hubspot": {
+    "status": "neu"
+   },
+   "fit": 46,
+   "timing": 8,
+   "total": 54,
+   "why_now": [
+    "9 Einspruchsverfahren in 12 Monaten"
+   ],
+   "personas": [
+    {
+     "key": "lawfirm",
+     "name": "Kanzleien",
+     "landingpage": "/kanzleien",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Dornfeld%20Gernrode%20Patentanw%C3%A4lte%20PartG%20mbB%22%20AND%20%28%22Patentanwalt%22%20OR%20%22Partner%22%29"
+    }
+   ]
+  },
+  {
+   "id": "co-029",
+   "name": "Gernrode Verpackungsmaschinen AG",
+   "segment": "industrie",
+   "industry": "Maschinenbau",
+   "city": "Augsburg",
+   "country": "DE",
+   "employees": 180,
+   "filings_12m": 11,
+   "filings_prev_12m": 5,
+   "sources": [
+    "PATOffice"
+   ],
+   "hubspot": {
+    "status": "neu"
+   },
+   "fit": 36,
+   "timing": 12,
+   "total": 48,
+   "why_now": [
+    "Anmeldungen +120 % ggü. Vorjahr (5 → 11)"
+   ],
+   "personas": [
+    {
+     "key": "clevel",
+     "name": "C-Level",
+     "landingpage": "/geschaeftsfuehrung",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Gernrode%20Verpackungsmaschinen%20AG%22%20AND%20%28%22CEO%22%20OR%20%22CTO%22%20OR%20%22Gesch%C3%A4ftsf%C3%BChrer%22%29"
+    },
+    {
+     "key": "rnd",
+     "name": "R&D",
+     "landingpage": "/forschung-entwicklung",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Gernrode%20Verpackungsmaschinen%20AG%22%20AND%20%28%22Head%20of%20R%26D%22%20OR%20%22Leiter%20Entwicklung%22%20OR%20%22F%26E%20Leiter%22%29"
+    }
+   ]
+  },
+  {
+   "id": "kz-003",
+   "name": "Albrecht & Rehbein Patentanwälte",
+   "segment": "kanzlei",
+   "industry": "Patentkanzlei",
+   "city": "Graz",
+   "country": "AT",
+   "employees": 40,
+   "filings_12m": 0,
+   "filings_prev_12m": 0,
+   "sources": [
+    "PATOffice",
+    "SalesViewer"
+   ],
+   "hubspot": {
+    "status": "neu"
+   },
+   "fit": 32,
+   "timing": 16,
+   "total": 48,
+   "why_now": [
+    "9 Einspruchsverfahren in 12 Monaten",
+    "2 Website-Besuche in 30 Tagen"
+   ],
+   "personas": [
+    {
+     "key": "lawfirm",
+     "name": "Kanzleien",
+     "landingpage": "/kanzleien",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Albrecht%20%26%20Rehbein%20Patentanw%C3%A4lte%22%20AND%20%28%22Patentanwalt%22%20OR%20%22Partner%22%29"
+    }
+   ]
+  },
+  {
+   "id": "kz-004",
+   "name": "Dornfeld Ulmenau Patentanwälte PartG mbB",
+   "segment": "kanzlei",
+   "industry": "Patentkanzlei",
+   "city": "Dresden",
+   "country": "DE",
+   "employees": 40,
+   "filings_12m": 0,
+   "filings_prev_12m": 0,
+   "sources": [
+    "PATOffice",
+    "HubSpot"
+   ],
+   "hubspot": {
+    "status": "kontaktiert",
+    "channel": "E-Mail",
+    "days_ago": 120,
+    "role": "Patentanwalt"
+   },
+   "fit": 26,
+   "timing": 8,
+   "total": 34,
+   "why_now": [
+    "4 Einspruchsverfahren in 12 Monaten"
+   ],
+   "personas": [
+    {
+     "key": "lawfirm",
+     "name": "Kanzleien",
+     "landingpage": "/kanzleien",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Dornfeld%20Ulmenau%20Patentanw%C3%A4lte%20PartG%20mbB%22%20AND%20%28%22Patentanwalt%22%20OR%20%22Partner%22%29"
+    }
+   ]
+  },
+  {
+   "id": "kz-007",
+   "name": "Grünwald & Kranich Patentanwälte",
+   "segment": "kanzlei",
+   "industry": "Patentkanzlei",
+   "city": "Wien",
+   "country": "AT",
+   "employees": 12,
+   "filings_12m": 0,
+   "filings_prev_12m": 0,
+   "sources": [
+    "PATOffice"
+   ],
+   "hubspot": {
+    "status": "neu"
+   },
+   "fit": 26,
+   "timing": 8,
+   "total": 34,
+   "why_now": [
+    "15 Einspruchsverfahren in 12 Monaten"
+   ],
+   "personas": [
+    {
+     "key": "lawfirm",
+     "name": "Kanzleien",
+     "landingpage": "/kanzleien",
+     "salesnav": "https://www.linkedin.com/sales/search/people?keywords=%22Gr%C3%BCnwald%20%26%20Kranich%20Patentanw%C3%A4lte%22%20AND%20%28%22Patentanwalt%22%20OR%20%22Partner%22%29"
+    }
+   ]
+  }
+ ]
+}

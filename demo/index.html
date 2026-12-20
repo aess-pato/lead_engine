@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lead Engine Demo</title>
+<meta name="claude:search" content="Klickbarer Prototyp einer Prospecting-Liste: Unternehmen mit Patentaktivität werden nach ICP-Passung und aktuellen Signalen bewertet, mit HubSpot abgeglichen und Personas mit Sales-Navigator-Suchlinks zugeordnet. Filter nach Persona, Status und Quelle, Trichter von gefundenen Firmen bis zu heißen Leads. Ähnlich einer Lead-Liste oder einem Sales-Intelligence-Dashboard, mit fiktiven Beispieldaten.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#eef2f4);--mut:light-dark(#5a6168,#9fb0b9);--red:light-dark(#e3120b,#ff5a4f);--slate:light-dark(#2e6f8e,#7fb8d4);--pan:light-dark(#e3ecf0,#18262d);--rule:light-dark(#d3dde2,#2a3a42)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,5vw,52px);max-width:22ch}
+h2{font-size:clamp(24px,3vw,32px);margin-bottom:12px}
+.tab{display:inline-block;background:var(--red);color:#fff;font-weight:600;font-size:14px;padding:4px 10px;margin-bottom:18px}
+.lead{font-size:18px;color:var(--mut);max-width:62ch;margin:14px 0 0}
+.note{font-size:13px;color:var(--mut);margin-top:8px}
+.top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+@media(max-width:800px){.top{grid-template-columns:minmax(0,1fr)}}
+.fun{display:grid;gap:10px}
+.fr{display:grid;grid-template-columns:9.5em minmax(0,1fr) 2.5em;gap:10px;align-items:center;font-size:14px}
+.fr b{font-size:20px;text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:22px;background:var(--pan)}
+.bar i{display:block;height:100%;background:var(--slate)}
+.fr.hot i{background:var(--red)}
+.ex{font-size:13px;color:var(--mut);border-top:1px solid var(--rule);padding-top:8px}
+.filters{background:var(--pan)}
+.fl{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+label{display:grid;gap:4px;font-size:13px;color:var(--mut);font-weight:500}
+select,input{font:16px Inter,system-ui,sans-serif;min-height:44px;padding:8px 10px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:2px}
+input{width:min(260px,80vw)}
+select:focus-visible,input:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--slate);outline-offset:2px}
+#count{font-size:14px;color:var(--mut);margin-left:auto;align-self:center}
+#list{display:grid;gap:0}
+.row{display:grid;grid-template-columns:72px minmax(0,1.3fr) minmax(0,1.2fr) minmax(0,1fr);gap:18px 24px;padding:20px 0;border-bottom:1px solid var(--rule)}
+@media(max-width:900px){.row{grid-template-columns:64px minmax(0,1fr)}.row>.c3,.row>.c4{grid-column:2}}
+.sc{font-family:"Source Serif 4",Georgia,serif;font-size:34px;line-height:1;font-variant-numeric:tabular-nums}
+.sc.hot{color:var(--red)}
+.sb{display:flex;height:6px;margin-top:8px;background:var(--pan)}
+.sb i{background:var(--slate)}.sb u{background:var(--red)}
+.sl{font-size:12px;color:var(--mut);margin-top:4px}
+.nm{font-weight:600;font-size:17px;line-height:1.3}
+.meta{font-size:14px;color:var(--mut)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tag{font-size:12px;padding:2px 8px;background:var(--pan);border-radius:2px}
+ul{margin:0;padding-left:18px;font-size:14px}
+li{margin-bottom:2px}
+.hs{font-size:14px;margin-bottom:8px}
+.hs b{font-weight:600}
+.hs.neu b{color:var(--red)}
+.p{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:6px;font-size:14px}
+.p strong{font-weight:600;min-width:9.5em}
+.btn{display:inline-flex;align-items:center;min-height:36px;padding:4px 10px;border:1px solid var(--slate);color:var(--slate);text-decoration:none;font-size:13px;font-weight:500;border-radius:2px}
+.btn:hover{background:var(--slate);color:var(--bg)}
+.lp{font-size:12px;color:var(--mut)}
+.empty{padding:40px 0;color:var(--mut)}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.how h3{font-size:16px;margin:0 0 6px}
+.how p{margin:0;font-size:15px;color:var(--mut)}
+.steps{display:grid;gap:8px;margin-top:8px}
+.st{display:grid;grid-template-columns:minmax(0,12em) minmax(0,1fr);gap:12px;font-size:15px;border-top:1px solid var(--rule);padding-top:8px}
+.st span:first-child{font-weight:600}
+details{margin-top:28px;font-size:14px}
+summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+textarea{width:100%;min-height:140px;font:13px ui-monospace,monospace;padding:8px;background:var(--bg);color:var(--ink);border:1px solid var(--rule)}
+button{font:500 15px Inter,system-ui,sans-serif;min-height:44px;padding:8px 16px;background:var(--slate);color:#fff;border:0;border-radius:2px;cursor:pointer;margin-top:8px}
+#err{color:var(--red);font-size:14px}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band">
+ <div class="in top">
+  <div>
+   <span class="tab">PATOffice Lead Engine</span>
+   <h1 id="title">Neue Zielunternehmen dieser Woche</h1>
+   <p class="lead" id="sub">Unternehmen mit Patentaktivität, bewertet nach ICP-Passung und aktuellen Signalen, abgeglichen mit HubSpot.</p>
+   <p class="note">Beispieldaten: alle Unternehmen sind fiktiv. Sales-Navigator-Links zeigen das Format, finden aber keine Treffer.</p>
+  </div>
+  <div class="fun" id="funnel" aria-label="Trichter"></div>
+ </div>
+</header>
+
+<section class="band filters" aria-label="Filter">
+ <div class="in fl">
+  <label for="fp">Persona<select id="fp"><option value="">Alle Personas</option></select></label>
+  <label for="fs">HubSpot-Status<select id="fs"><option value="">Alle</option><option value="neu">Neu – noch nie gesehen</option><option value="bekannt">Bekannt, nie angesprochen</option><option value="kontaktiert">Früher kontaktiert</option></select></label>
+  <label for="fq">Quelle<select id="fq"><option value="">Alle Quellen</option><option>PATOffice</option><option>SalesViewer</option><option>Webflow</option><option>HubSpot</option></select></label>
+  <label for="fh">Score<select id="fh"><option value="">Alle</option><option value="70">Nur heiß (ab 70)</option></select></label>
+  <label for="ft">Suche<input id="ft" type="search" placeholder="Firma, Ort, Branche"></label>
+  <span id="count"></span>
+ </div>
+</section>
+
+<main class="band" style="padding-top:8px">
+ <div class="in" id="list"></div>
+</main>
+
+<section class="band" style="background:var(--pan)">
+ <div class="in">
+  <h2>So entsteht die Liste</h2>
+  <div class="steps" id="steps"></div>
+  <div class="how" style="margin-top:32px">
+   <div><h3>Score = Passung + Timing</h3><p>Bis zu 50 Punkte für die ICP-Passung (DACH, eigene F&amp;E, Größe, Anmeldevolumen) und bis zu 50 für Timing-Signale. Ab 70 gilt ein Unternehmen als heiß.</p></div>
+   <div><h3>Persona steuert die Ansprache</h3><p>Pro Unternehmen 1–2 Personas, jede mit eigener Landingpage und einem vorbereiteten Sales-Navigator-Suchlink.</p></div>
+   <div><h3>Kein Doppelkontakt</h3><p>Kunden, offene Deals und alle, die in den letzten 90 Tagen angesprochen wurden, fallen automatisch heraus.</p></div>
+  </div>
+  <details>
+   <summary>Eigene Daten einfügen</summary>
+   <p>JSON im Format der Pipeline-Ausgabe (<code>demo/leads.json</code>) einfügen, die Liste wird damit neu aufgebaut.</p>
+   <textarea id="paste" aria-label="JSON-Daten"></textarea>
+   <button id="load" type="button">Daten laden</button> <span id="err"></span>
+  </details>
+ </div>
+</section>
+
+<script>
+{
+const P={ip:'IP',rnd:'R&D',product:'Produkt & Portfolio',strategy:'Strategie/Innovation',clevel:'C-Level',lawfirm:'Kanzleien'};
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let data=null,rows=[];
+$('fp').insertAdjacentHTML('beforeend',Object.entries(P).map(([k,v])=>`<option value="${k}">${esc(v)}</option>`).join(''));
+
+const hsText=h=>h.status==='neu'?'<b>Neu</b> – noch nicht in HubSpot'
+ :h.status==='bekannt'?'<b>In HubSpot</b>, noch nie angesprochen'
+ :h.status==='kontaktiert'?`<b>Kontaktiert</b> vor ${esc(h.days_ago)} Tagen per ${esc(h.channel)} (${esc(h.role)})`:esc(h.status);
+const hsPlain=h=>hsText(h).replace(/<[^>]+>/g,'');
+
+function head(){
+ const f=data.funnel,e=data.excluded,ex=Object.values(e).reduce((a,b)=>a+b,0);
+ $('title').textContent=`${f.heiss} Unternehmen sind diese Woche reif für den Erstkontakt`;
+ $('sub').textContent=`Aus ${f.gefunden} Firmen mit Patentaktivität passen ${f.icp} zum ICP. Nach dem HubSpot-Abgleich bleiben ${f.nach_abgleich}, davon ${f.heiss} mit Score ab 70.`;
+ const st=[['Mit Patentaktivität',f.gefunden],['Passen zum ICP',f.icp],['Nach HubSpot-Abgleich',f.nach_abgleich],['Heiß (Score ab 70)',f.heiss,1]];
+ $('funnel').innerHTML=st.map(([l,n,h])=>`<div class="fr${h?' hot':''}"><span>${l}</span><span class="bar"><i style="width:${n/f.gefunden*100}%"></i></span><b>${esc(n)}</b></div>`).join('')
+  +`<div class="ex">Aussortiert beim Abgleich: ${esc(e.kunde)} Kunden, ${esc(e.offener_deal)} offene Deals, ${esc(e['kürzlich kontaktiert'])} in den letzten 90 Tagen kontaktiert.</div>`;
+ $('steps').innerHTML=[
+  ['1 · Firmen finden',`PATOffice-Daten: DACH-Anmelder mit mindestens 10 Anmeldungen pro Jahr, dazu Kanzleien nach vertretenen Anmeldungen – hier ${f.gefunden} Firmen.`],
+  ['2 · Signale',`SalesViewer-Besuche, Webflow-Formulare, Stellenanzeigen, Einsprüche, neue Technikfelder.`],
+  ['3 · Personen',`Heute: Sales-Navigator-Suchlink pro Persona. Später optional ein Datenanbieter wie Dealfront.`],
+  ['4 · HubSpot-Abgleich',`${ex} Firmen aussortiert, Kontakthistorie mit Kanal und Datum übernommen.`],
+  ['5 · Score & Persona',`${f.nach_abgleich} Firmen bewertet, jede mit Begründung und 1–2 Personas.`]
+ ].map(([a,b])=>`<div class="st"><span>${esc(a)}</span><span>${esc(b)}</span></div>`).join('');
+}
+
+function draw(){
+ const p=$('fp').value,s=$('fs').value,q=$('fq').value,h=+$('fh').value||0,t=$('ft').value.trim().toLowerCase();
+ rows=data.leads.filter(l=>(!p||l.personas.some(x=>x.key===p))&&(!s||l.hubspot.status===s)&&(!q||l.sources.includes(q))&&l.total>=h
+  &&(!t||[l.name,l.city,l.industry].join(' ').toLowerCase().includes(t)));
+ $('count').textContent=`${rows.length} von ${data.leads.length} Unternehmen`;
+ $('list').innerHTML=rows.length?rows.map(l=>{
+  const g=l.segment==='kanzlei'?`${esc(l.employees)} Mitarbeitende · Patentkanzlei`
+   :`${esc(l.employees)} Mitarbeitende · ${esc(l.filings_prev_12m)} → ${esc(l.filings_12m)} Anmeldungen/Jahr`;
+  return `<article class="row">
+   <div><div class="sc${l.total>=70?' hot':''}">${esc(l.total)}</div>
+    <div class="sb" title="Passung ${esc(l.fit)}, Timing ${esc(l.timing)}"><i style="width:${l.fit}%"></i><u style="width:${l.timing}%"></u></div>
+    <div class="sl">${esc(l.fit)} + ${esc(l.timing)}</div></div>
+   <div><div class="nm">${esc(l.name)}</div>
+    <div class="meta">${esc(l.city)}, ${esc(l.country)} · ${esc(l.industry)}</div>
+    <div class="meta">${g}</div>
+    <div class="tags">${l.sources.map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</div></div>
+   <div class="c3"><ul>${l.why_now.map(w=>`<li>${esc(w)}</li>`).join('')||'<li>Nur ICP-Passung, keine aktuellen Signale</li>'}</ul></div>
+   <div class="c4"><div class="hs ${esc(l.hubspot.status)}">${hsText(l.hubspot)}</div>
+    ${l.personas.map(x=>`<div class="p"><strong>${esc(x.name)}</strong><a class="btn" href="${esc(x.salesnav)}" target="_blank" rel="noopener">In Sales Navigator suchen</a><span class="lp">LP ${esc(x.landingpage)}</span></div>`).join('')}</div>
+  </article>`}).join(''):'<p class="empty">Keine Unternehmen für diese Filter.</p>';
+}
+
+function show(d){data=d;head();draw()}
+['fp','fs','fq','fh'].forEach(i=>$(i).addEventListener('change',()=>data&&draw()));
+$('ft').addEventListener('input',()=>data&&draw());
+$('load').addEventListener('click',()=>{try{const d=JSON.parse($('paste').value);if(!d.leads||!d.funnel)throw 0;$('err').textContent='';show(d)}catch{$('err').textContent='Das ist kein gültiges Pipeline-JSON.'}});
+addEventListener('claude:export',e=>e.detail.setRows('#list',rows.map(l=>({Score:l.total,Unternehmen:l.name,Ort:`${l.city}, ${l.country}`,Branche:l.industry,Quellen:l.sources.join(', '),'Warum jetzt':l.why_now.join('; '),HubSpot:hsPlain(l.hubspot),Personas:l.personas.map(x=>x.name).join(', '),'Sales Navigator':l.personas.map(x=>x.salesnav).join(' ')}))));
+fetch('leads.json').then(r=>r.json()).then(show).catch(()=>{$('list').innerHTML='<p class="empty">Die Daten konnten nicht geladen werden.</p>'});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
