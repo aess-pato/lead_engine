@@ -31,6 +31,8 @@ const myTask=id=>{const d=st(id);return d.task&&!d.task.done&&d.assignee&&d.assi
 const nm=id=>prof[id]?.name||'Jemand';
 const av=(id,c='')=>prof[id]?.avatarUrl?`<img class="av ${c}" alt="" src="${esc(prof[id].avatarUrl)}">`:`<span class="av ${c}"></span>`;
 const scls=t=>t>=70?'hot':t>=50?'mid':'';
+const warm=l=>!!l.intent&&(l.intent.visits>0||!!l.intent.form);
+const intentPill=l=>{const i=l.intent||{};const o=[];if(i.form)o.push(`<span class="pill hotp">Formular: ${esc(i.form)}</span>`);if(i.visits)o.push(`<span class="pill web">${esc(i.visits)}× auf der Website${i.pricing?' · Preisseite':''}</span>`);return o.join('')};
 const isNew=l=>!!l.change&&(l.change.new||l.change.delta>=10||(l.change.added||[]).length>0);
 const ok=()=>!!db&&canWrite&&!!me.id;
 
@@ -49,7 +51,8 @@ function resolve(){
 /* ================= Kopf, Tabs, Filter ================= */
 function head(){
  const f=data.funnel;
- $('vSum').innerHTML=`<b>${esc(f.heiss)} heiß</b> · ${esc(f.neu??0)} neu seit letzter Woche · ${esc(f.gestiegen??0)} deutlich gestiegen`;
+ const fo=data.leads.filter(l=>l.intent?.form).length,wb=data.leads.filter(warm).length;
+ $('vSum').innerHTML=`<b>${fo} Formulare · ${wb} auf eurer Website</b> · ${esc(f.heiss)} heiß · ${esc(f.neu??0)} neu seit letzter Woche`;
  $('fp').insertAdjacentHTML('beforeend',P.map(([k,t])=>`<option value="${k}">${esc(t)}</option>`).join(''));
  $('steps').innerHTML=[['Firmen finden',`PATOffice-Daten: ${f.gefunden} DACH-Anmelder und Kanzleien, davon ${f.icp} im ICP.`],
   ['HubSpot-Abgleich',`Kunden, offene Deals und Kontakte der letzten 90 Tage fallen heraus – es bleiben ${f.nach_abgleich}.`],
@@ -67,13 +70,14 @@ function chrome(){
  $('cntList').textContent=data.leads.length;
  $('vTitle').textContent=VIEWS[S.view];
  const f=data.funnel,nn=data.leads.filter(isNew).length,hot=data.leads.filter(l=>l.total>=70).length;
- for(const b of $('seg').children){b.setAttribute('aria-pressed',b.dataset.s===S.scope);const c=b.querySelector('span');if(c)c.textContent=b.dataset.s==='new'?nn:b.dataset.s==='hot'?hot:data.leads.length}
+ const cnt={'':data.leads.length,web:data.leads.filter(warm).length,form:data.leads.filter(l=>l.intent?.form).length,hot,new:nn};
+ for(const b of $('seg').children){b.setAttribute('aria-pressed',b.dataset.s===S.scope);const c=b.querySelector('span');if(c)c.textContent=cnt[b.dataset.s]}
  if($('fp').value!==S.persona)$('fp').value=S.persona;
  $('tools').hidden=S.view==='insights';
 }
 function filtered(){
  const t=S.q.trim().toLowerCase(),sc=S.scope,pe=S.persona;
- return data.leads.filter(l=>(!sc||(sc==='new'?isNew(l):l.total>=70))&&(!pe||l.personas.some(p=>p.key===pe))&&(!t||[l.name,l.city,l.industry].join(' ').toLowerCase().includes(t)));
+ return data.leads.filter(l=>(!sc||(sc==='new'?isNew(l):sc==='web'?warm(l):sc==='form'?!!l.intent?.form:l.total>=70))&&(!pe||l.personas.some(p=>p.key===pe))&&(!t||[l.name,l.city,l.industry].join(' ').toLowerCase().includes(t)));
 }
 
 /* ================= Markierungen ================= */
@@ -85,7 +89,7 @@ function changePill(l){
  return'';
 }
 function marks(l,withStage){
- const id=l.id,d=st(id),c=notes.filter(n=>n.lead===id&&n.kind==='note').length,o=[changePill(l)];
+ const id=l.id,d=st(id),c=notes.filter(n=>n.lead===id&&n.kind==='note').length,o=[intentPill(l),changePill(l)];
  if(d.veto)o.push(`<span class="pill r">Veto · ${esc(nm(d.veto.by))}</span>`);
  if(withStage&&stageOf(id)!=='vorgeschlagen')o.push(`<span class="pill g">${esc(SN[stageOf(id)])}${d.lastChannel?' · '+esc(d.lastChannel):''}</span>`);
  if(d.task&&!d.task.done&&d.assignee)o.push(`<span class="pill y">${av(d.assignee)}${esc(nm(d.assignee))}</span>`);
@@ -95,9 +99,11 @@ function marks(l,withStage){
 const stageOptions=cur=>`<optgroup label="Funnel">${FLOW.map(([k,t])=>`<option value="${k}"${k===cur?' selected':''}>${t}</option>`).join('')}</optgroup><optgroup label="Raus">${OUT.map(([k,t])=>`<option value="${k}"${k===cur?' selected':''}>${t}</option>`).join('')}</optgroup>`;
 
 /* ================= Ansichten ================= */
-function listView(rows,empty){
+function listView(rows,empty,group){
  if(!rows.length)return`<p class="empty">${empty}</p>`;
- return`<ul id="list">${rows.map(l=>{const w=l.why_now[0]||'Nur ICP-Passung, keine aktuellen Signale';const more=l.why_now.length>1?` <em>+${l.why_now.length-1}</em>`:'';
+ if(group&&!['web','form'].includes(S.scope)){const a=rows.filter(warm),b=rows.filter(l=>!warm(l));
+  if(a.length&&b.length)return`<h2 class="gh"><span class="dot"></span>Waren auf eurer Website <span>${a.length} · zuerst ansprechen</span></h2>${listView(a,'',false)}<h2 class="gh">Aus Patentdaten <span>${b.length}</span></h2>${listView(b,'',false)}`}
+ return`<ul class="list">${rows.map(l=>{const w=l.why_now[0]||'Nur ICP-Passung, keine aktuellen Signale';const more=l.why_now.length>1?` <em>+${l.why_now.length-1}</em>`:'';
   return`<li class="it"><button class="row" type="button" data-id="${esc(l.id)}">
    <span class="sc ${scls(l.total)}">${esc(l.total)}</span>
    <span><span class="nm">${esc(l.name)}</span><br><span class="mt">${esc(l.city)} · ${esc(l.industry)}</span></span>
@@ -181,7 +187,7 @@ function paint(){
  const rows=filtered();
  const status=live==='off'?'<span class="note">Status, Kommentare und Aufgaben sind in dieser Ansicht nicht verfügbar.</span>':live==='slow'?'<span class="note">Gemeinsame Daten noch nicht erreichbar – Stand kann veraltet sein.</span>':'';
  let h='';
- if(S.view==='list')h=`<div class="sub"><span>${rows.length} Unternehmen, nach Score sortiert</span>${status}</div>`+listView(rows,'Keine Unternehmen für diese Auswahl.');
+ if(S.view==='list')h=`<div class="sub"><span>${rows.length} Unternehmen, nach Score sortiert</span>${status}</div>`+listView(rows,'Keine Unternehmen für diese Auswahl.',true);
  else if(S.view==='board')h=`<div class="sub"><span>Wo steht welches Unternehmen?</span>${status}</div>`+boardView(rows);
  else if(S.view==='tasks'){const mine=rows.filter(l=>myTask(l.id));
   h=`<div class="sub"><span>${me.id?`${mine.length} offene Aufgabe${mine.length===1?'':'n'} für dich`:'Melde dich an, um deine Aufgaben zu sehen.'}</span>${status}</div>`+listView(mine,'Keine offenen Aufgaben. Aufgaben entstehen, wenn dir jemand ein Unternehmen zuweist.')}
@@ -214,7 +220,6 @@ function openDrawer(id,preStage){
   <textarea id="oText" aria-label="Gesprächseinstieg"></textarea>
   <div class="line" style="margin-top:10px"><button class="btn o" type="button" id="oCopy">Kopieren</button><button class="btn" type="button" id="oAI" hidden>Mit Claude persönlicher machen</button><a class="btn o" id="oNav" target="_blank" rel="noopener">In Sales Navigator suchen</a><span class="note" id="oMsg"></span></div>
  </section>
- <section class="s"><h3>HubSpot</h3><p style="margin:0">${esc(hsT)}</p></section>
  </div><div class="dcol">
  <section class="s" id="sStatus"><h3>Status</h3>
   <div class="frm">
@@ -249,7 +254,8 @@ function openDrawer(id,preStage){
   <div class="frm" id="fVeto" hidden style="margin-top:14px"><textarea id="vText" placeholder="Warum soll dieses Unternehmen nicht angesprochen werden? z. B. Ich kenne den CTO persönlich und spreche ihn selbst an."></textarea>
    <div class="line"><button class="btn red" type="button" id="vGo">Veto einlegen</button><span class="err" id="vErr"></span></div></div>
  </section>
- </div></div>`;
+ </div></div>
+ <section class="s hsx"><h3>HubSpot</h3><p style="margin:0 0 12px">${esc(hsT)}</p><div id="hsBox"></div></section>`;
  const d=st(id);$('oName').value=d.contact?.name||'';$('oRole').value=d.contact?.role||'';
  for(const [fid,key] of [['tText','t'],['dText','d'],['vText','v'],['nText','n'],['sNote','s']]){const e=$(fid);e.value=S.drafts[id+key]||'';e.addEventListener('input',()=>{S.drafts[id+key]=e.value;snap()})}
  if(stageDraft)$('sSel').value=stageDraft;
@@ -282,12 +288,27 @@ function renderOpener(){
  $('oNav').href=p.salesnav;$('oMsg').textContent='';
 }
 
+function hsUpdate(){
+ const id=S.open,l=lead(id),d=st(id),exists=l.hubspot.status!=='neu',pend=notes.filter(n=>n.lead===id&&n.hs==='offen'&&n.kind!=='hs').length;
+ const rows=[['Firma',l.name],['Domain',l.domain||'–'],['Ort',`${l.city}, ${l.country}`],['Branche',l.industry],['Lead-Quelle',l.sources.join(', ')],['Lead-Score',l.total],
+  ['Website-Interesse',l.intent?.form?`Formular: ${l.intent.form}`:l.intent?.visits?`${l.intent.visits} Besuche`:'–'],['Personas',l.personas.map(p=>p.name).join(', ')],
+  ['Ansprechpartner:in',[d.contact?.name,d.contact?.role].filter(Boolean).join(', ')||'–'],['Status',SN[stageOf(id)]+(d.lastChannel?` · ${d.lastChannel}`:'')]];
+ const req=d.hubspotSync;
+ $('hsBox').innerHTML=`<div class="hsg"><div><p class="mt" style="margin:0 0 6px">${exists?'Diese Felder werden am bestehenden Unternehmen aktualisiert:':'Dieses Unternehmen wird neu angelegt:'}</p>
+  <div class="scroll"><table class="tbl kv"><tbody>${rows.map(([k,v])=>`<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join('')}</tbody></table></div>
+  <p class="note">Dazu ${pend} Aktivität${pend===1?'':'en'} aus dem Verlauf (Status, erledigte Aufgaben).</p></div>
+  <div class="hsact">${req?`<div class="box y" style="margin:0"><div class="who">Vorgemerkt</div>${esc(req.mode==='create'?'Anlegen':'Aktualisieren')} angefordert von ${esc(nm(req.by))}, ${esc(when(req.at))}. Wird übertragen, sobald die HubSpot-Verbindung steht.</div>`:''}
+  ${ok()?`<button class="btn" type="button" id="hsGo">${exists?'HubSpot aktualisieren':'In HubSpot eintragen'}</button>`:''}
+  <p class="note">Die HubSpot-Verbindung ist noch nicht eingerichtet. Bis dahin merkt der Knopf das Unternehmen zum Übertragen vor – nichts geht verloren.</p><span class="err" id="hsErr"></span></div></div>`;
+}
 function drawerUpdate(){
  const id=S.open,d=st(id),w=ok();
  let s='';
  if(d.veto)s+=`<div class="box r"><div class="who">${av(d.veto.by)}Veto von ${esc(nm(d.veto.by))}</div>${esc(d.veto.reason)}<div class="mt">${esc(when(d.veto.at))}</div>${w&&(d.veto.by===me.id||isOwner)?'<div class="acts"><button class="btn o" type="button" id="vLift">Veto aufheben</button></div>':''}</div>`;
  if(d.task&&!d.task.done&&d.assignee)s+=`<div class="box y"><div class="who">${av(d.assignee)}Aufgabe für ${esc(nm(d.assignee))}</div>${esc(d.task.text)}<div class="mt">von ${esc(nm(d.task.by))}, ${esc(when(d.task.at))}</div></div>`;
+ const L=lead(id);if(warm(L))s=`<div class="box g"><div class="who">Interesse auf eurer Website</div>${L.intent.form?`Formular ausgefüllt: <b>${esc(L.intent.form)}</b>. `:''}${L.intent.visits?`${esc(L.intent.visits)} Besuche in 30 Tagen${L.intent.pricing?', darunter die Preisseite':''}.`:''}</div>`+s;
  $('dState').innerHTML=s;
+ hsUpdate();
  const sel=$('sSel');
  if(document.activeElement!==sel&&!stageDraft&&sel.value!==stageOf(id)&&$('sSave').hidden)sel.value=stageOf(id);
  sel.disabled=!w||!!d.veto;statusFields();
@@ -305,6 +326,7 @@ function drawerUpdate(){
  const log=notes.filter(n=>n.lead===id);
  $('dLog').innerHTML=log.length?log.map(n=>{
   const t={note:'',veto:'hat Veto eingelegt',unveto:'hat das Veto aufgehoben',task:`hat ${nm(n.to)} eine Aufgabe gegeben`,
+   hs:`hat ${n.mode==='create'?'das Anlegen':'die Aktualisierung'} in HubSpot angefordert`,
    done:`hat erledigt${n.channel?' · '+n.channel:''}${n.persona?' · '+(PN[n.persona]||''):''}`,
    stage:`Status: ${SN[n.from]||n.from||'–'} → ${SN[n.stage]||n.stage}${n.channel?' · '+n.channel:''}${n.persona?' · '+(PN[n.persona]||''):''}${n.reason?' · '+n.reason:''}`}[n.kind]||'';
   const hsP=n.hs==='offen'?' <span class="pill" title="Wird übertragen, sobald die HubSpot-Verbindung steht">HubSpot ausstehend</span>':'';
@@ -375,6 +397,7 @@ document.addEventListener('click',e=>{
   run(t,$('dErr'),async()=>{const d=st(id),from=stageOf(id);await saveLead(id,{task:{...d.task,done:true,doneAt:Date.now()},stage:RANK[from]!==undefined&&RANK[from]<RANK.kontaktiert?'kontaktiert':from,lastChannel:c,lastPersona:pe});await addNote(id,{kind:'done',channel:c,persona:pe,text:txt,hs:'offen'});clearDraft('d','dText')});return}
  if(t.id==='vGo'){const txt=$('vText').value.trim();if(!txt){$('vErr').textContent='Bitte kurz begründen.';return}
   run(t,$('vErr'),async()=>{await saveLead(id,{veto:{by:me.id,at:Date.now(),reason:txt}});await addNote(id,{kind:'veto',text:txt});clearDraft('v','vText');$('fVeto').hidden=true});return}
+ if(t.id==='hsGo'){const mode=lead(id).hubspot.status==='neu'?'create':'update';run(t,$('hsErr'),async()=>{await saveLead(id,{hubspotSync:{mode,by:me.id,at:Date.now(),done:false}});await addNote(id,{kind:'hs',mode,hs:'offen'})});return}
  if(t.id==='vLift'){run(t,null,async()=>{await saveLead(id,{veto:null});await addNote(id,{kind:'unveto'})});return}
  if(t.id==='nGo'){const txt=$('nText').value.trim();if(!txt)return;run(t,$('nErr'),async()=>{await addNote(id,{kind:'note',text:txt});clearDraft('n','nText')});return}
  const del=t.dataset?.del;if(del){run(null,null,()=>db.doc('notes/'+del).delete());return}

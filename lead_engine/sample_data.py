@@ -92,6 +92,8 @@ def generate(seed: int = 7, companies: int = 46, lawfirms: int = 8) -> list[dict
         if c["webflow_form"] or c["website_visits_30d"]:
             c.setdefault("sources", [])
     for c in out:
+        slug = c["name"].split(" ")[0].lower().replace("ü", "ue").replace("ä", "ae").replace("ö", "oe")
+        c["domain"] = f"{slug}-beispiel.example"  # fiktiv, reservierte Beispiel-Domain
         src = ["PATOffice"]
         if c["website_visits_30d"]:
             src.append("SalesViewer")

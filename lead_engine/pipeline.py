@@ -33,6 +33,8 @@ def run(companies: list[dict]) -> dict:
             "personas": [{"key": p, "name": PERSONAS[p]["name"], "landingpage": PERSONAS[p]["landingpage"],
                           "salesnav": search_url(c["name"], p), "opener": opener(c, p)} for p in personas],
             "signals": signal_keys(c),
+            "intent": {"visits": c["website_visits_30d"], "pricing": c["visited_pricing"], "form": c["webflow_form"]},
+            "domain": c.get("domain", ""),
         })
     funnel["nach_abgleich"] = len(leads)
     leads.sort(key=lambda l: -l["total"])
