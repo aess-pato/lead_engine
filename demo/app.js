@@ -373,6 +373,7 @@ Regeln: Deutsch, kein Marketing-Sprech, keine Superlative, keine erfundenen Zahl
 /* ================= Ereignisse ================= */
 document.addEventListener('click',e=>{
  const t=e.target;
+ if($('hits')&&!t.closest('.pick'))$('hits').hidden=true;
  const tab=t.closest('.tab');if(tab){S.view=tab.dataset.v;snap();paint();return}
  const sg=t.closest('#seg button');if(sg){S.scope=sg.dataset.s;snap();paint();return}
  const r=t.closest('.row,.card');if(r){openDrawer(r.dataset.id);return}
@@ -417,7 +418,7 @@ document.addEventListener('input',e=>{
  if(e.target.id==='q'){S.q=e.target.value;snap();paint()}
  if(e.target.id==='who')search(e.target.value);
 });
-document.addEventListener('focusin',e=>{if(e.target.id==='who')search(e.target.value)});
+document.addEventListener('focusin',e=>{if(e.target.id==='who')search(e.target.value);else if($('hits')&&!e.target.closest('.pick'))$('hits').hidden=true});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&S.open){if($('hits')&&!$('hits').hidden){$('hits').hidden=true;return}closeDrawer()}});
 async function search(q){
  if(!user)return;const hs=await user.search(q);const box=$('hits');if(!box)return;
