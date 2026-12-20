@@ -12,20 +12,6 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-.wrap{max-width:1200px;margin:0 auto;padding-inline:max(4vw,16px)}
-header{padding-block:clamp(28px,5vw,60px) 20px}
-.brand{font-weight:500;font-size:14px;color:var(--gdark);margin-bottom:14px}
-h1{font-weight:300;font-size:clamp(32px,4.4vw,50px);line-height:1.1;margin:0;letter-spacing:-.01em;max-width:22ch}
-h1 b{font-weight:500}
-.sum{margin:14px 0 0;color:var(--mut);font-size:17px;max-width:66ch}
-.demo{font-size:13px;color:var(--mut);margin-top:6px;max-width:90ch}
-.bar{position:sticky;top:0;z-index:3;background:var(--bg);border-bottom:1px solid var(--line)}
-.bar .wrap{display:grid;gap:10px;padding-block:12px}
-.r1{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
-.tabs{display:flex;gap:4px;background:var(--soft);padding:4px;border-radius:10px;overflow-x:auto;scrollbar-width:none}
-.tab{flex:none;font:400 15px Inter,system-ui,sans-serif;min-height:40px;padding:0 14px;border:0;border-radius:8px;background:none;color:var(--ink);cursor:pointer}
-.tab[aria-selected=true]{background:var(--bg);font-weight:500;box-shadow:0 1px 2px #0002}
-.tab span{display:inline-block;min-width:20px;margin-left:6px;padding:0 6px;border-radius:99px;background:var(--green);color:#fff;font-size:12px;font-weight:500}
 .chips{display:flex;flex-wrap:wrap;gap:8px}.chips[hidden]{display:none}
 .chip{flex:none;font:400 14px Inter,system-ui,sans-serif;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -36,7 +22,6 @@ h1 b{font-weight:500}
 input,select,textarea{font:300 16px Inter,system-ui,sans-serif;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
 input,select{min-height:40px;padding:0 12px}
 textarea{width:100%;min-height:76px;padding:10px 12px;resize:vertical;line-height:1.5}
-#q{width:min(240px,100%)}
 :focus-visible{outline:2px solid var(--green);outline-offset:2px}
 .sub{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-block:18px 4px;color:var(--mut);font-size:14px}
 .note{font-size:13px;color:var(--mut)}
@@ -75,7 +60,6 @@ textarea{width:100%;min-height:76px;padding:10px 12px;resize:vertical;line-heigh
 .ff i.v{background:var(--red)}.ff i.o{background:var(--mut)}
 .empty{padding:40px 8px;color:var(--mut)}
 #shade{position:fixed;inset:0;background:#0f203155;z-index:9}
-#drawer{position:fixed;top:0;right:0;bottom:0;width:min(600px,100%);background:var(--bg);z-index:10;overflow-y:auto;box-shadow:-8px 0 32px #0f203122;padding:24px max(24px,env(safe-area-inset-right,0px)) 48px 24px}
 #drawer[hidden],#shade[hidden]{display:none}
 .dh{display:flex;gap:14px;align-items:flex-start;margin-bottom:18px}
 .dh h2{font-size:22px;font-weight:400;line-height:1.25;margin:0}
@@ -106,7 +90,7 @@ ul.w li::before{content:"";position:absolute;left:0;top:13px;width:6px;height:6p
 .seg{display:inline-flex;gap:4px;background:var(--soft);padding:3px;border-radius:8px}
 .seg button{font:400 14px Inter,system-ui,sans-serif;min-height:36px;padding:0 12px;border:0;border-radius:6px;background:none;color:var(--ink);cursor:pointer}
 .seg button[aria-pressed=true]{background:var(--bg);font-weight:500;box-shadow:0 1px 2px #0002}
-#oText{min-height:240px;font-size:15px}
+#oText{min-height:340px;font-size:15px}
 .pick{position:relative}
 .hits{position:absolute;left:0;right:0;top:100%;z-index:2;background:var(--bg);border:1px solid var(--line);border-radius:8px;margin-top:4px;padding:4px;display:grid}
 .hits[hidden]{display:none}
@@ -141,7 +125,6 @@ ul.w li::before{content:"";position:absolute;left:0;top:13px;width:6px;height:6p
 .tbl td{padding:8px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}
 .hint{background:var(--gtint);border-radius:10px;padding:12px 14px;font-size:15px;margin-top:6px}
 .hint+.hint{margin-top:8px}
-footer{background:var(--soft);padding-block:32px}
 details{border-top:1px solid var(--line)}details:first-child{border-top:0}
 summary{cursor:pointer;min-height:52px;display:flex;align-items:center;font-size:17px}
 .steps{padding-bottom:20px;display:grid;gap:8px;max-width:780px}
@@ -154,46 +137,83 @@ summary{cursor:pointer;min-height:52px;display:flex;align-items:center;font-size
  #q{width:100%}
 }
 @media(max-width:600px){.tbl{font-size:13px}.br{grid-template-columns:minmax(0,8em) minmax(0,1fr) 5em}}
+.app{display:grid;grid-template-columns:232px minmax(0,1fr);min-height:100vh}
+.nav{--nv:light-dark(#0f2031,#08131d);position:sticky;top:0;height:100vh;background:var(--nv);color:#dfe5ea;padding:22px 14px;display:flex;flex-direction:column;gap:22px}
+.logo{display:flex;gap:10px;align-items:center;font-weight:500;font-size:16px;color:#fff;padding:0 8px}
+.logo small{display:block;font-size:12px;font-weight:300;color:#8fa1b3}
+.mark{width:34px;height:34px;border-radius:9px;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:600}
+.tabs{display:grid;gap:2px}
+.tab{display:flex;align-items:center;gap:12px;width:100%;font:400 15px Inter,system-ui,sans-serif;min-height:44px;padding:0 12px;border:0;border-radius:8px;background:none;color:inherit;cursor:pointer;text-align:left}
+.tab:hover{background:#ffffff10}
+.tab[aria-selected=true]{background:#52bd9426;color:#fff;font-weight:500}
+.tab .ic{width:18px;text-align:center;color:#8fa1b3}.tab[aria-selected=true] .ic{color:var(--green)}
+.tab .lb{flex:1}
+.cnt{font-size:12px;color:#8fa1b3}.cnt.g{background:var(--green);color:#fff;border-radius:99px;padding:1px 8px;font-weight:500}
+.cnt[hidden]{display:none}
+.navnote{margin-top:auto;font-size:12px;line-height:1.45;color:#8fa1b3;padding:0 8px}
+.mainc{min-width:0}
+.top{position:sticky;top:0;z-index:3;background:var(--bg);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;padding:16px clamp(16px,3vw,32px)}
+.ttl h1{font-size:26px;font-weight:300;margin:0;line-height:1.2}
+.ttl p{margin:2px 0 0;font-size:14px;color:var(--mut)}.ttl p b{font-weight:500;color:var(--gdark)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.tools[hidden]{display:none}
+.seg span{color:var(--mut);margin-left:2px;font-size:13px}
+#q{width:200px}
+#main{padding:0 clamp(16px,3vw,32px) 40px}
+#drawer{position:fixed;top:0;right:0;bottom:0;width:min(1040px,94vw);background:var(--bg);z-index:10;overflow-y:auto;box-shadow:-8px 0 40px #0f203133;padding:28px max(32px,env(safe-area-inset-right,0px)) 56px 32px}
+.dgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0 40px}
+.dcol>section.s:first-child{border-top:0;padding-top:4px}
+.dh{padding-bottom:18px;border-bottom:1px solid var(--line);margin-bottom:18px}
+.dh h2{font-size:26px;font-weight:300}
+.how{margin-top:8px;border-top:1px solid var(--line)}
+@media(max-width:1000px){.dgrid{grid-template-columns:minmax(0,1fr)}.dcol+.dcol>section.s:first-child{border-top:1px solid var(--line);padding-top:18px}}
+@media(max-width:860px){
+ .app{grid-template-columns:minmax(0,1fr)}
+ .nav{position:fixed;top:auto;bottom:0;left:0;right:0;height:auto;z-index:8;padding:6px 8px calc(6px + env(safe-area-inset-bottom,0px));flex-direction:row}
+ .logo,.navnote{display:none}
+ .tabs{grid-auto-flow:column;grid-auto-columns:1fr;width:100%}
+ .tab{flex-direction:column;gap:2px;min-height:52px;justify-content:center;font-size:12px;padding:4px}
+ .tab .lb{flex:none}.tab .cnt:not(.g){display:none}
+ .cnt.g{position:absolute;margin:-30px 0 0 34px;font-size:11px;padding:0 6px}
+ .tab{position:relative}
+ #main{padding-bottom:96px}
+ .top{position:static}
+ #q,#fp{width:100%}.tools{width:100%}
+ #drawer{width:100%;padding:20px 16px 48px}
+}
 </style>
 </head>
 <body>
-
-<header class="wrap">
- <div class="brand">PATOffice · Lead Engine</div>
- <h1 id="title">Zielunternehmen dieser Woche</h1>
- <p class="sum" id="sum">Unternehmen mit Patentaktivität, bewertet nach ICP-Passung und aktuellen Signalen.</p>
- <p class="demo">Beispieldaten: alle Unternehmen sind fiktiv. Status, Kommentare, Vetos und Aufgaben werden aber wirklich gespeichert und sind für alle sichtbar, die diese Seite öffnen.</p>
-</header>
-
-<div class="bar">
- <div class="wrap">
-  <div class="r1">
-   <div class="tabs" role="tablist" id="tabs">
-    <button class="tab" role="tab" data-v="list" type="button">Liste</button>
-    <button class="tab" role="tab" data-v="board" type="button">Funnel</button>
-    <button class="tab" role="tab" data-v="tasks" type="button" id="tabTasks">Meine Aufgaben</button>
-    <button class="tab" role="tab" data-v="insights" type="button">Auswertung</button>
-   </div>
-   <input id="q" type="search" placeholder="Firma, Ort, Branche" aria-label="Suche">
+<div class="app">
+ <nav class="nav" aria-label="Navigation">
+  <div class="logo"><span class="mark">P</span><span>Lead Engine<small>PATOffice</small></span></div>
+  <div class="tabs" role="tablist" id="tabs">
+   <button class="tab" role="tab" data-v="list" type="button"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg><span class="lb">Leads</span><span class="cnt" id="cntList"></span></button>
+   <button class="tab" role="tab" data-v="board" type="button"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="11" rx="1.5"/><rect x="17" y="4" width="4" height="7" rx="1.5"/></svg><span class="lb">Funnel</span></button>
+   <button class="tab" role="tab" data-v="tasks" type="button"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg><span class="lb">Meine Aufgaben</span><span class="cnt g" id="cntTasks" hidden></span></button>
+   <button class="tab" role="tab" data-v="insights" type="button"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span class="lb">Auswertung</span></button>
   </div>
-  <div class="chips" id="chips" role="group" aria-label="Filter"></div>
+  <p class="navnote">Beispieldaten: alle Unternehmen sind fiktiv. Status, Kommentare und Aufgaben werden wirklich gespeichert und sind für alle sichtbar, die diese Seite öffnen.</p>
+ </nav>
+ <div class="mainc">
+  <div class="top">
+   <div class="ttl"><h1 id="vTitle">Leads</h1><p id="vSum"></p></div>
+   <div class="tools" id="tools">
+    <div class="seg" id="seg" role="group" aria-label="Auswahl">
+     <button type="button" data-s="">Alle <span></span></button>
+     <button type="button" data-s="hot">Heiß <span></span></button>
+     <button type="button" data-s="new">Neu &amp; gestiegen <span></span></button>
+    </div>
+    <select id="fp" aria-label="Persona"><option value="">Alle Personas</option></select>
+    <input id="q" type="search" placeholder="Suchen" aria-label="Suche">
+   </div>
+  </div>
+  <main id="main"></main>
  </div>
 </div>
-
-<main class="wrap" id="main"></main>
-
-<footer>
- <div class="wrap">
-  <details>
-   <summary>So entsteht die Liste</summary>
-   <div class="steps" id="steps"></div>
-  </details>
- </div>
-</footer>
-
+<div id="steps" hidden></div>
 <div id="shade" hidden></div>
 <aside id="drawer" hidden aria-label="Details"></aside>
-
 <script src="app.js"></script>
 </body>
 </html>

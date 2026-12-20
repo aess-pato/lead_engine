@@ -20,7 +20,7 @@ const pct=x=>Math.round(x*100)+' %';
 
 /* ================= Zustand ================= */
 const hot=window.claude?.hot;
-let S={view:'list',filter:'',q:'',open:null,drafts:{}};
+let S={view:'list',scope:'',persona:'',q:'',open:null,drafts:{}};
 let isOwner=false,data=null,docs={},notes=[],db=null,user=null,sample=null,me={id:null},canWrite=true,live='wait',prof={};
 let pick=null,oPersona=null,oKind='email',stageDraft=null,busy=false,asking=false;
 const snap=()=>hot?.snapshot(()=>({...S}));
@@ -49,8 +49,8 @@ function resolve(){
 /* ================= Kopf, Tabs, Filter ================= */
 function head(){
  const f=data.funnel;
- $('title').innerHTML=`<b>${esc(f.heiss)} Unternehmen</b> sind diese Woche reif für den Erstkontakt`;
- $('sum').textContent=`${f.nach_abgleich} Unternehmen aus ${f.gefunden} mit Patentaktivität. ${f.neu??0} sind neu seit letzter Woche, ${f.gestiegen??0} haben deutlich zugelegt.`;
+ $('vSum').innerHTML=`<b>${esc(f.heiss)} heiß</b> · ${esc(f.neu??0)} neu seit letzter Woche · ${esc(f.gestiegen??0)} deutlich gestiegen`;
+ $('fp').insertAdjacentHTML('beforeend',P.map(([k,t])=>`<option value="${k}">${esc(t)}</option>`).join(''));
  $('steps').innerHTML=[['Firmen finden',`PATOffice-Daten: ${f.gefunden} DACH-Anmelder und Kanzleien, davon ${f.icp} im ICP.`],
   ['HubSpot-Abgleich',`Kunden, offene Deals und Kontakte der letzten 90 Tage fallen heraus – es bleiben ${f.nach_abgleich}.`],
   ['Score','Bis 50 Punkte ICP-Passung plus bis 50 Punkte Timing-Signale. Ab 70 heiß.'],
@@ -59,18 +59,21 @@ function head(){
   ['Rückkopplung','Jeder Status mit Kanal, Persona und Grund fließt in die Auswertung: welche Signale, Personas und Kanäle wirklich zu Gesprächen führen.']]
   .map(([a,b])=>`<p><b>${a}.</b> ${esc(b)}</p>`).join('');
 }
+const VIEWS={list:'Leads',board:'Funnel',tasks:'Meine Aufgaben',insights:'Auswertung'};
 function chrome(){
- for(const b of $('tabs').children)b.setAttribute('aria-selected',b.dataset.v===S.view);
+ for(const b of $('tabs').querySelectorAll('.tab'))b.setAttribute('aria-selected',b.dataset.v===S.view);
  const n=data.leads.filter(l=>myTask(l.id)).length;
- $('tabTasks').innerHTML='Meine Aufgaben'+(n?`<span>${n}</span>`:'');
- const nn=data.leads.filter(isNew).length;
- const chips=[['','Alle',data.leads.length],['new','Neu & gestiegen',nn],...P.map(([k,t])=>[k,t,data.leads.filter(l=>l.personas.some(p=>p.key===k)).length])];
- $('chips').innerHTML=chips.map(([k,t,c])=>`<button class="chip${k==='new'?' new':''}" type="button" data-k="${k}" aria-pressed="${k===S.filter}">${esc(t)}<span>${c}</span></button>`).join('');
- $('chips').hidden=S.view==='insights';
+ $('cntTasks').textContent=n||'';$('cntTasks').hidden=!n;
+ $('cntList').textContent=data.leads.length;
+ $('vTitle').textContent=VIEWS[S.view];
+ const f=data.funnel,nn=data.leads.filter(isNew).length,hot=data.leads.filter(l=>l.total>=70).length;
+ for(const b of $('seg').children){b.setAttribute('aria-pressed',b.dataset.s===S.scope);const c=b.querySelector('span');if(c)c.textContent=b.dataset.s==='new'?nn:b.dataset.s==='hot'?hot:data.leads.length}
+ if($('fp').value!==S.persona)$('fp').value=S.persona;
+ $('tools').hidden=S.view==='insights';
 }
 function filtered(){
- const t=S.q.trim().toLowerCase(),f=S.filter;
- return data.leads.filter(l=>(!f||(f==='new'?isNew(l):l.personas.some(p=>p.key===f)))&&(!t||[l.name,l.city,l.industry].join(' ').toLowerCase().includes(t)));
+ const t=S.q.trim().toLowerCase(),sc=S.scope,pe=S.persona;
+ return data.leads.filter(l=>(!sc||(sc==='new'?isNew(l):l.total>=70))&&(!pe||l.personas.some(p=>p.key===pe))&&(!t||[l.name,l.city,l.industry].join(' ').toLowerCase().includes(t)));
 }
 
 /* ================= Markierungen ================= */
@@ -182,7 +185,7 @@ function paint(){
  else if(S.view==='board')h=`<div class="sub"><span>Wo steht welches Unternehmen?</span>${status}</div>`+boardView(rows);
  else if(S.view==='tasks'){const mine=rows.filter(l=>myTask(l.id));
   h=`<div class="sub"><span>${me.id?`${mine.length} offene Aufgabe${mine.length===1?'':'n'} für dich`:'Melde dich an, um deine Aufgaben zu sehen.'}</span>${status}</div>`+listView(mine,'Keine offenen Aufgaben. Aufgaben entstehen, wenn dir jemand ein Unternehmen zuweist.')}
- else h=insightsView();
+ else h=insightsView()+`<details class="how"><summary>So entsteht die Liste</summary><div class="steps">${$('steps').innerHTML}</div></details>`;
  const f=document.activeElement?.dataset?.qs;
  $('main').innerHTML=h;
  if(f){const e=document.querySelector(`[data-qs="${CSS.escape(f)}"]`);e&&e.focus()}
@@ -199,6 +202,20 @@ function openDrawer(id,preStage){
  $('drawer').innerHTML=`
  <div class="dh"><span class="sc ${scls(l.total)}">${esc(l.total)}</span><div><h2>${esc(l.name)}</h2><div class="mt">${esc(l.city)}, ${esc(l.country)} · ${esc(l.industry)}</div></div><button class="x" type="button" id="dx" aria-label="Schließen">×</button></div>
  <div id="dState"></div>
+ <div class="dgrid"><div class="dcol">
+ <section class="s"><h3>Warum jetzt</h3>${l.change?.added?.length?`<p class="mt" style="margin:0 0 8px">Neu seit letzter Woche: ${esc(l.change.added.join(' · '))}</p>`:''}<ul class="w">${l.why_now.map(x=>`<li>${esc(x)}</li>`).join('')||'<li>Nur ICP-Passung, keine aktuellen Signale</li>'}</ul>
+  <div class="facts">${changePill(l)}${facts.map(x=>`<span class="pill">${esc(x)}</span>`).join('')}${l.sources.map(x=>`<span class="pill g">${esc(x)}</span>`).join('')}<span class="pill">Passung ${esc(l.fit)} · Timing ${esc(l.timing)}</span></div></section>
+ <section class="s"><h3>Ansprache – E-Mail und Telefon</h3>
+  <div class="line" style="margin-bottom:10px">
+   <div class="seg" id="oPer">${l.personas.map(p=>`<button type="button" data-p="${p.key}">${esc(p.name)}</button>`).join('')}</div>
+   <div class="seg" id="oKind"><button type="button" data-k="email">E-Mail</button><button type="button" data-k="phone">Telefon</button></div>
+  </div>
+  <div class="grp" style="margin-bottom:10px"><label>Ansprechpartner:in (aus Sales Navigator)<input id="oName" type="text" placeholder="z. B. Frau Dr. Berger"></label><label>Rolle<input id="oRole" type="text" placeholder="z. B. Leitung Patente"></label></div>
+  <textarea id="oText" aria-label="Gesprächseinstieg"></textarea>
+  <div class="line" style="margin-top:10px"><button class="btn o" type="button" id="oCopy">Kopieren</button><button class="btn" type="button" id="oAI" hidden>Mit Claude persönlicher machen</button><a class="btn o" id="oNav" target="_blank" rel="noopener">In Sales Navigator suchen</a><span class="note" id="oMsg"></span></div>
+ </section>
+ <section class="s"><h3>HubSpot</h3><p style="margin:0">${esc(hsT)}</p></section>
+ </div><div class="dcol">
  <section class="s" id="sStatus"><h3>Status</h3>
   <div class="frm">
    <select id="sSel" aria-label="Status">${stageOptions(stageOf(id))}</select>
@@ -210,15 +227,6 @@ function openDrawer(id,preStage){
    <textarea id="sNote" placeholder="Notiz (optional)" hidden></textarea>
    <div class="line" id="sSave" hidden><button class="btn" type="button" id="sGo">Status speichern</button><button class="btn o" type="button" id="sCancel">Abbrechen</button><span class="err" id="sErr"></span></div>
   </div>
- </section>
- <section class="s"><h3>Gesprächseinstieg</h3>
-  <div class="line" style="margin-bottom:10px">
-   <div class="seg" id="oPer">${l.personas.map(p=>`<button type="button" data-p="${p.key}">${esc(p.name)}</button>`).join('')}</div>
-   <div class="seg" id="oKind"><button type="button" data-k="email">E-Mail</button><button type="button" data-k="phone">Telefon</button></div>
-  </div>
-  <div class="grp" style="margin-bottom:10px"><label>Ansprechpartner:in (aus Sales Navigator)<input id="oName" type="text" placeholder="z. B. Frau Dr. Berger"></label><label>Rolle<input id="oRole" type="text" placeholder="z. B. Leitung Patente"></label></div>
-  <textarea id="oText" aria-label="Gesprächseinstieg"></textarea>
-  <div class="line" style="margin-top:10px"><button class="btn o" type="button" id="oCopy">Kopieren</button><button class="btn" type="button" id="oAI" hidden>Mit Claude persönlicher machen</button><a class="btn o" id="oNav" target="_blank" rel="noopener">In Sales Navigator suchen</a><span class="note" id="oMsg"></span></div>
  </section>
  <section class="s" id="sTask"><h3>Aufgabe</h3>
   <div class="frm" id="fAssign">
@@ -241,9 +249,7 @@ function openDrawer(id,preStage){
   <div class="frm" id="fVeto" hidden style="margin-top:14px"><textarea id="vText" placeholder="Warum soll dieses Unternehmen nicht angesprochen werden? z. B. Ich kenne den CTO persönlich und spreche ihn selbst an."></textarea>
    <div class="line"><button class="btn red" type="button" id="vGo">Veto einlegen</button><span class="err" id="vErr"></span></div></div>
  </section>
- <section class="s"><h3>Warum jetzt</h3>${l.change?.added?.length?`<p class="mt" style="margin:0 0 8px">Neu seit letzter Woche: ${esc(l.change.added.join(' · '))}</p>`:''}<ul class="w">${l.why_now.map(x=>`<li>${esc(x)}</li>`).join('')||'<li>Nur ICP-Passung, keine aktuellen Signale</li>'}</ul>
-  <div class="facts">${changePill(l)}${facts.map(x=>`<span class="pill">${esc(x)}</span>`).join('')}${l.sources.map(x=>`<span class="pill g">${esc(x)}</span>`).join('')}<span class="pill">Passung ${esc(l.fit)} · Timing ${esc(l.timing)}</span></div></section>
- <section class="s"><h3>HubSpot</h3><p style="margin:0">${esc(hsT)}</p></section>`;
+ </div></div>`;
  const d=st(id);$('oName').value=d.contact?.name||'';$('oRole').value=d.contact?.role||'';
  for(const [fid,key] of [['tText','t'],['dText','d'],['vText','v'],['nText','n'],['sNote','s']]){const e=$(fid);e.value=S.drafts[id+key]||'';e.addEventListener('input',()=>{S.drafts[id+key]=e.value;snap()})}
  if(stageDraft)$('sSel').value=stageDraft;
@@ -346,7 +352,7 @@ Regeln: Deutsch, kein Marketing-Sprech, keine Superlative, keine erfundenen Zahl
 document.addEventListener('click',e=>{
  const t=e.target;
  const tab=t.closest('.tab');if(tab){S.view=tab.dataset.v;snap();paint();return}
- const ch=t.closest('.chip');if(ch){S.filter=ch.dataset.k;snap();paint();return}
+ const sg=t.closest('#seg button');if(sg){S.scope=sg.dataset.s;snap();paint();return}
  const r=t.closest('.row,.card');if(r){openDrawer(r.dataset.id);return}
  if(t.id==='dx'||t.id==='shade'){closeDrawer();return}
  const pb=t.closest('#oPer button');if(pb){oPersona=pb.dataset.p;renderOpener();return}
@@ -375,6 +381,7 @@ document.addEventListener('click',e=>{
 });
 document.addEventListener('change',e=>{
  const t=e.target;
+ if(t.id==='fp'){S.persona=t.value;snap();paint();return}
  if(t.dataset?.qs){const id=t.dataset.qs,to=t.value;
   if(NEEDS_CONTACT.has(to)||REASONS[to]){t.value=stageOf(id);openDrawer(id,to);return}
   run(t,null,()=>setStage(id,to));return}
@@ -410,7 +417,7 @@ async function connect(){
  db.collection('notes').orderBy('at').onSnapshot(s=>{notes=s.docs.map(d=>({id:d.id,...d.data()}));done(s.metadata);paint()},fail);
 }
 function start(saved){
- S={...S,...(saved||{})};S.drafts=S.drafts||{};if(S.persona!==undefined&&S.filter===undefined)S.filter=S.persona;
+ S={...S,...(saved||{})};S.drafts=S.drafts||{};S.scope=S.scope||'';S.persona=S.persona||'';
  $('q').value=S.q||'';
  fetch('leads.json').then(r=>r.json()).then(d=>{data=d;head();paint();if(S.open&&lead(S.open))openDrawer(S.open);else S.open=null}).catch(()=>{$('main').innerHTML='<p class="empty">Die Daten konnten nicht geladen werden.</p>'});
  if(window.claude?.use)connect();else live='off';
