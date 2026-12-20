@@ -10,6 +10,8 @@
 ## Als Nächstes
 1. PATOffice-API anbinden (echte Anmelderdaten statt `sample_data.py`), Cloud-Umgebung `lead_engine` anlegen
 2. HubSpot-Connector verbinden → Einträge mit „HubSpot ausstehend“ als Aktivität nach HubSpot schreiben
+   - Firmen mit Eigenschaft „Lead-Engine-Segment“ anlegen → dynamische HubSpot-Liste → automatische LinkedIn-Zielgruppe (ersetzt den monatlichen CSV-Export)
+   - Echte Quellen für UPC-Verfahren, erste EP-/PCT-Anmeldungen und Erfinderwechsel (PATOffice-API / EPA-Daten)
 3. SalesViewer und Webflow-Formulare als echte Signalquellen
 
 ## ⭐ Am Ende: Umbau zur Account Journey (Wunsch von Lexxi – unbedingt daran erinnern!)
