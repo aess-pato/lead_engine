@@ -206,24 +206,8 @@ function openDrawer(id,preStage){
  const facts=l.segment==='kanzlei'?[`${l.employees} Mitarbeitende`]:[`${l.employees} Mitarbeitende`,`${l.filings_prev_12m} → ${l.filings_12m} Anmeldungen/Jahr`];
  const hs=l.hubspot,hsT=hs.status==='neu'?'Noch nicht in HubSpot.':hs.status==='bekannt'?'In HubSpot, noch nie angesprochen.':hs.status==='kontaktiert'?`Laut HubSpot vor ${hs.days_ago} Tagen per ${hs.channel} kontaktiert (${hs.role}).`:hs.status;
  $('drawer').innerHTML=`
- <div class="dh"><span class="sc ${scls(l.total)}">${esc(l.total)}</span><div><h2>${esc(l.name)}</h2><div class="mt">${esc(l.city)}, ${esc(l.country)} · ${esc(l.industry)}</div></div><button class="x" type="button" id="dx" aria-label="Schließen">×</button></div>
- <div id="dState"></div>
- <div class="dgrid"><div class="dcol">
- <section class="s"><h3>Warum jetzt</h3>${l.change?.added?.length?`<p class="mt" style="margin:0 0 8px">Neu seit letzter Woche: ${esc(l.change.added.join(' · '))}</p>`:''}<ul class="w">${l.why_now.map(x=>`<li>${esc(x)}</li>`).join('')||'<li>Nur ICP-Passung, keine aktuellen Signale</li>'}</ul>
-  <div class="facts">${changePill(l)}${facts.map(x=>`<span class="pill">${esc(x)}</span>`).join('')}${l.sources.map(x=>`<span class="pill g">${esc(x)}</span>`).join('')}<span class="pill">Passung ${esc(l.fit)} · Timing ${esc(l.timing)}</span></div></section>
- <section class="s"><h3>Ansprache – E-Mail und Telefon</h3>
-  <div class="line" style="margin-bottom:10px">
-   <div class="seg" id="oPer">${l.personas.map(p=>`<button type="button" data-p="${p.key}">${esc(p.name)}</button>`).join('')}</div>
-   <div class="seg" id="oKind"><button type="button" data-k="email">E-Mail</button><button type="button" data-k="phone">Telefon</button></div>
-  </div>
-  <div class="grp" style="margin-bottom:10px"><label>Ansprechpartner:in (aus Sales Navigator)<input id="oName" type="text" placeholder="z. B. Frau Dr. Berger"></label><label>Rolle<input id="oRole" type="text" placeholder="z. B. Leitung Patente"></label></div>
-  <textarea id="oText" aria-label="Gesprächseinstieg"></textarea>
-  <div class="line" style="margin-top:10px"><button class="btn o" type="button" id="oCopy">Kopieren</button><button class="btn" type="button" id="oAI" hidden>Mit Claude persönlicher machen</button><a class="btn o" id="oNav" target="_blank" rel="noopener">In Sales Navigator suchen</a><span class="note" id="oMsg"></span></div>
- </section>
- </div><div class="dcol">
- <section class="s" id="sStatus"><h3>Status</h3>
-  <div class="frm">
-   <select id="sSel" aria-label="Status">${stageOptions(stageOf(id))}</select>
+ <div class="dh"><span class="sc ${scls(l.total)}">${esc(l.total)}</span><div class="dt"><h2>${esc(l.name)}</h2><div class="mt">${esc(l.city)}, ${esc(l.country)} · ${esc(l.industry)}</div></div><label class="dst"><span class="vh">Status</span><select id="sSel">${stageOptions(stageOf(id))}</select></label><button class="x" type="button" id="dx" aria-label="Schließen">×</button></div>
+  <div class="frm" id="sStatus">
    <div class="grp" id="sContact" hidden>
     <label>Kanal<select id="sCh">${CHANNELS.map(c=>`<option>${c}</option>`).join('')}</select></label>
     <label>Wen angesprochen<select id="sPer">${l.personas.concat(P.filter(([k])=>!l.personas.some(p=>p.key===k)).map(([key,name])=>({key,name}))).map(p=>`<option value="${p.key}">${esc(p.name)}</option>`).join('')}</select></label>
@@ -232,12 +216,14 @@ function openDrawer(id,preStage){
    <textarea id="sNote" placeholder="Notiz (optional)" hidden></textarea>
    <div class="line" id="sSave" hidden><button class="btn" type="button" id="sGo">Status speichern</button><button class="btn o" type="button" id="sCancel">Abbrechen</button><span class="err" id="sErr"></span></div>
   </div>
- </section>
+ <div id="dState"></div>
+ <section class="s"><h3>Warum jetzt</h3>${l.change?.added?.length?`<p class="mt" style="margin:0 0 8px">Neu seit letzter Woche: ${esc(l.change.added.join(' · '))}</p>`:''}<ul class="w">${l.why_now.map(x=>`<li>${esc(x)}</li>`).join('')||'<li>Nur ICP-Passung, keine aktuellen Signale</li>'}</ul>
+  <div class="facts">${changePill(l)}${facts.map(x=>`<span class="pill">${esc(x)}</span>`).join('')}${l.sources.map(x=>`<span class="pill g">${esc(x)}</span>`).join('')}<span class="pill">Passung ${esc(l.fit)} · Timing ${esc(l.timing)}</span></div></section>
  <section class="s" id="sTask"><h3>Aufgabe</h3>
   <div class="frm" id="fAssign">
    <div class="pick"><input id="who" type="text" autocomplete="off" placeholder="Wem zuweisen? z. B. Rupert" aria-label="Wem zuweisen"><div class="hits" id="hits" hidden></div></div>
    <div id="chosen"></div>
-   <textarea id="tText" placeholder="Was soll passieren? z. B. Bitte melde dich bei der Leitung Patente – Einstieg siehe oben."></textarea>
+   <textarea id="tText" placeholder="Was soll passieren? z. B. Bitte melde dich bei der Leitung Patente – Einstieg siehe unten."></textarea>
    <div class="line"><button class="btn" type="button" id="tGo">Zuweisen</button><span class="err" id="tErr"></span></div>
   </div>
   <div class="frm" id="fDone">
@@ -254,8 +240,16 @@ function openDrawer(id,preStage){
   <div class="frm" id="fVeto" hidden style="margin-top:14px"><textarea id="vText" placeholder="Warum soll dieses Unternehmen nicht angesprochen werden? z. B. Ich kenne den CTO persönlich und spreche ihn selbst an."></textarea>
    <div class="line"><button class="btn red" type="button" id="vGo">Veto einlegen</button><span class="err" id="vErr"></span></div></div>
  </section>
- </div></div>
- <section class="s hsx"><h3>HubSpot</h3><p style="margin:0 0 12px">${esc(hsT)}</p><div id="hsBox"></div></section>`;
+ <section class="s"><h3>Ansprache – E-Mail und Telefon</h3>
+  <div class="line" style="margin-bottom:10px">
+   <div class="seg" id="oPer">${l.personas.map(p=>`<button type="button" data-p="${p.key}">${esc(p.name)}</button>`).join('')}</div>
+   <div class="seg" id="oKind"><button type="button" data-k="email">E-Mail</button><button type="button" data-k="phone">Telefon</button></div>
+  </div>
+  <div class="grp" style="margin-bottom:10px"><label>Ansprechpartner:in (aus Sales Navigator)<input id="oName" type="text" placeholder="z. B. Frau Dr. Berger"></label><label>Rolle<input id="oRole" type="text" placeholder="z. B. Leitung Patente"></label></div>
+  <textarea id="oText" aria-label="Gesprächseinstieg"></textarea>
+  <div class="line" style="margin-top:10px"><button class="btn o" type="button" id="oCopy">Kopieren</button><button class="btn" type="button" id="oAI" hidden>Mit Claude persönlicher machen</button><a class="btn o" id="oNav" target="_blank" rel="noopener">In Sales Navigator suchen</a><span class="note" id="oMsg"></span></div>
+ </section>
+ <section class="s"><h3>HubSpot</h3><p style="margin:0 0 12px">${esc(hsT)}</p><div id="hsBox"></div></section>`;
  const d=st(id);$('oName').value=d.contact?.name||'';$('oRole').value=d.contact?.role||'';
  for(const [fid,key] of [['tText','t'],['dText','d'],['vText','v'],['nText','n'],['sNote','s']]){const e=$(fid);e.value=S.drafts[id+key]||'';e.addEventListener('input',()=>{S.drafts[id+key]=e.value;snap()})}
  if(stageDraft)$('sSel').value=stageDraft;
